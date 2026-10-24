@@ -1,8 +1,8 @@
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { mkdtemp, mkdir, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { describeFetchError, diffNewFilings, indexLooksIncomplete, LAST_CRON_SLOT_UTC_HOUR, loadDiscoveredFilingUrls, loadImportedFilingUrls, reconcileKnownFilings, retrySlotPending, writeLastCheckState } from "./oge-filings";
+import { describeFetchError, diffNewFilings, fetchOgeRecords, indexLooksIncomplete, LAST_CRON_SLOT_UTC_HOUR, loadDiscoveredFilingUrls, loadImportedFilingUrls, reconcileKnownFilings, retrySlotPending, writeLastCheckState } from "./oge-filings";
 
 const roots: string[] = [];
 afterEach(async () => {
@@ -126,5 +126,50 @@ describe("cron schedule contract", () => {
     const cfg = JSON.parse(await readFile(path.resolve(__dirname, "../vercel.json"), "utf8")) as { crons: Array<{ path: string; schedule: string }> };
     const hours = cfg.crons.filter((c) => c.path === "/api/cron").map((c) => Number(c.schedule.split(" ")[1]));
     expect(Math.max(...hours)).toBe(LAST_CRON_SLOT_UTC_HOUR);
+  });
+});
+
+describe("fetchOgeRecords against OGE's v3 index", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("advances by the rows the server sent, not the length it asked for (v3 caps a page at 100)", async () => {
+    const all = Array.from({ length: 5 }, (_, i) => ({
+      type: "278 Transaction",
+      name: `Filer ${i}`,
+      agency: "",
+      title: "",
+      level: "Level I",
+      docDate: `2026-10-0${i + 1}T00:00:00`,
+    }));
+    const calls: string[] = [];
+    vi.stubGlobal("fetch", async (url: string) => {
+      calls.push(url);
+      const start = Number(new URL(url).searchParams.get("start"));
+      return new Response(
+        JSON.stringify({ draw: 0, recordsTotal: 5, recordsFiltered: 5, data: all.slice(start, start + 2) }),
+        { headers: { "content-type": "application/json;charset=UTF-8" } }
+      );
+    });
+
+    const { records, totalRecords } = await fetchOgeRecords({ pageSize: 1000, delayMs: 0 });
+
+    expect(totalRecords).toBe(5);
+    expect(records.map((r) => r.name)).toEqual(all.map((r) => r.name));
+    expect(calls.map((u) => new URL(u).searchParams.get("start"))).toEqual(["0", "2", "4"]);
+    expect(calls[0]).toContain("/API.xsp/v3/rest?");
+  });
+
+  it("names an HTML answer instead of parsing it, without retrying", async () => {
+    let calls = 0;
+    vi.stubGlobal("fetch", async () => {
+      calls++;
+      return new Response(
+        "<!DOCTYPE HTML PUBLIC><html><body>This page is used to allow access to REST Services.</body></html>",
+        { headers: { "content-type": "text/html;charset=utf-8" } }
+      );
+    });
+
+    await expect(fetchOgeRecords({ delayMs: 0 })).rejects.toThrow(/text\/html.*instead of JSON/);
+    expect(calls).toBe(1);
   });
 });

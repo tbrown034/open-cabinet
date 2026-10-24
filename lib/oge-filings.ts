@@ -1,8 +1,17 @@
 import { mkdir, readdir, readFile, writeFile } from "fs/promises";
 import path from "path";
 
+/** OGE's public index. The service moved from /v2/rest to /v3/rest on or
+ * about Oct 3, 2026: v2 now answers every request with an XPages HTML shell
+ * ("This page is used to allow access to REST Services"), which broke the
+ * daily monitor for three weeks. v3 keeps the v2 shape (draw, recordsTotal,
+ * recordsFiltered, data) but serves at most 100 records a page whatever
+ * `length` asks for. */
 export const OGE_API_BASE =
-  "https://extapps2.oge.gov/201/Presiden.nsf/API.xsp/v2/rest";
+  "https://extapps2.oge.gov/201/Presiden.nsf/API.xsp/v3/rest";
+
+/** OGE's v3 index returns no more than this many records a page. */
+export const OGE_PAGE_CAP = 100;
 
 export const MIN_DOC_DATE = "2025-02-01";
 
@@ -130,6 +139,12 @@ function isInScope(docDate: string): boolean {
   return docDate.slice(0, 10) >= MIN_DOC_DATE;
 }
 
+/** A non-JSON answer from the index is a changed endpoint, not a blip:
+ * retrying it only delays the alert. */
+class OgeNonJsonResponseError extends Error {
+  readonly permanent = true;
+}
+
 async function fetchJsonWithTimeout(url: string, timeoutMs: number) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), timeoutMs);
@@ -138,10 +153,17 @@ async function fetchJsonWithTimeout(url: string, timeoutMs: number) {
     const res = await fetch(url, {
       cache: "no-store",
       signal: controller.signal,
-      headers: { "User-Agent": "OpenCabinet/1.0" },
+      headers: { "User-Agent": "OpenCabinet/1.0", Accept: "application/json" },
     });
     if (!res.ok) {
       throw new Error(`OGE API returned HTTP ${res.status}`);
+    }
+    const contentType = res.headers.get("content-type") ?? "";
+    if (!/json/i.test(contentType)) {
+      const head = (await res.text()).slice(0, 80).replace(/\s+/g, " ").trim();
+      throw new OgeNonJsonResponseError(
+        `OGE API returned ${contentType || "no content type"} instead of JSON from ${url} — the endpoint path has probably moved again (v2 began serving an HTML page on Oct 3, 2026). Body starts: ${head}`
+      );
     }
     return await res.json();
   } finally {
@@ -157,6 +179,7 @@ async function fetchJsonWithRetries(url: string, timeoutMs: number) {
       return await fetchJsonWithTimeout(url, timeoutMs);
     } catch (err) {
       lastError = err as Error;
+      if ((err as { permanent?: boolean }).permanent) throw err;
       if (attempt === 4) break;
       await new Promise((resolve) => setTimeout(resolve, attempt * 3000));
     }
@@ -166,8 +189,8 @@ async function fetchJsonWithRetries(url: string, timeoutMs: number) {
 }
 
 export async function fetchOgeRecords({
-  pageSize = 1000,
-  delayMs = 2000,
+  pageSize = OGE_PAGE_CAP,
+  delayMs = 250,
   timeoutMs = 30000,
   log,
 }: {
@@ -207,7 +230,10 @@ export async function fetchOgeRecords({
     }
 
     allRecords = allRecords.concat(data.data as OGERecord[]);
-    start += pageSize;
+    // Advance by what the server actually sent. v3 caps a page at 100
+    // records whatever `length` asks for; stepping by the requested size
+    // would skip the rest of every block and report a shrunken index.
+    start += data.data.length;
 
     if (totalRecords !== null && start >= totalRecords) break;
     if (delayMs > 0) {
