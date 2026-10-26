@@ -133,11 +133,19 @@ async function main() {
     console.log(` confirmed ${entry.confirmedIndexes.length} / disputed ${entry.disputedIndexes.length} / not found ${entry.notFoundIndexes.length} / missing on page ${entry.missing.length}  $${cost.toFixed(2)}`);
   }
   console.log(`\nModel spend this run: $${spend.usd.toFixed(2)} over ${spend.calls} calls.`);
-  const flagged = Object.values(readGrokAuditLog()?.filings ?? {}).filter((f) => f.disputedIndexes.length || f.missing.length || f.notFoundIndexes.length);
-  if (flagged.length && plan.length) {
+  // Only this run's findings. Filtering the whole log meant every run
+  // re-reported the entire history (six such emails on Sep 23 and 24, all
+  // unread). The plan already skips filings audited against the same
+  // candidate, so the filings audited this run are the new findings.
+  const auditedThisRun = new Set(plan.map((p) => p.e.sourceUrl));
+  const flagged = Object.entries(readGrokAuditLog()?.filings ?? {})
+    .filter(([url]) => auditedThisRun.has(url))
+    .map(([, f]) => f)
+    .filter((f) => f.disputedIndexes.length || f.missing.length || f.notFoundIndexes.length);
+  if (flagged.length) {
     await notify({
       type: "model_disagreement",
-      headline: `Audit lane: ${flagged.length} filings with rows for a person`,
+      headline: `Audit lane: ${flagged.length} filings audited this run have rows for a person`,
       summary: flagged.map((f) => `${f.slug} ${f.pdfFile}: ${f.disputedIndexes.length} disputed, ${f.notFoundIndexes.length} not found, ${f.missing.length} on the page but not in the data`).join("\n"),
     });
   }

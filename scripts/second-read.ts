@@ -123,11 +123,21 @@ async function main() {
     console.log(` agree ${entry.agreedIndexes.length} / differ ${entry.disputedIndexes.length} / unread ${entry.unreadIndexes.length} / extra ${entry.extraRows.length}  $${entry.costUsd.toFixed(2)}`);
   }
   console.log(`\nModel spend this run: $${spend.usd.toFixed(2)} over ${spend.calls} calls.`);
-  const disputed = Object.values(readSecondReadLog()?.filings ?? {}).filter((f) => f.failed || f.disputedIndexes.length || f.extraRows.length);
-  if (disputed.length && plan.length) {
+  // Only this run's findings. The old version filtered the whole log, so
+  // every run re-reported the entire history: six emails on Sep 23 and 24
+  // repeating the same filings, none of them read. The plan already
+  // excludes filings compared against the same candidate before, so the
+  // filings read this run are exactly the findings that are new.
+  const readThisRun = new Set(plan.map((p) => p.e.sourceUrl!));
+  const log2 = readSecondReadLog()?.filings ?? {};
+  const disputed = Object.entries(log2)
+    .filter(([url]) => readThisRun.has(url))
+    .map(([, f]) => f)
+    .filter((f) => f.failed || f.disputedIndexes.length || f.extraRows.length);
+  if (disputed.length) {
     await notify({
       type: "model_disagreement",
-      headline: `Second-read lane: ${disputed.length} filings with rows for a person`,
+      headline: `Second-read lane: ${disputed.length} filings read this run have rows for a person`,
       summary: disputed.map((f) => `${f.slug} ${f.pdfFile}: ${f.disputedIndexes.length} disputed, ${f.extraRows.length} extra, ${f.unreadIndexes.length} unread${f.failed ? `; ${f.failed}` : ""}`).join("\n"),
     });
   }

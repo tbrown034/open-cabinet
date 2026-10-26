@@ -1,0 +1,158 @@
+/**
+ * The weekly health line, and the rule for when a repeating pipeline
+ * error is worth another email.
+ *
+ * Both exist for the same reason. Open Cabinet's monitor died on Oct 3,
+ * 2026 and nobody noticed for 21 days, while the same "[URGENT] Pipeline
+ * Error" arrived 23 times and was read none of them. Emailing only on
+ * bad news makes silence ambiguous: it reads the same whether everything
+ * is fine or the whole thing is down.
+ *
+ * So one email has to arrive every week whatever happens, and a failure
+ * that has already been reported stops repeating. Silence then means
+ * something.
+ *
+ * Both functions here are pure. The cron route gathers the numbers; this
+ * file decides and words them.
+ */
+import { describeMonth, monthKey, type SpendLedger } from "./spend-ledger";
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/** How long a pipeline error stays quiet before it is worth saying again. */
+export const ERROR_REPEAT_DAYS = 3;
+
+export interface LastErrorEmail {
+  /** The error text that email carried. */
+  error: string;
+  /** When it was sent, ISO. */
+  at: string;
+}
+
+/**
+ * Whether to email about a pipeline failure.
+ *
+ * The first failure always emails. After that, only a changed error text
+ * or three days of the same one. A failure that is still the same
+ * failure from an hour ago is not news; the weekly health line is what
+ * covers the gap.
+ */
+export function shouldEmailPipelineError(
+  error: string,
+  last: LastErrorEmail | null,
+  now: Date = new Date()
+): { send: boolean; reason: string } {
+  if (!last) return { send: true, reason: "first failure since the last successful report" };
+  if (last.error !== error) return { send: true, reason: "the error text changed" };
+  const elapsed = now.getTime() - new Date(last.at).getTime();
+  if (!Number.isFinite(elapsed)) return { send: true, reason: "the last error email has no readable timestamp" };
+  if (elapsed >= ERROR_REPEAT_DAYS * DAY_MS) {
+    return { send: true, reason: `the same error has persisted for ${Math.floor(elapsed / DAY_MS)} days` };
+  }
+  return { send: false, reason: `the same error was already reported ${Math.floor(elapsed / (60 * 60 * 1000))} hours ago` };
+}
+
+export interface HeldFiling {
+  officialName: string;
+  /** The filing's own date, when the queue recorded one. */
+  filingDate: string | null;
+  /** When the hold was opened, ISO. */
+  createdAt: string;
+  holding: string;
+}
+
+export interface PublishedEntry {
+  date: string;
+  officials: number;
+  trades: number;
+}
+
+export interface HealthInput {
+  now: Date;
+  /** Cron runs started in the last seven days, and how many finished. */
+  runsAttempted: number;
+  runsSucceeded: number;
+  /** Published /filings entries dated within the last seven days. */
+  publishedThisWeek: PublishedEntry[];
+  /** Every open hold, however old. */
+  held: HeldFiling[];
+  subscribers: { active: number; pending: number };
+  spend: SpendLedger;
+  /**
+   * How many officials a built-but-unsent subscriber digest would cover,
+   * or null when the check could not run. The cron used to nudge about
+   * this twice a day for as long as the digest sat there; it is a
+   * standing state, so it belongs in a weekly line instead.
+   */
+  digestWaiting?: number | null;
+}
+
+/** Whole days between an ISO timestamp and now, floored at 0. */
+export function ageInDays(since: string, now: Date): number {
+  const then = new Date(since).getTime();
+  if (!Number.isFinite(then)) return 0;
+  return Math.max(0, Math.floor((now.getTime() - then) / DAY_MS));
+}
+
+function plural(n: number, one: string, many = `${one}s`): string {
+  return `${n} ${n === 1 ? one : many}`;
+}
+
+/**
+ * The Sunday email. It says what ran, what is waiting and what it cost,
+ * and it arrives whether or not any of those numbers are interesting,
+ * because its arrival is the signal.
+ */
+export function renderHealthLine(input: HealthInput): { headline: string; summary: string } {
+  const { now, runsAttempted, runsSucceeded, publishedThisWeek, held, subscribers, spend, digestWaiting } = input;
+  const failed = Math.max(0, runsAttempted - runsSucceeded);
+  const trades = publishedThisWeek.reduce((n, e) => n + e.trades, 0);
+
+  const headline =
+    runsAttempted === 0
+      ? "Weekly check: the monitor did not run this week"
+      : failed > 0
+      ? `Weekly check: ${runsSucceeded} of ${runsAttempted} monitor runs succeeded, ${plural(held.length, "filing")} held`
+      : `Weekly check: monitor healthy, ${plural(held.length, "filing")} held`;
+
+  const lines: string[] = [];
+
+  lines.push(
+    runsAttempted === 0
+      ? "Monitor: no runs started in the last seven days. Nothing checked OGE. This is the line to act on."
+      : `Monitor: ${runsAttempted} runs started in the last seven days, ${runsSucceeded} finished, ${failed} failed.`
+  );
+
+  lines.push(
+    publishedThisWeek.length === 0
+      ? "Published: nothing new went up this week."
+      : `Published: ${plural(publishedThisWeek.length, "entry", "entries")} covering ${plural(trades, "new trade")}.\n${publishedThisWeek
+          .map((e) => `  ${e.date}: ${plural(e.officials, "official")}, ${plural(e.trades, "trade")}`)
+          .join("\n")}`
+  );
+
+  lines.push(
+    held.length === 0
+      ? "Held for a person: nothing waiting."
+      : `Held for a person: ${plural(held.length, "filing")}. Oldest first.\n${[...held]
+          .sort((a, b) => a.createdAt.localeCompare(b.createdAt))
+          .map((h) => {
+            const days = ageInDays(h.createdAt, now);
+            const filed = h.filingDate ? `, filing dated ${h.filingDate}` : "";
+            return `  ${h.officialName}${filed}: waiting ${plural(days, "day")}. ${h.holding}`;
+          })
+          .join("\n")}`
+  );
+
+  lines.push(`Subscribers: ${subscribers.active} confirmed, ${subscribers.pending} pending confirmation.`);
+
+  if (typeof digestWaiting === "number" && digestWaiting > 0) {
+    lines.push(`Digest waiting: ${plural(digestWaiting, "official")} with new trades are built and unsent. Review and send at /admin.`);
+  }
+  // The month is the run's own, not the wall clock, so a line rendered
+  // for a past run reports the month that run belonged to.
+  const month = monthKey(now);
+  lines.push(`Model spend in ${month}: ${describeMonth(spend, month)}. These are estimates from the price tables in the code, not invoices.`);
+
+  return { headline, summary: lines.join("\n\n") };
+}

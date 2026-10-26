@@ -10,8 +10,16 @@
  * - low_confidence: parser returned confidence < 0.8
  * - model_disagreement: cross-provider verification found differences
  * - new_filings: informational — new data was found and parsed
+ * - filing_published: one filing went up without a person. No caller
+ *   yet: the autopilot publish path is not built. The type exists so
+ *   that path adds a call rather than a vocabulary.
+ * - health_check: the Sunday line. Runs, holds, subscribers, spend. It
+ *   arrives whether or not the news is interesting, because its arrival
+ *   is the signal that the system is alive (see lib/health-line.ts).
  * - feedback: public user submitted feedback/bug report
- * - alert_signup: public user requested filing alerts
+ * - alert_signup: public user requested filing alerts. Routine signups
+ *   stopped emailing on Oct 25, 2026; the weekly line carries the count
+ *   and this type is now only for a confirmation that failed to send.
  * - digest_sent: a subscriber digest send completed — admin receipt
  */
 import { ADMIN_EMAIL, ALERTS_FROM } from "@/lib/email-config";
@@ -23,6 +31,8 @@ type AlertType =
   | "low_confidence"
   | "model_disagreement"
   | "new_filings"
+  | "filing_published"
+  | "health_check"
   | "validation_failure"
   | "review_request"
   | "feedback"
@@ -35,6 +45,8 @@ const SUBJECT_MAP: Record<AlertType, string> = {
   low_confidence: "Low Confidence Parse",
   model_disagreement: "Model Disagreement",
   new_filings: "New Filings Parsed",
+  filing_published: "Filing Published",
+  health_check: "Weekly Health Check",
   validation_failure: "Validation Failed",
   review_request: "Review Needed",
   feedback: "User Feedback",
@@ -48,6 +60,8 @@ const PRIORITY_MAP: Record<AlertType, "high" | "normal" | "low"> = {
   low_confidence: "normal",
   model_disagreement: "normal",
   new_filings: "low",
+  filing_published: "low",
+  health_check: "low",
   validation_failure: "high",
   review_request: "high",
   feedback: "normal",

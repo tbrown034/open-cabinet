@@ -7,8 +7,24 @@
  * Protected by CRON_SECRET to prevent unauthorized triggers.
  * Vercel Cron sends this automatically in the Authorization header.
  *
- * Config in vercel.json: two slots, 10:00 and 14:00 UTC. A failure at the first
- * slot is recorded but not emailed; the 14:00 run is the retry.
+ * Config in vercel.json: two slots, 10:00 and 14:00 UTC.
+ *
+ * What it emails, after Oct 25, 2026:
+ *  - New filings found, or a tracked report no longer listed by OGE. Both
+ *    are things a person acts on, because ingestion is started by hand.
+ *  - A pipeline failure, on the first one and then only when the error
+ *    text changes or three days pass (lib/health-line.ts). The same
+ *    "[URGENT] Pipeline Error" arrived 23 times between Oct 3 and Oct 24
+ *    and was read none of them.
+ *  - On Sunday, at the last slot, the weekly health line. It arrives
+ *    whether or not the news is interesting, so that silence from this
+ *    route means something. The monitor was dead for 21 days in October
+ *    and nothing said so.
+ *
+ * What it no longer emails: a daily nudge that a subscriber digest is
+ * waiting. digestNote is non-empty for as long as an unsent digest sits
+ * there, so it fired twice a day forever. The note still rides along when
+ * an email is going out anyway; it never triggers one.
  */
 import { NextRequest, NextResponse } from "next/server";
 import { timingSafeEqual } from "node:crypto";
@@ -19,7 +35,6 @@ import {
   diffNewFilings,
   fetchOgeRecords,
   indexLooksIncomplete,
-  LAST_CRON_SLOT_UTC_HOUR,
   retrySlotPending,
   getTargetFilings,
   loadDiscoveredFilingUrls,
@@ -28,8 +43,125 @@ import {
   reconcileKnownFilings,
 } from "@/lib/oge-filings";
 import { readSourceAvailability, sourceKey } from "@/lib/source-availability";
+import { listOpenReviews } from "@/lib/review-queue";
+import { readSpendLedger } from "@/lib/spend-ledger";
+import {
+  renderHealthLine,
+  shouldEmailPipelineError,
+  type HealthInput,
+  type LastErrorEmail,
+} from "@/lib/health-line";
 
 export const maxDuration = 300; // 5 minutes (Vercel Pro)
+
+const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+
+/**
+ * The last pipeline-error email this route sent, read back out of the
+ * pipelineRuns rows it already writes. No new table: the errors column is
+ * JSON, and a run that emailed stamps `emailedAt` into its own entry.
+ */
+async function lastPipelineErrorEmail(
+  db: ReturnType<typeof getDb>,
+  excludeRunId: number
+): Promise<LastErrorEmail | null> {
+  const { and, desc, eq, ne } = await import("drizzle-orm");
+  const { pipelineRuns } = await import("@/lib/schema");
+  const rows = await db
+    .select({ errors: pipelineRuns.errors })
+    .from(pipelineRuns)
+    .where(and(eq(pipelineRuns.trigger, "cron"), eq(pipelineRuns.status, "failed"), ne(pipelineRuns.id, excludeRunId)))
+    .orderBy(desc(pipelineRuns.id))
+    .limit(30);
+  for (const row of rows) {
+    const entry = (row.errors as Array<{ error?: string; emailedAt?: string }> | null)?.[0];
+    if (entry?.emailedAt && entry.error) return { error: entry.error, at: entry.emailedAt };
+  }
+  return null;
+}
+
+/**
+ * The Sunday health line, sent at the last cron slot of the day so it
+ * goes out once. It must arrive whatever the news is: emailing only on
+ * bad news made silence ambiguous, and the monitor was dead for 21 days
+ * in October with nobody noticing.
+ *
+ * Idempotence without a new table: a run that sends stamps
+ * `healthEmailedAt` into its own tokenUsage JSON, and this checks today's
+ * earlier cron runs for that stamp before sending again.
+ */
+async function maybeSendHealthLine(
+  db: ReturnType<typeof getDb>,
+  runId: number,
+  digestWaiting: number | null,
+  now: Date = new Date()
+): Promise<boolean> {
+  if (now.getUTCDay() !== 0 || retrySlotPending(now)) return false;
+
+  const { and, desc, eq, gte } = await import("drizzle-orm");
+  const { alertSignups, pipelineRuns } = await import("@/lib/schema");
+
+  const startOfDay = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  const alreadySent = await db
+    .select({ tokenUsage: pipelineRuns.tokenUsage })
+    .from(pipelineRuns)
+    .where(and(eq(pipelineRuns.trigger, "cron"), gte(pipelineRuns.ranAt, startOfDay)))
+    .orderBy(desc(pipelineRuns.id))
+    .limit(10);
+  if (alreadySent.some((r) => (r.tokenUsage as { healthEmailedAt?: string } | null)?.healthEmailedAt)) return false;
+
+  const weekAgo = new Date(now.getTime() - WEEK_MS);
+  const weekRuns = await db
+    .select({ status: pipelineRuns.status })
+    .from(pipelineRuns)
+    .where(and(eq(pipelineRuns.trigger, "cron"), gte(pipelineRuns.ranAt, weekAgo)));
+
+  const signups = await db.select({ status: alertSignups.status }).from(alertSignups);
+
+  const { getPublicUpdates } = await import("@/lib/updates");
+  const weekAgoDate = weekAgo.toISOString().slice(0, 10);
+  const published = (await getPublicUpdates())
+    .filter((u) => u.date >= weekAgoDate)
+    .map((u) => ({ date: u.date, officials: u.officialCount, trades: u.tradeCount }));
+
+  const input: HealthInput = {
+    now,
+    runsAttempted: weekRuns.length,
+    runsSucceeded: weekRuns.filter((r) => r.status === "completed").length,
+    publishedThisWeek: published,
+    held: listOpenReviews().map((i) => ({
+      officialName: i.officialName,
+      filingDate: i.filing.date,
+      createdAt: i.createdAt,
+      holding: i.holding,
+    })),
+    subscribers: {
+      active: signups.filter((s) => s.status === "confirmed" || s.status === "active").length,
+      pending: signups.filter((s) => s.status === "pending").length,
+    },
+    spend: readSpendLedger(),
+    digestWaiting,
+  };
+
+  const { headline, summary } = renderHealthLine(input);
+  await notify({ type: "health_check", headline, summary });
+
+  const { eq: eqId } = await import("drizzle-orm");
+  const [current] = await db
+    .select({ tokenUsage: pipelineRuns.tokenUsage })
+    .from(pipelineRuns)
+    .where(eqId(pipelineRuns.id, runId));
+  await db
+    .update(pipelineRuns)
+    .set({
+      tokenUsage: {
+        ...((current?.tokenUsage as Record<string, unknown> | null) ?? {}),
+        healthEmailedAt: now.toISOString(),
+      },
+    })
+    .where(eqId(pipelineRuns.id, runId));
+  return true;
+}
 
 export async function GET(request: NextRequest) {
   // Verify the request is from Vercel Cron
@@ -154,6 +286,9 @@ export async function GET(request: NextRequest) {
     // Nudge: is there a subscriber digest ready to send? (Built from parsed JSON
     // + the notifiedFilings ledger — sends nothing here, just reports.)
     let digestNote = "";
+    /** Officials a built-but-unsent digest would cover; null if the check
+     * could not run. Reported in the Sunday line, never on its own. */
+    let digestOfficialsWaiting: number | null = null;
     try {
       const { buildDigest } = await import("@/lib/digest");
       // Scope the draft exactly like /admin's send path (newest published
@@ -162,15 +297,20 @@ export async function GET(request: NextRequest) {
       const { getSendScope } = await import("@/lib/updates");
       const since = await getSendScope();
       const draft = await buildDigest(since ? { ingestedOnOrAfter: since } : {});
+      digestOfficialsWaiting = draft.empty ? 0 : draft.items.length;
       if (!draft.empty) {
         digestNote = `\n\n${draft.items.length} official${draft.items.length === 1 ? "" : "s"} with new trades are ready to send to subscribers — review and send at /admin.`;
       }
     } catch (e) {
       console.warn("[cron] digest draft check failed:", (e as Error).message);
     }
-    // Quiet on all-clear runs: the pipelineRuns row is the record. Email only
-    // for new filings, newly missing source listings, or a waiting digest.
-    if (newFilings.length > 0 || digestNote || sourceNote) {
+    // Quiet on all-clear runs: the pipelineRuns row is the record. A waiting
+    // digest is deliberately NOT a trigger: digestNote stays non-empty until
+    // someone sends the digest, so including it here meant two emails a day
+    // for as long as a digest sat unsent. New filings and a missing source
+    // listing are events; a waiting digest is a standing state, and the
+    // Sunday line is where a standing state belongs.
+    if (newFilings.length > 0 || sourceNote) {
       await notify({
         type: "new_filings",
         headline:
@@ -196,9 +336,12 @@ export async function GET(request: NextRequest) {
       });
     }
 
+    const healthSent = await maybeSendHealthLine(db, run.id, digestOfficialsWaiting);
+
     return NextResponse.json({
       status: "completed",
       runId: run.id,
+      healthLineSent: healthSent,
       totalOgeRecords: totalRecords,
       target278TFilings: targetFilings.length,
       newFilingsFound: newFilings.length,
@@ -214,15 +357,72 @@ export async function GET(request: NextRequest) {
     // "fetch failed" alone says nothing; the cause chain (ETIMEDOUT, ECONNRESET,
     // ENOTFOUND, a TLS error) says whether OGE was down or DNS broke.
     const message = describeFetchError(err);
-    // vercel.json runs this route at 10:00 and 14:00 UTC. A failure at the
-    // first slot has a retry coming; the pipelineRuns row records it and the
-    // email waits. Both Sept 2026 failures were 10:00 UTC outages at OGE that
-    // the 14:00 retry cleared.
+    // vercel.json runs this route at 10:00 and 14:00 UTC.
+    //
+    // Until Oct 25, 2026 a 10:00 failure only wrote a console warning and
+    // waited for the 14:00 retry. That suppressed a real first failure for
+    // four hours, while a failure that persisted emailed twice a day
+    // forever: the same error arrived 23 times between Oct 3 and Oct 24.
+    //
+    // Now the first failure emails whatever slot it happens in, and after
+    // that only a changed error text or three days of the same one.
+    // shouldEmailPipelineError holds the rule; the Sunday health line
+    // covers the quiet stretch in between.
     const retryPending = retrySlotPending();
     let earlierFailureNote = "";
+    let lastEmail: LastErrorEmail | null = null;
     if (runId && db) {
       try {
         const { desc, eq, ne, and } = await import("drizzle-orm");
+        const { pipelineRuns } = await import("@/lib/schema");
+        const [thisRun] = await db
+          .select({ ranAt: pipelineRuns.ranAt })
+          .from(pipelineRuns)
+          .where(eq(pipelineRuns.id, runId));
+        const [previous] = await db
+          .select({ status: pipelineRuns.status, ranAt: pipelineRuns.ranAt, errors: pipelineRuns.errors })
+          .from(pipelineRuns)
+          .where(and(eq(pipelineRuns.trigger, "cron"), ne(pipelineRuns.id, runId)))
+          .orderBy(desc(pipelineRuns.id))
+          .limit(1);
+        const sixHours = 6 * 60 * 60 * 1000;
+        if (
+          previous?.status === "failed" &&
+          thisRun?.ranAt &&
+          previous.ranAt &&
+          thisRun.ranAt.getTime() - previous.ranAt.getTime() < sixHours
+        ) {
+          const prevError = (previous.errors as Array<{ error?: string }> | null)?.[0]?.error ?? "unknown";
+          earlierFailureNote = `\n\nThe earlier check today also failed (${prevError}). No successful OGE check today.`;
+        }
+        lastEmail = await lastPipelineErrorEmail(db, runId);
+      } catch {
+        // The notification below is the durable failure signal. With no
+        // readable history, lastEmail stays null and this failure emails.
+      }
+    }
+
+    const decision = shouldEmailPipelineError(message, lastEmail);
+    if (decision.send) {
+      await notify({
+        type: "pipeline_error",
+        details: `Cron job failed: ${message}${earlierFailureNote}\n\nEmailed because ${decision.reason}. The same error will stay quiet for three days unless its text changes; the Sunday health line reports it meanwhile.`,
+        metadata: {
+          duration: `${((Date.now() - startTime) / 1000).toFixed(1)}s`,
+          environment: process.env.VERCEL_ENV || "local",
+          retryPending,
+        },
+      });
+    } else {
+      console.warn(`[cron] OGE check failed, not emailing: ${decision.reason}. ${message}`);
+    }
+
+    // Written after the decision so the row records whether it emailed.
+    // A run whose own error is not emailed must not look like the last
+    // report, or the three-day clock would restart on every failure.
+    if (runId && db) {
+      try {
+        const { eq } = await import("drizzle-orm");
         const { pipelineRuns } = await import("@/lib/schema");
         await db
           .update(pipelineRuns)
@@ -230,53 +430,26 @@ export async function GET(request: NextRequest) {
             status: "failed",
             duration: Date.now() - startTime,
             completedAt: new Date(),
-            errors: [{ step: "cron", error: message, retryPending }],
+            errors: [
+              {
+                step: "cron",
+                error: message,
+                retryPending,
+                ...(decision.send ? { emailedAt: new Date().toISOString() } : {}),
+              },
+            ],
           })
           .where(eq(pipelineRuns.id, runId));
-        if (!retryPending) {
-          const [thisRun] = await db
-            .select({ ranAt: pipelineRuns.ranAt })
-            .from(pipelineRuns)
-            .where(eq(pipelineRuns.id, runId));
-          const [previous] = await db
-            .select({ status: pipelineRuns.status, ranAt: pipelineRuns.ranAt, errors: pipelineRuns.errors })
-            .from(pipelineRuns)
-            .where(and(eq(pipelineRuns.trigger, "cron"), ne(pipelineRuns.id, runId)))
-            .orderBy(desc(pipelineRuns.id))
-            .limit(1);
-          const sixHours = 6 * 60 * 60 * 1000;
-          if (
-            previous?.status === "failed" &&
-            thisRun?.ranAt &&
-            previous.ranAt &&
-            thisRun.ranAt.getTime() - previous.ranAt.getTime() < sixHours
-          ) {
-            const prevError = (previous.errors as Array<{ error?: string }> | null)?.[0]?.error ?? "unknown";
-            earlierFailureNote = `\n\nThe earlier check today also failed (${prevError}). No successful OGE check today.`;
-          }
-        }
       } catch {
-        // The notification below is the durable failure signal.
+        // The notification above is the durable failure signal.
       }
-    }
-
-    if (retryPending) {
-      console.warn(`[cron] OGE check failed, retry pending at ${LAST_CRON_SLOT_UTC_HOUR}:00 UTC: ${message}`);
-    } else {
-      await notify({
-        type: "pipeline_error",
-        details: `Cron job failed: ${message}${earlierFailureNote}`,
-        metadata: {
-          duration: `${((Date.now() - startTime) / 1000).toFixed(1)}s`,
-          environment: process.env.VERCEL_ENV || "local",
-        },
-      });
     }
 
     return NextResponse.json(
       {
         error: message,
         retryPending,
+        emailed: decision.send,
         duration: `${((Date.now() - startTime) / 1000).toFixed(1)}s`,
       },
       { status: 500 }

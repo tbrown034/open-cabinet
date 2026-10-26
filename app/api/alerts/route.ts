@@ -233,25 +233,31 @@ export async function POST(req: Request) {
       }
     }
 
+    // A routine signup is not something a person does anything about, and
+    // about 25 of these arrived a month and were read for curiosity. The
+    // Sunday health line carries the confirmed and pending counts instead
+    // (Oct 25, 2026). A confirmation that failed to send is different: that
+    // reader is stuck and a person has to look, so it still emails.
+    //
     // Admin notify is best-effort — defer past the response so it never adds
     // latency to the user's request. Runs even when we return an error below.
-    after(() =>
-      notify({
-        type: "alert_signup",
-        headline: sendFailed
-          ? "Filing-alert signup — confirmation send FAILED"
-          : "New filing-alert signup (pending confirmation)",
-        summary: `${email} is following ${officialSlug ? officialSlug : "all officials"}. ${outcome}.`,
-        metadata: {
-          email,
-          alertType,
-          follows: officialSlug ?? "all",
-          sourcePage: sourcePage ?? "unknown",
-          officialSlug: officialSlug ?? "none",
-          ip,
-        },
-      })
-    );
+    if (sendFailed) {
+      after(() =>
+        notify({
+          type: "alert_signup",
+          headline: "Filing-alert signup — confirmation send FAILED",
+          summary: `${email} is following ${officialSlug ? officialSlug : "all officials"}. ${outcome}.`,
+          metadata: {
+            email,
+            alertType,
+            follows: officialSlug ?? "all",
+            sourcePage: sourcePage ?? "unknown",
+            officialSlug: officialSlug ?? "none",
+            ip,
+          },
+        })
+      );
+    }
 
     // A send failure is not enumeration-sensitive (the lookup paths above stay
     // generic), so tell the user plainly that the email didn't go out.
