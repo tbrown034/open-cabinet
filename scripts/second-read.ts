@@ -107,7 +107,7 @@ async function main() {
         primaryUnits: (candidate.units ?? null) as Parameters<typeof secondReadFiling>[0]["primaryUnits"],
         units, parserVersion: PARSER_VERSION, systemPrompt: SYSTEM_PROMPT, extractionPrompt: EXTRACTION_PROMPT,
         read: (unitPath) => parsePdf(unitPath, SECOND_READ_MODEL, { asImages: true }),
-        onSpend: recordSpend,
+        onSpend: (usd) => recordSpend(usd, "openai"),
         onProgress: () => process.stdout.write("."),
       });
     } catch (err) {

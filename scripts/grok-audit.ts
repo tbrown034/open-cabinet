@@ -102,7 +102,7 @@ async function main() {
         try {
           const result = await auditPages({ pdfPath: p.pdfPath, pdfSha256: p.e.pdfSha256!, first: u.first, last: u.last, rows: u.rows });
           if (!result.cached) {
-            await recordSpend(result.usage.estimatedCostUsd);
+            await recordSpend(result.usage.estimatedCostUsd, "xai");
             cost += result.usage.estimatedCostUsd;
             process.stdout.write(".");
           }

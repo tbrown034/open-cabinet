@@ -22,6 +22,14 @@
  * changes. This is how a published filing is re-read to test the path; the
  * merge stage adds rows and is not a way to replace them (see
  * scripts/reverify.ts for that).
+ *
+ * --ceiling <usd> caps what this run may spend on model calls, the same
+ * flag scripts/second-read.ts, scripts/grok-audit.ts and
+ * scripts/reverify.ts take. The ingest ran at a hardcoded $25 until
+ * Oct 25, 2026 and ignored the flag the documentation claimed it had.
+ * The default is still $25 by hand, and $12 when OPEN_CABINET_AUTOPILOT
+ * is "on", because a run nobody is watching should stop sooner and ask.
+ * A month's running total is a separate brake; see lib/spend-ledger.ts.
  */
 import { readFile, writeFile, readdir } from "fs/promises";
 import { existsSync } from "fs";
@@ -49,11 +57,13 @@ import {
   type ParsedTransaction,
   type SourceFiling,
 } from "../lib/ingest-stages";
+import { describeMonth, ingestCeilingUsd, readSpendLedger } from "../lib/spend-ledger";
 
 dotenv.config({ path: ".env.local" });
 
 stageOptions.forceReparse = process.argv.includes("--force-reparse");
 const PARSE_ONLY = process.argv.includes("--parse-only");
+stageOptions.ceilingUsd = ingestCeilingUsd(process.argv.slice(2), process.env.OPEN_CABINET_AUTOPILOT);
 /** Filings the publication gate held for a person this run. Reported at the end. */
 const heldForAPerson: string[] = [];
 
@@ -355,6 +365,7 @@ async function handOffForPublish(
 
 async function main() {
   console.log("\n=== Ingest New Filings ===\n");
+  console.log(`Run ceiling $${stageOptions.ceilingUsd}${process.env.OPEN_CABINET_AUTOPILOT === "on" ? " (autopilot)" : ""}; month to date ${describeMonth(readSpendLedger())}\n`);
 
   const { filingsBySlug, targetFilings } = await findNewFilings();
   const newFilings = filingsBySlug;

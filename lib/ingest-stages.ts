@@ -49,6 +49,17 @@ import { findDecidedMerge, openReviewItem, problemsFromCrosscheck } from "./revi
 import { applyCorrections, readCorrections } from "./corrections";
 import { notify } from "./notify";
 import { PdfRequestTooLargeError } from "./pdf/request-size";
+import {
+  assertMonthlyBudget,
+  describeMonth,
+  MONTHLY_CAP_USD,
+  MonthlyBudgetError,
+  monthKey,
+  monthTotal,
+  overMonthlyCap,
+  recordLedgerSpend,
+  type SpendProvider,
+} from "./spend-ledger";
 import type { TargetFiling } from "./oge-filings";
 
 export type { ParsedTransaction };
@@ -73,17 +84,35 @@ export class SpendCeilingError extends Error {
   }
 }
 
-/** Record a paid call. Throws when the next call would pass the ceiling,
- * after notifying the admin address once. */
-export async function recordSpend(usd: number): Promise<void> {
+/**
+ * Record a paid call against two brakes: the per-run ceiling in this
+ * process, and the provider's running total for the calendar month in
+ * data/meta/spend-ledger.json. Either one throws, after notifying the
+ * admin address once.
+ *
+ * The ledger is written before either check, so a call that trips a
+ * brake is still counted: the money was spent whatever happens next.
+ */
+export async function recordSpend(usd: number, provider: SpendProvider = "anthropic"): Promise<void> {
   spend.usd += usd;
   spend.calls += 1;
+  const ledger = recordLedgerSpend(provider, usd);
+  const month = monthKey();
   if (stageOptions.ceilingUsd !== null && spend.usd >= stageOptions.ceilingUsd) {
     const err = new SpendCeilingError(spend.usd, stageOptions.ceilingUsd);
     await notify({
       type: "credits_exhausted",
       headline: `Open Cabinet stopped at its spend ceiling ($${stageOptions.ceilingUsd})`,
-      summary: `${err.message}\n\nCalls this run: ${spend.calls}. Nothing was applied. Rerun with a higher --ceiling to continue; caches keep what was already read.`,
+      summary: `${err.message}\n\nCalls this run: ${spend.calls}. Nothing was applied. Rerun with a higher --ceiling to continue; caches keep what was already read.\n\nMonth to date, ${month}: ${describeMonth(ledger, month)}.`,
+    });
+    throw err;
+  }
+  if (overMonthlyCap(ledger, provider, month)) {
+    const err = new MonthlyBudgetError(provider, monthTotal(ledger, provider, month), MONTHLY_CAP_USD[provider], month);
+    await notify({
+      type: "credits_exhausted",
+      headline: `Open Cabinet hit its monthly ${provider} budget ($${MONTHLY_CAP_USD[provider]})`,
+      summary: `${err.message}\n\nCalls this run: ${spend.calls}. Nothing was applied.\n\nMonth to date, ${month}: ${describeMonth(ledger, month)}.\n\nRaising a cap is an edit to MONTHLY_CAP_USD in lib/spend-ledger.ts, not a command-line flag.`,
     });
     throw err;
   }
@@ -264,6 +293,9 @@ export async function parseUnitWithRetry(
       if (stageOptions.ceilingUsd !== null && spend.usd >= stageOptions.ceilingUsd) {
         throw new SpendCeilingError(spend.usd, stageOptions.ceilingUsd);
       }
+      // The month's running total is the other brake. Checked here, before
+      // the call, so a run that starts over budget pays for nothing.
+      assertMonthlyBudget("anthropic");
       const result = await parsePdf(unit.path);
       // The call is paid for now, whatever happens next: the result is
       // cached (or kept as a rejected read) before the spend is counted,
@@ -598,12 +630,15 @@ export async function checkFiling(
     console.warn(`           no program confirmed ${path.basename(pdfPath)}; second read left to pnpm second-read`);
     return { verdict: "held", reason: "no program could confirm the read; second read not run" };
   }
+  // The second read is the expensive lane, so the month's budget is
+  // checked before it starts rather than after its first chunk.
+  assertMonthlyBudget("openai");
   const { units } = await splitPdfIfNeeded(pdfPath);
   const second = await secondReadFiling({
     slug, pdfPath, pdfSha256: sha256, sourceUrl: filing.pdfUrl, candidateSha256: hashRows(rows),
     primary: rows, units, parserVersion: PARSER_VERSION, systemPrompt: SYSTEM_PROMPT, extractionPrompt: EXTRACTION_PROMPT,
     read: (unitPath) => parsePdf(unitPath, SECOND_READ_MODEL, { asImages: true }),
-    onSpend: recordSpend,
+    onSpend: (usd) => recordSpend(usd, "openai"),
     onProgress: () => process.stdout.write("."),
   });
   recordSecondRead(second, filing.pdfUrl);
