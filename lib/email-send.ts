@@ -175,6 +175,43 @@ function chunk<T>(arr: T[], size: number): T[][] {
 }
 
 /**
+ * Pair a batch response's ids back to the recipients it was sent for, and
+ * refuse to call the chunk sent unless every recipient got one.
+ *
+ * The absence of an `error` used to be the whole test, and the ids were
+ * mapped positionally with `ids[i]?.id ?? ""`. If Resend ever accepted
+ * part of a batch and truncated the rest, or returned a short or ragged
+ * id list, the run flipped to "sent", the notified-filings ledger was
+ * written, and the recipients who got nothing were recorded as mailed.
+ * They would never receive that digest, and nothing would say so.
+ *
+ * So: the count must match the group exactly, and every id must be a
+ * non-empty string. Anything else fails the chunk, which leaves the
+ * ledger unwritten and the run resumable under the same deterministic
+ * idempotency key.
+ */
+export function confirmBatchIds(
+  group: DigestRecipient[],
+  ids: Array<{ id?: string | null }> | null | undefined
+): { ok: true; sent: { email: string; messageId: string }[] } | { ok: false; error: string } {
+  if (!Array.isArray(ids)) {
+    return { ok: false, error: `Resend accepted the batch but returned no message ids for ${group.length} recipient(s); treating the chunk as failed` };
+  }
+  if (ids.length !== group.length) {
+    return { ok: false, error: `Resend returned ${ids.length} message id(s) for ${group.length} recipient(s); treating the chunk as failed rather than recording an unsent recipient as mailed` };
+  }
+  const sent: { email: string; messageId: string }[] = [];
+  for (let i = 0; i < group.length; i++) {
+    const id = ids[i]?.id;
+    if (typeof id !== "string" || id.trim() === "") {
+      return { ok: false, error: `Resend returned no message id for recipient ${i + 1} of ${group.length}; treating the chunk as failed` };
+    }
+    sent.push({ email: group[i].email, messageId: id });
+  }
+  return { ok: true, sent };
+}
+
+/**
  * Send the digest to all recipients via chunked resend.batch.send.
  *
  * Crash-safety: each chunk gets a DETERMINISTIC idempotency key from `sendKey`
@@ -258,11 +295,13 @@ export async function sendDigestBatch(
         chunks.push({ n, idempotencyKey, ok: false, error: error.message, sent: [] });
         return { ok: false, chunks, sent: allSent, error: error.message };
       }
-      // Map positional response ids back to recipients by index.
-      const ids = data?.data ?? [];
-      const sent = group.map((r, i) => ({ email: r.email, messageId: ids[i]?.id ?? "" }));
-      allSent.push(...sent);
-      chunks.push({ n, idempotencyKey, ok: true, sent });
+      const confirmed = confirmBatchIds(group, data?.data);
+      if (!confirmed.ok) {
+        chunks.push({ n, idempotencyKey, ok: false, error: confirmed.error, sent: [] });
+        return { ok: false, chunks, sent: allSent, error: confirmed.error };
+      }
+      allSent.push(...confirmed.sent);
+      chunks.push({ n, idempotencyKey, ok: true, sent: confirmed.sent });
     } catch (err) {
       const message = (err as Error).message;
       chunks.push({ n, idempotencyKey, ok: false, error: message, sent: [] });
