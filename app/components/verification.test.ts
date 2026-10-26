@@ -9,9 +9,9 @@ describe("row verification display", () => {
   it.each([
     [3, "checked", "Checked"],
     [3, "human_verified", "Checked by a person"],
-    [2, "deterministic_agree", "Program agrees, audit pending"],
-    [2, "two_models_agree", "Two models agree, audit pending"],
-    [2, "audit_only", "Audit agrees, program pending"],
+    [2, "deterministic_agree", "Program agrees"],
+    [2, "two_models_agree", "Two models agree"],
+    [2, "audit_only", "Page check agrees"],
     [1, "single_read", "Not yet checked"],
     [0, "disputed", "Under review"],
   ] as const)("shows score %s (%s) as visible text with an expandable note", (score, state, label) => {

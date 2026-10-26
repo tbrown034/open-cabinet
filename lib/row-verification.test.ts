@@ -60,11 +60,14 @@ describe("locating a published row in the parse record", () => {
 describe("deriveRowVerification", () => {
   const base = { slug: "x", parseRecordByUrl: new Map(), entriesByUrl: new Map<string, CrosscheckEntry>() };
 
-  it("scores 2 when a deterministic lane agreed and the audit has not run; 3 once the audit confirms; 0 if it disputes", () => {
+  it("scores 3 when two reads agreed and nothing disputed; the page check still drops a disputed row to 0", () => {
     const rows = [tx({ description: "A" }), tx({ description: "B" }), tx({ description: "C" })];
     const entries = new Map([[URL, entry({ state: "checked_tuple_agreement" })]]);
     const out = deriveRowVerification({ ...base, transactions: rows, entriesByUrl: entries });
-    expect(out.map((v) => [v.score, v.state])).toEqual([[2, "deterministic_agree"], [2, "deterministic_agree"], [2, "deterministic_agree"]]);
+    // Two reads agreeing is the whole gate since Oct 25, 2026; no page
+    // check is required and none ran here.
+    expect(out.map((v) => [v.score, v.state])).toEqual([[3, "checked"], [3, "checked"], [3, "checked"]]);
+    expect(out[0].note).toBe(NOTE.programAndModelAgree);
     const audited = deriveRowVerification({
       ...base,
       transactions: rows,
@@ -96,7 +99,7 @@ describe("deriveRowVerification", () => {
       entriesByUrl: new Map([[URL, entry({ state: "checked_tuple_agreement" })]]),
       parseRecordByUrl: new Map([[URL, [tx({ description: "A" })]]]),
     });
-    expect(out.map((v) => v.score)).toEqual([2, 1]);
+    expect(out.map((v) => v.score)).toEqual([3, 1]);
     expect(out[1].note).toMatch(/does not contain this row/);
   });
 
@@ -121,7 +124,10 @@ describe("deriveRowVerification", () => {
       },
     });
     const out = deriveRowVerification({ ...base, transactions: rows, entriesByUrl: new Map([[URL, e]]), parseRecordByUrl: new Map([[URL, rows]]) });
-    expect(out.map((v) => [v.score, v.state])).toEqual([[2, "deterministic_agree"], [0, "disputed"], [1, "single_read"]]);
+    // Printed row 1: OCR agreed, so two reads agree and nothing ran that
+    // disputed it. Printed row 2: OCR disagreed. Row 3: OCR never read it.
+    expect(out.map((v) => [v.score, v.state])).toEqual([[3, "checked"], [0, "disputed"], [1, "single_read"]]);
+    expect(out[0].note).toBe(NOTE.ocrAndModelAgree);
   });
 
   it("lets a second model outrank an OCR dispute, and the page audit settle it", () => {
@@ -184,13 +190,58 @@ describe("deriveRowVerification", () => {
     expect(out[1]).toMatchObject({ score: 0, state: "disputed", lane: "text" });
   });
 
+  it("keeps a row at 2 when a lane that ran disagreed, even though two reads agree", () => {
+    // The text lane disagreed somewhere on this filing. A second model
+    // read row 0 the same way, so two reads agree, but a check that ran
+    // disputes it. That is not the top state; it waits for a person.
+    const rows = [tx({ description: "A" }), tx({ description: "B" })];
+    const out = deriveRowVerification({
+      ...base,
+      transactions: rows,
+      entriesByUrl: new Map([[URL, entry({ state: "checked_tuple_mismatch" })]]),
+      parseRecordByUrl: new Map([[URL, rows]]),
+      model2ByUrl: new Map([[URL, { agreedIndexes: new Set([0]), disputedIndexes: new Set() }]]),
+    });
+    expect(out[0]).toMatchObject({ score: 2, state: "two_models_agree" });
+    expect(out[0].gates?.text).toBe("disagree");
+  });
+
+  it("treats an OCR row number repaired by sequence as a locating problem, not a disagreement", () => {
+    const rows = [tx({ description: "A" })];
+    const e = entry({
+      state: "ocr_tuple_mismatch",
+      ocr: { aligned: { agreedPrintedRows: [], disputedPrintedRows: [], repairedPrintedRows: [1], placeholderRows: [] } } as unknown as CrosscheckEntry["ocr"],
+    });
+    const out = deriveRowVerification({
+      ...base,
+      transactions: rows,
+      entriesByUrl: new Map([[URL, e]]),
+      parseRecordByUrl: new Map([[URL, rows]]),
+      model2ByUrl: new Map([[URL, { agreedIndexes: new Set([0]), disputedIndexes: new Set() }]]),
+    });
+    expect(out[0]).toMatchObject({ score: 3, state: "checked" });
+    expect(out[0].gates?.ocr).toBe("repaired");
+  });
+
+  it("never lowers a row: a recorded page-check confirmation keeps its own note", () => {
+    const rows = [tx({ description: "A" })];
+    const out = deriveRowVerification({
+      ...base,
+      transactions: rows,
+      entriesByUrl: new Map([[URL, entry({ state: "checked_tuple_agreement" })]]),
+      parseRecordByUrl: new Map([[URL, rows]]),
+      auditByUrl: new Map([[URL, { confirmed: new Set([0]), disputed: new Set(), notFound: new Set() }]]),
+    });
+    expect(out[0]).toMatchObject({ score: 3, state: "checked", note: NOTE.programAndModelChecked });
+  });
+
   it("locates a published row in the candidate through wording-only differences", () => {
     const published = [tx({ description: "Apple Inc" }), tx({ description: "FIRST BANCORP P R F", date: "2026-03-04" })];
     const candidate = [tx({ description: "FIRST BANCORP PR F", date: "2026-03-04" }), tx({ description: "Apple Inc (AAPL)" })];
     expect(locateInParseRecord(published, candidate)).toEqual([1, 0]);
   });
 
-  it("lets a second model lift an unread row to 2, and a human decision to 3", () => {
+  it("lets a second model carry a scan no program could read to 3, and a human decision to 3", () => {
     const rows = [tx({ description: "A" }), tx({ description: "B" })];
     const e = entry({ state: "no_usable_text" });
     const out = deriveRowVerification({
@@ -200,7 +251,10 @@ describe("deriveRowVerification", () => {
       parseRecordByUrl: new Map([[URL, rows]]),
       model2ByUrl: new Map([[URL, { agreedIndexes: new Set([0]), disputedIndexes: new Set([1]) }]]),
     });
-    expect(out.map((v) => v.score)).toEqual([2, 0]);
+    // Every Trump 278-T is a scan with no usable text layer, so the
+    // second model is the confirming read. Row 0 has two reads agreeing.
+    expect(out.map((v) => v.score)).toEqual([3, 0]);
+    expect(out[0].note).toBe(NOTE.twoModelsAgree);
     const ids = recordIdsFor(rows);
     const decided = deriveRowVerification({
       ...base,
