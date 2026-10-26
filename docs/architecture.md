@@ -6,7 +6,7 @@ Open Cabinet turns executive-branch financial disclosure PDFs into searchable tr
 
 1. **Find the filing.** `lib/oge-filings.ts` reads OGE's index and identifies filing URLs. `scripts/ingest-new-filings.ts` coordinates ingestion.
 2. **Read the PDF.** `lib/ingest-stages.ts` fetches and prepares it; `scripts/parse-pdf.ts` contains the model request and extraction contract. The proposed rows are ordinary JavaScript objects.
-3. **Check the proposed rows.** `lib/validation/parsed-rows.ts` checks their shape and allowed values. Other readers compare the values with the document: text extraction, OCR, a second model and a page audit. Shape validation alone cannot establish that a value is true.
+3. **Check the proposed rows.** `lib/validation/parsed-rows.ts` checks their shape and allowed values. Independent readers then compare the values with the document: text extraction, OCR, and a second company's model when no program can read the page. A row reaches the top state when two of those reads agree and no check that ran disagrees. Shape validation alone cannot establish that a value is true.
 4. **Save accepted records.** The ingest command writes `data/officials/<slug>.json`. Corrections to existing filings use a separate review workflow; they should not be appended as new filings.
 5. **Build supporting information.** Verification and asset builders write files under `data/meta/`; the export builder writes `public/data/`.
 6. **Review and publish.** GitHub Actions prepares a pull request. Merging it starts Vercel's build and deployment.
@@ -25,7 +25,8 @@ Open Cabinet turns executive-branch financial disclosure PDFs into searchable tr
 | PDF model requests and prompts | `scripts/parse-pdf.ts` |
 | PDF page splitting and Claude request-size checks | `lib/pdf/` |
 | Cached extraction responses | `lib/parse-cache.ts` |
-| Independent evidence | `lib/text-layer-parser.ts`, `lib/ocr-lane.ts`, `lib/second-read.ts`, `lib/grok-audit.ts` |
+| Independent evidence | `lib/text-layer-parser.ts`, `lib/ocr-lane.ts`, `lib/second-read.ts` |
+| The retired page-audit lane, kept as history | `lib/grok-audit.ts`, `data/meta/grok-audit-log.json`; nothing new calls it |
 | Public verification labels | `lib/row-verification.ts`; builder: `scripts/build-row-verification.ts` |
 | Asset classification and ticker decisions | `lib/instrument-type.ts`, `lib/asset-resolution.ts`, `lib/asset-reference.ts` |
 | Corrections to existing filings | `scripts/reverify.ts`, `lib/reverify-diff.ts`, `app/admin/review/` |

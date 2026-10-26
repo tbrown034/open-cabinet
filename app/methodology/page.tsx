@@ -190,6 +190,13 @@ export default async function MethodologyPage() {
           Follow the filing from source PDF to publication: who does each
           step, when processing stops, and where a person is required.
         </p>
+        <p className="text-neutral-600 leading-relaxed mt-3">
+          A filing merges when two independent reads of the PDF agree on
+          every row. If they disagree, the filing stops, an email goes out,
+          and nothing from it reaches the site until a person decides. A
+          page-image check also ran on filings through October 2026 and has
+          been retired; the rows it covered keep their recorded status.
+        </p>
         <PipelineFlow />
       </div>
 
@@ -328,11 +335,14 @@ export default async function MethodologyPage() {
               <strong className="text-neutral-900">
                 Parsing is automated; checking is partly automated and partly by hand.
               </strong>{" "}
-              Claude PDF support proposes rows from the PDF. A second reader
-              checks them using PDF text, OCR or a fallback model. A page-image
-              audit then checks the completed rows against the source pages.
+              Claude PDF support proposes rows from the PDF. An independent
+              reader checks them using PDF text, OCR, or a second company&rsquo;s
+              model when no program can read the page. A row is marked Checked
+              when two of those reads agree and no check that ran disagrees.
               Any disagreement is held for a person. A person reviews the prepared data
-              update before publication. Older rows have been checked through
+              update before publication. A page-image check also ran on filings
+              through October 2026 and has been retired; its verdicts stay on
+              the rows it covered. Older rows have been checked through
               separate review runs; the recorded row statuses below describe
               their evidence. Source PDFs are linked from each official&rsquo;s page.
               A separate row trace (<code>pnpm validate:trace</code>) confirms,
@@ -403,8 +413,9 @@ export default async function MethodologyPage() {
                   from 278-T filings, the PDF parser agreed with the model on{" "}
                   {fmt(gateCounts.text)}, OCR of the page image on{" "}
                   {fmt(gateCounts.ocr)}, a second company&rsquo;s model on{" "}
-                  {fmt(gateCounts.model2)}, and the page audit confirmed{" "}
-                  {fmt(gateCounts.audit)}. A row can be counted under more
+                  {fmt(gateCounts.model2)}, and the retired page-image check
+                  confirmed {fmt(gateCounts.audit)} before it stopped running.
+                  A row can be counted under more
                   than one; the row-level totals below show each row&rsquo;s
                   current status. The comparison covers type, date, amount,
                   late flag and row count, with a limited name-word check.
@@ -428,16 +439,19 @@ export default async function MethodologyPage() {
             </div>
             <div id="additional-verification" className="scroll-mt-24">
               <div className="font-medium text-neutral-900">
-                Page-image audit
+                Page-image check, retired
               </div>
               <p className="text-neutral-500 mt-0.5">
-                A separate model sees the proposed rows beside the source-page
-                images. It checks whether each row matches and whether anything
-                is missing or extra. Any difference goes to a person. This
-                visual audit was also applied during the dataset-wide
-                reverification of existing records. These checks reduce
-                transcription risk but do not guarantee that a government
-                filing itself is accurate.
+                A separate model saw the proposed rows beside the source-page
+                images and checked whether each row matched and whether
+                anything was missing or extra. Any difference went to a person.
+                It was applied during the dataset-wide reverification of
+                existing records, and it ran on filings through October 2026.
+                That lane has been retired. Its verdicts are recorded and stay
+                on the rows it covered, which keep their status. New filings
+                are checked by two independent reads of the PDF instead. These
+                checks reduce transcription risk but do not guarantee that a
+                government filing itself is accurate.
               </p>
             </div>
             <div>
