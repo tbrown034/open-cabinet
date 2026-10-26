@@ -13,7 +13,7 @@ export default function AiUseNote({ className = "" }: { className?: string }) {
       software and human checks; the status on each row says which. A row is
       marked Checked when two independent reads of the filing agree on it and
       no check that ran disagrees. A page-image check also ran on filings
-      through October 2026 and has been retired; the rows it covered keep
+      through September 2026 and has been retired; the rows it covered keep
       their recorded status. Open the
       source PDF to confirm any row, and{" "}
       <Link href={AI_USE_FEEDBACK_PATH} className="underline decoration-dotted underline-offset-2 hover:text-neutral-900">

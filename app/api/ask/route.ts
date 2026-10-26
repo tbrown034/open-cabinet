@@ -65,11 +65,11 @@ export const DISCLOSURE =
     ? "Numbers come from code, not from the AI. The AI wrote the query and the " +
       "sentence; every number in the sentence was checked against the code's figures. " +
       "This counts checked rows only, the ones an independent program or a second model " +
-      "agreed with and a page audit confirmed. Dollar figures are sums of disclosed range " +
+      "agreed with. Dollar figures are sums of disclosed range " +
       "midpoints, not reported prices. Open the linked filing before you cite a figure."
     : "Numbers and the sentence come from code, not from the AI. The AI only turned " +
       "your question into the query shown above. This counts checked rows only, the ones " +
-      "an independent program or a second model agreed with and a page audit confirmed. " +
+      "an independent program or a second model agreed with. " +
       "Dollar figures are sums of disclosed range midpoints, not reported prices. " +
       "\"Late\" means the filer checked the box saying the trade was reported more than " +
       "30 days after notice. A row can be a trade reported for a spouse or dependent child; " +
@@ -321,7 +321,7 @@ const PHRASE_SYSTEM_PROMPT = [
   "Use only figures that appear in the JSON you are given, exactly as they appear there.",
   "Do not round, do not add a figure, do not describe anything the JSON does not contain.",
   "",
-  "These rows are only the ones that passed every check: an independent read agreed and a page audit confirmed them. They are a subset of the site's records.",
+  "These rows are only the ones that passed every check: two independent reads agreed and no check that ran disagreed. They are a subset of the site's records.",
   "Always call the rows or trades you are counting 'checked'. The word 'checked' must appear in your answer. Never write 'verified'.",
   "Write every dollar figure and range exactly as the JSON prints it, character for character. Never abbreviate a range (write $1,000,001-$5,000,000, never $1M-$5M).",
   "Never write: all, every, total, on file, complete, entire, or 'disclosure records show'.",

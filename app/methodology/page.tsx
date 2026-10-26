@@ -194,7 +194,7 @@ export default async function MethodologyPage() {
           A filing merges when two independent reads of the PDF agree on
           every row. If they disagree, the filing stops, an email goes out,
           and nothing from it reaches the site until a person decides. A
-          page-image check also ran on filings through October 2026 and has
+          page-image check also ran on filings through September 2026 and has
           been retired; the rows it covered keep their recorded status.
         </p>
         <PipelineFlow />
@@ -341,7 +341,7 @@ export default async function MethodologyPage() {
               when two of those reads agree and no check that ran disagrees.
               Any disagreement is held for a person. A person reviews the prepared data
               update before publication. A page-image check also ran on filings
-              through October 2026 and has been retired; its verdicts stay on
+              through September 2026 and has been retired; its verdicts stay on
               the rows it covered. Older rows have been checked through
               separate review runs; the recorded row statuses below describe
               their evidence. Source PDFs are linked from each official&rsquo;s page.
@@ -446,7 +446,7 @@ export default async function MethodologyPage() {
                 images and checked whether each row matched and whether
                 anything was missing or extra. Any difference went to a person.
                 It was applied during the dataset-wide reverification of
-                existing records, and it ran on filings through October 2026.
+                existing records, and it ran on filings through September 2026.
                 That lane has been retired. Its verdicts are recorded and stay
                 on the rows it covered, which keep their status. New filings
                 are checked by two independent reads of the PDF instead. These

@@ -86,7 +86,7 @@ export default function PipelineFlow() {
       <figcaption className="mx-auto mt-5 max-w-xl space-y-2 text-sm leading-relaxed text-neutral-500">
         <p>A row is marked Checked when two independent reads agree on it and no check that ran disagrees. Unresolved differences require human review.</p>
         <p>OCR does not have to agree when a fallback model provides corroboration.</p>
-        <p>A page-image check also ran on filings through October 2026 and has been retired. Its verdicts stay on the rows it covered, which keep their status. It is not part of this pipeline.</p>
+        <p>A page-image check also ran on filings through September 2026 and has been retired. Its verdicts stay on the rows it covered, which keep their status. It is not part of this pipeline.</p>
         <p>Publication requires owner approval.</p>
       </figcaption>
     </figure>

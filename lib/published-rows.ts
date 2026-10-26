@@ -117,8 +117,8 @@ export interface PublishedRowsData {
 
 /**
  * A row is answerable only when it is checked, the site's own word for
- * score 3: an independent program or a second company's model agreed AND the
- * page audit confirmed it, or a person did.
+ * score 3: two independent reads agreed and no check that ran disagreed, or
+ * a person decided it.
  */
 export function isChecked(score: number, state: VerificationState): boolean {
   return score === 3 && (state === "checked" || state === "human_verified");
