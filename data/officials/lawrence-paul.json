@@ -19,17 +19,6 @@
       "sourcePage": 2
     },
     {
-      "description": "Fidelity Software and IT Services Portfolio (FSCSX)",
-      "ticker": "FSCSX",
-      "type": "Sale",
-      "date": "2025-04-22",
-      "amount": "$15,001-$50,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B8B5CEB2359CA1D85258CC4002C8A8E/$FILE/Paul-R-Lawrence-06.11.2025-278T.pdf",
-      "sourceRow": 2,
-      "sourcePage": 2
-    },
-    {
       "description": "T Rowe Price Health Sciences Fund, Inc Class I Shares (THISX)",
       "ticker": "THISX",
       "type": "Sale",
@@ -39,12 +28,30 @@
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B8B5CEB2359CA1D85258CC4002C8A8E/$FILE/Paul-R-Lawrence-06.11.2025-278T.pdf",
       "sourceRow": 3,
       "sourcePage": 2
+    },
+    {
+      "description": "Fidelity Software and IT Services Portfolio (FSCSX)",
+      "ticker": "FSCSX",
+      "type": "Sale",
+      "date": "2025-04-22",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B8B5CEB2359CA1D85258CC4002C8A8E/$FILE/Paul-R-Lawrence-06.11.2025-278T.pdf",
+      "sourceRow": 2,
+      "sourcePage": 2
     }
   ],
   "summary": "Lawrence reported 3 sales estimated at $98K between April 22, 2025 and May 8, 2025. The sales covered Dominion Energy (D), a Fidelity software fund (FSCSX) and a T. Rowe Price health sciences fund (THISX). None of the transactions were flagged as filed late.",
   "confirmedDate": "2025-03-27",
   "party": "R",
   "sourceFilings": [
+    {
+      "date": "2026-10-24",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3CC6306F89309DB985258E9A002DB92B/$FILE/Paul-R-Lawrence-2026-278ANNU.pdf",
+      "label": "Paul-R-Lawrence-2026-278ANNU",
+      "kind": "annual-278e",
+      "pageCount": 15
+    },
     {
       "date": "2025-07-11",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B8B5CEB2359CA1D85258CC4002C8A8E/$FILE/Paul-R-Lawrence-06.11.2025-278T.pdf",

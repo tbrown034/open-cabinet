@@ -3,7 +3,7 @@
     "version": 1,
     "generatedBy": "scripts/seed-asset-registry.ts",
     "reason": "symbols filed on published rows that the SEC company list does not carry; identity awaits a person",
-    "entries": 192
+    "entries": 200
   },
   "pending": {
     "AAGIY": {
@@ -131,6 +131,52 @@
       ],
       "aliases": [],
       "rows": 1,
+      "officials": 1,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "AVUS": {
+      "symbol": "AVUS",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "etf",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "Avantis US Equity ETF (AVUS)"
+      ],
+      "filedSymbols": [
+        "AVUS",
+        "resolved:R1"
+      ],
+      "aliases": [],
+      "rows": 2,
+      "officials": 1,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "AVUV": {
+      "symbol": "AVUV",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "etf",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "Avantis US Small Cap Value ETF (AVUV)"
+      ],
+      "filedSymbols": [
+        "AVUV",
+        "resolved:R1"
+      ],
+      "aliases": [],
+      "rows": 2,
       "officials": 1,
       "review": {
         "status": "unreviewed",
@@ -427,7 +473,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 3,
+      "rows": 5,
       "officials": 1,
       "review": {
         "status": "unreviewed",
@@ -1234,8 +1280,8 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "iShares US Treasury Bond ETF",
         "ISHARES U.S. TREASURY BOND ETF",
+        "iShares US Treasury Bond ETF",
         "iShares US Treasury Bond ETF (GOVT)"
       ],
       "filedSymbols": [
@@ -1244,7 +1290,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 9,
+      "rows": 11,
       "officials": 3,
       "review": {
         "status": "unreviewed",
@@ -1464,16 +1510,16 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "iShares Core MSCI EAFE ETF",
-        "iShares Core MSCI EAFE ETF (IEFA)"
+        "iShares Core MSCI EAFE ETF (IEFA)",
+        "iShares Core MSCI EAFE ETF"
       ],
       "filedSymbols": [
         "IEFA",
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 4,
-      "officials": 1,
+      "rows": 5,
+      "officials": 2,
       "review": {
         "status": "unreviewed",
         "reviewer": null,
@@ -1521,7 +1567,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 3,
+      "rows": 5,
       "officials": 1,
       "review": {
         "status": "unreviewed",
@@ -2268,7 +2314,7 @@
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 30,
+      "rows": 34,
       "officials": 2,
       "review": {
         "status": "unreviewed",
@@ -2851,14 +2897,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "Schwab US TIPS ETF"
+        "Schwab US TIPS ETF",
+        "Schwab US TIPS ETF (SCHP)"
       ],
       "filedSymbols": [
         "SCHP",
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 24,
+      "rows": 28,
       "officials": 2,
       "review": {
         "status": "unreviewed",
@@ -2906,6 +2953,29 @@
       ],
       "aliases": [],
       "rows": 3,
+      "officials": 1,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "SGOV": {
+      "symbol": "SGOV",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "etf",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "iShares 0-3 Month Treasury Bond ETF iShares 0-3 Month Treasury Bond ETF (SGOV)"
+      ],
+      "filedSymbols": [
+        "SGOV",
+        "resolved:R1"
+      ],
+      "aliases": [],
+      "rows": 1,
       "officials": 1,
       "review": {
         "status": "unreviewed",
@@ -3812,7 +3882,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 3,
+      "rows": 4,
       "officials": 1,
       "review": {
         "status": "unreviewed",
@@ -3829,15 +3899,15 @@
       "displayName": null,
       "filedAs": [
         "Vanguard Dividend Appreciation Index Fund ETF Class Shares",
-        "Vanguard Dividend Appreciation Index Fund ETF Class Shares (VIG)",
-        "VANGUARD DIVIDEND APPRECIATION INDEX FUND ETF SHARES"
+        "VANGUARD DIVIDEND APPRECIATION INDEX FUND ETF SHARES",
+        "Vanguard Dividend Appreciation Index Fund ETF Class Shares (VIG)"
       ],
       "filedSymbols": [
         "VIG",
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 23,
+      "rows": 25,
       "officials": 3,
       "review": {
         "status": "unreviewed",
@@ -3892,6 +3962,29 @@
         "evidence": null
       }
     },
+    "VO": {
+      "symbol": "VO",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "etf",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "Vanguard Mid-Cap Index Fund ETF Shares (VO)"
+      ],
+      "filedSymbols": [
+        "VO",
+        "resolved:R1"
+      ],
+      "aliases": [],
+      "rows": 1,
+      "officials": 1,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
     "VONG": {
       "symbol": "VONG",
       "reason": "not in SEC company_tickers.json",
@@ -3907,8 +4000,31 @@
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 24,
-      "officials": 3,
+      "rows": 25,
+      "officials": 4,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "VONV": {
+      "symbol": "VONV",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "etf",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "Vanguard Russell 1000 Value Index Fund ETF Shares (VONV)"
+      ],
+      "filedSymbols": [
+        "VONV",
+        "resolved:R1"
+      ],
+      "aliases": [],
+      "rows": 1,
+      "officials": 1,
       "review": {
         "status": "unreviewed",
         "reviewer": null,
@@ -3926,6 +4042,7 @@
         "VANGUARD S&P 500 ETF UNSOLICITED",
         "VANGUARD S&P 500 ETF",
         "Vanguard 500 Index Fund ETF Shares",
+        "Vanguard 500 Index Fund ETF Shares (VOO)",
         "vanguard S&P 500 (VOO)",
         "Vanguard S&P 500 (VOO)"
       ],
@@ -3935,8 +4052,8 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 12,
-      "officials": 3,
+      "rows": 13,
+      "officials": 4,
       "review": {
         "status": "unreviewed",
         "reviewer": null,
@@ -3974,8 +4091,8 @@
       "displayName": null,
       "filedAs": [
         "Vanguard Tax-Exempt Bond Index Fund ETF Shares",
-        "Vanguard Muni Bond ETF",
         "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
+        "Vanguard Muni Bond ETF",
         "anguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)"
       ],
       "filedSymbols": [
@@ -3983,7 +4100,7 @@
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 49,
+      "rows": 53,
       "officials": 3,
       "review": {
         "status": "unreviewed",
@@ -4009,6 +4126,29 @@
       "aliases": [],
       "rows": 9,
       "officials": 3,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "VTIP": {
+      "symbol": "VTIP",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "etf",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Class Shares (VTIP)"
+      ],
+      "filedSymbols": [
+        "VTIP",
+        "resolved:R1"
+      ],
+      "aliases": [],
+      "rows": 4,
+      "officials": 1,
       "review": {
         "status": "unreviewed",
         "reviewer": null,
@@ -4055,6 +4195,29 @@
       "aliases": [],
       "rows": 9,
       "officials": 2,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "VTWO": {
+      "symbol": "VTWO",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "etf",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "Vanguard Russell 2000 Index Fund ETF Shares (VTWO)"
+      ],
+      "filedSymbols": [
+        "VTWO",
+        "resolved:R1"
+      ],
+      "aliases": [],
+      "rows": 1,
+      "officials": 1,
       "review": {
         "status": "unreviewed",
         "reviewer": null,
@@ -4289,6 +4452,29 @@
       "aliases": [],
       "rows": 8,
       "officials": 3,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "XLK": {
+      "symbol": "XLK",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "unknown",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "Technology Select Sector SPDR Fund (XLK)"
+      ],
+      "filedSymbols": [
+        "XLK",
+        "resolved:R1"
+      ],
+      "aliases": [],
+      "rows": 2,
+      "officials": 1,
       "review": {
         "status": "unreviewed",
         "reviewer": null,

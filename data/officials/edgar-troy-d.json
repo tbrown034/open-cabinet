@@ -8,28 +8,6 @@
   "mostRecentFilingDate": "2025-05-14",
   "transactions": [
     {
-      "description": "Accenture Plc",
-      "ticker": "ACN",
-      "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": true,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 1,
-      "sourcePage": 2
-    },
-    {
-      "description": "Linde Plc",
-      "ticker": "LIN",
-      "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": true,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 2,
-      "sourcePage": 2
-    },
-    {
       "description": "Abbott Laboratories",
       "ticker": "ABT",
       "type": "Sale",
@@ -49,6 +27,17 @@
       "lateFilingFlag": true,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
       "sourceRow": 4,
+      "sourcePage": 2
+    },
+    {
+      "description": "Accenture Plc",
+      "ticker": "ACN",
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
+      "sourceRow": 1,
       "sourcePage": 2
     },
     {
@@ -228,17 +217,6 @@
       "sourcePage": 2
     },
     {
-      "description": "The Coca-Cola Co.",
-      "ticker": "KO",
-      "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": true,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 21,
-      "sourcePage": 2
-    },
-    {
       "description": "Costco Wholesale Corp.",
       "ticker": "COST",
       "type": "Sale",
@@ -250,14 +228,14 @@
       "sourcePage": 3
     },
     {
-      "description": "The Walt Disney Co.",
-      "ticker": "DIS",
+      "description": "Eli Lilly & Co.",
+      "ticker": "LLY",
       "type": "Sale",
       "date": "2025-03-25",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": true,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 23,
+      "sourceRow": 34,
       "sourcePage": 3
     },
     {
@@ -272,15 +250,18 @@
       "sourcePage": 3
     },
     {
-      "description": "Meta Platforms Inc. Class A Common Stock",
-      "ticker": "META",
+      "description": "Fidelity Government Cash Reserves (FDRXX)",
+      "ticker": null,
       "type": "Sale",
       "date": "2025-03-25",
       "amount": "$1,001-$15,000",
-      "lateFilingFlag": true,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 25,
-      "sourcePage": 3
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0E9E2AF702779A3C85258E7B002DABC9/$FILE/Troy-D-Edgar-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 64,
+      "notes": "No matching issuer/date/type/amount occurrence in current local official JSON; reviewed source row, not imported."
     },
     {
       "description": "GE Aerospace Com New",
@@ -305,17 +286,6 @@
       "sourcePage": 3
     },
     {
-      "description": "The Home Depot, Inc.",
-      "ticker": "HD",
-      "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": true,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 28,
-      "sourcePage": 3
-    },
-    {
       "description": "Honeywell International, Inc.",
       "ticker": "HON",
       "type": "Sale",
@@ -327,14 +297,25 @@
       "sourcePage": 3
     },
     {
-      "description": "Intuitive Surgical, Inc.",
-      "ticker": "ISRG",
+      "description": "International Business Machines Corp.",
+      "ticker": "IBM",
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
+      "sourceRow": 63,
+      "sourcePage": 5
+    },
+    {
+      "description": "International Business Machines Corp.",
+      "ticker": "IBM",
       "type": "Sale",
       "date": "2025-03-25",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": true,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 31,
+      "sourceRow": 30,
       "sourcePage": 3
     },
     {
@@ -349,6 +330,17 @@
       "sourcePage": 3
     },
     {
+      "description": "Intuitive Surgical, Inc.",
+      "ticker": "ISRG",
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
+      "sourceRow": 31,
+      "sourcePage": 3
+    },
+    {
       "description": "JPMorgan Chase & Co.",
       "ticker": "JPM",
       "type": "Sale",
@@ -360,15 +352,15 @@
       "sourcePage": 3
     },
     {
-      "description": "Eli Lilly & Co.",
-      "ticker": "LLY",
+      "description": "Linde Plc",
+      "ticker": "LIN",
       "type": "Sale",
       "date": "2025-03-25",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": true,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 34,
-      "sourcePage": 3
+      "sourceRow": 2,
+      "sourcePage": 2
     },
     {
       "description": "Lowe's Cos., Inc.",
@@ -412,6 +404,17 @@
       "lateFilingFlag": true,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
       "sourceRow": 38,
+      "sourcePage": 3
+    },
+    {
+      "description": "Meta Platforms Inc. Class A Common Stock",
+      "ticker": "META",
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
+      "sourceRow": 25,
       "sourcePage": 3
     },
     {
@@ -580,17 +583,6 @@
       "sourcePage": 4
     },
     {
-      "description": "The TJX Cos., Inc.",
-      "ticker": "TJX",
-      "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": true,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 54,
-      "sourcePage": 4
-    },
-    {
       "description": "Tesla, Inc.",
       "ticker": "TSLA",
       "type": "Sale",
@@ -611,6 +603,50 @@
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
       "sourceRow": 56,
       "sourcePage": 4
+    },
+    {
+      "description": "The Coca-Cola Co.",
+      "ticker": "KO",
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
+      "sourceRow": 21,
+      "sourcePage": 2
+    },
+    {
+      "description": "The Home Depot, Inc.",
+      "ticker": "HD",
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
+      "sourceRow": 28,
+      "sourcePage": 3
+    },
+    {
+      "description": "The TJX Cos., Inc.",
+      "ticker": "TJX",
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
+      "sourceRow": 54,
+      "sourcePage": 4
+    },
+    {
+      "description": "The Walt Disney Co.",
+      "ticker": "DIS",
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
+      "sourceRow": 23,
+      "sourcePage": 3
     },
     {
       "description": "Union Pacific Corp.",
@@ -677,28 +713,6 @@
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
       "sourceRow": 62,
       "sourcePage": 4
-    },
-    {
-      "description": "International Business Machines Corp.",
-      "ticker": "IBM",
-      "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$100,001-$250,000",
-      "lateFilingFlag": true,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 63,
-      "sourcePage": 5
-    },
-    {
-      "description": "International Business Machines Corp.",
-      "ticker": "IBM",
-      "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": true,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
-      "sourceRow": 30,
-      "sourcePage": 3
     }
   ],
   "summary": "Edgar reported 63 sales estimated at $745K, all dated March 25, 2025. Assets sold included ACN, LIN, ABT, ABBV and IBM. All 63 transactions were flagged as filed late, meaning Edgar certified that each trade was reported more than 30 days after he learned of it.",
@@ -706,9 +720,17 @@
   "party": "R",
   "sourceFilings": [
     {
+      "date": "2026-09-23",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0E9E2AF702779A3C85258E7B002DABC9/$FILE/Troy-D-Edgar-2026-278ANNU.pdf",
+      "label": "Troy-D-Edgar-2026-278ANNU",
+      "kind": "annual-278e",
+      "pageCount": 18
+    },
+    {
       "date": "2025-05-14",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summaryStaleSince": "2026-10-29"
 }

@@ -247,7 +247,7 @@ describe("pendingAnswer", () => {
     );
     expect(answer).toBe(
       "Donald J Trump is tracked here. The 8,980 rows matching this question have not " +
-        "cleared a check: 1,051 under review, 40 awaiting the page audit and 7,889 not " +
+        "cleared a check: 1,051 under review, 40 waiting on a person and 7,889 not " +
         "yet compared. There is no checked answer yet."
     );
   });

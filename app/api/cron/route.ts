@@ -144,7 +144,9 @@ async function maybeSendHealthLine(
   };
 
   const { headline, summary } = renderHealthLine(input);
-  await notify({ type: "health_check", headline, summary });
+  const sent = await notify({ type: "health_check", headline, summary });
+  // A failed send must remain eligible for a later retry.
+  if (!sent) return false;
 
   const { eq: eqId } = await import("drizzle-orm");
   const [current] = await db
@@ -185,6 +187,8 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
+  // Authenticated manual verification may suppress email without changing scheduled runs.
+  const silent = request.nextUrl.searchParams.get("silent") === "true";
   const startTime = Date.now();
   let runId: number | null = null;
   let db: ReturnType<typeof getDb> | null = null;
@@ -268,6 +272,7 @@ export async function GET(request: NextRequest) {
         errors: null,
         tokenUsage: {
           note: "OGE new-filing and source-listing monitor",
+          notificationsSuppressed: silent,
           totalOgeRecords: totalRecords,
           target278TFilings: targetFilings.length,
           missingSourceListings: indexIncomplete ? null : sourceChanges.missing.length,
@@ -310,7 +315,7 @@ export async function GET(request: NextRequest) {
     // for as long as a digest sat unsent. New filings and a missing source
     // listing are events; a waiting digest is a standing state, and the
     // Sunday line is where a standing state belongs.
-    if (newFilings.length > 0 || sourceNote) {
+    if (!silent && (newFilings.length > 0 || sourceNote)) {
       await notify({
         type: "new_filings",
         headline:
@@ -336,12 +341,21 @@ export async function GET(request: NextRequest) {
       });
     }
 
-    const healthSent = await maybeSendHealthLine(db, run.id, digestOfficialsWaiting);
+    // The weekly line is a courtesy, never a gate. Its own queries can throw,
+    // and a throw here would land in the outer catch, rewrite a completed run
+    // as failed and email an OGE failure that never happened.
+    let healthSent = false;
+    try {
+      if (!silent) healthSent = await maybeSendHealthLine(db, run.id, digestOfficialsWaiting);
+    } catch (e) {
+      console.warn("[cron] weekly health line failed:", (e as Error).message);
+    }
 
     return NextResponse.json({
       status: "completed",
       runId: run.id,
       healthLineSent: healthSent,
+      notificationsSuppressed: silent,
       totalOgeRecords: totalRecords,
       target278TFilings: targetFilings.length,
       newFilingsFound: newFilings.length,
@@ -402,9 +416,23 @@ export async function GET(request: NextRequest) {
       }
     }
 
+    // The weekly line has to arrive even while the check is failing. That is
+    // the whole point of it: between Oct 3 and Oct 28, 2026 every run threw,
+    // and a health line that only sends on the success path would have stayed
+    // silent through all 52 of them. Guarded, because a courtesy email must
+    // never be the reason a failure goes unreported.
+    if (!silent && runId && db) {
+      try {
+        await maybeSendHealthLine(db, runId, null);
+      } catch (e) {
+        console.warn("[cron] weekly health line failed on the error path:", (e as Error).message);
+      }
+    }
+
     const decision = shouldEmailPipelineError(message, lastEmail);
-    if (decision.send) {
-      await notify({
+    let errorEmailSent = false;
+    if (!silent && decision.send) {
+      errorEmailSent = await notify({
         type: "pipeline_error",
         details: `Cron job failed: ${message}${earlierFailureNote}\n\nEmailed because ${decision.reason}. The same error will stay quiet for three days unless its text changes; the Sunday health line reports it meanwhile.`,
         metadata: {
@@ -435,7 +463,7 @@ export async function GET(request: NextRequest) {
                 step: "cron",
                 error: message,
                 retryPending,
-                ...(decision.send ? { emailedAt: new Date().toISOString() } : {}),
+                ...(errorEmailSent ? { emailedAt: new Date().toISOString() } : {}),
               },
             ],
           })
@@ -449,7 +477,8 @@ export async function GET(request: NextRequest) {
       {
         error: message,
         retryPending,
-        emailed: decision.send,
+        emailed: errorEmailSent,
+        notificationsSuppressed: silent,
         duration: `${((Date.now() - startTime) / 1000).toFixed(1)}s`,
       },
       { status: 500 }

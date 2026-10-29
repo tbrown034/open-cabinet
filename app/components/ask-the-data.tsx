@@ -537,8 +537,8 @@ export default function AskTheData({
           {response.excluded && (response.excluded.underReview + response.excluded.auditPending + response.excluded.notYetCompared > 0) && (
             <p className="text-xs text-neutral-500 mt-2">
               Across the site, {response.excluded.underReview.toLocaleString()} rows are
-              under review, {response.excluded.auditPending.toLocaleString()} are awaiting
-              the page audit and {response.excluded.notYetCompared.toLocaleString()} are not
+              under review, {response.excluded.auditPending.toLocaleString()} are waiting on
+              a person and {response.excluded.notYetCompared.toLocaleString()} are not
               yet compared. They are not in this box.{" "}
               <Link href="/methodology" className="underline hover:text-neutral-900">
                 How rows get checked

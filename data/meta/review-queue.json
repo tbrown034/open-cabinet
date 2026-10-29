@@ -148179,5 +148179,157 @@
     "decision": "Every disputed row ruled in the review sheet by Trevor Brown on Sept. 23, 2026: 34 late flags corrected to late (page 7 row 177; page 28 rows 860-892), row 1112 confirmed as VERSIGENT LTD. Publish the read plus the rulings (1156 rows). merge rows:b1905d89adfe012be78d661e33456f26cff5b6072bb482cd5ed03e62c7d6d594",
     "decidedBy": "Trevor Brown",
     "decidedAt": "2026-09-23T21:37:18.566Z"
+  },
+  {
+    "id": "trump-donald-j-lane_disagreement-2026-10-29-012",
+    "status": "decided",
+    "createdAt": "2026-10-29T01:15:43.318Z",
+    "kind": "lane_disagreement",
+    "slug": "trump-donald-j",
+    "officialName": "Trump, Donald J.",
+    "filing": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf",
+      "pdfFile": "Donald-J-Trump.09.17.2026-278T.pdf",
+      "date": "2026-10-08"
+    },
+    "problems": [
+      {
+        "location": {
+          "page": null,
+          "printedRow": null,
+          "parsedRow": null,
+          "description": null
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "second model: 516 of 517 rows agree, 1 differ, 0 unread, 0 extra"
+      },
+      {
+        "location": {
+          "page": null,
+          "printedRow": null,
+          "parsedRow": null,
+          "description": null
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "position 64 of the parse record: second model [Purchase|2026-08-03|$100,001-$250,000|late] vs primary [Purchase|2026-08-07|$100,001-$250,000|late] for \"IBM CORP\""
+      },
+      {
+        "location": {
+          "page": null,
+          "printedRow": null,
+          "parsedRow": null,
+          "description": null
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "1 printed row number(s) repaired by sequence (265); repaired rows are not counted as agreement"
+      },
+      {
+        "location": {
+          "page": null,
+          "printedRow": null,
+          "parsedRow": null,
+          "description": null
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "printed row number 125 appears twice"
+      },
+      {
+        "location": {
+          "page": 2,
+          "printedRow": 4,
+          "parsedRow": 4,
+          "description": "WENTZVILLE MO SCH DIST R 04 RFDG & IMPT 2018 B/E MDDP 4.00 % Due Mar 1 2038"
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "printed row 4 missing from OCR extraction (rows run 1..516)"
+      },
+      {
+        "location": {
+          "page": 2,
+          "printedRow": 9,
+          "parsedRow": 9,
+          "description": "DALLAS TX AREA RAPID TRAN SALES TAX REV RFDG SR LIEN B/E 5.00 % Due Dec 1, 2026"
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "printed row 9 missing from OCR extraction (rows run 1..516)"
+      },
+      {
+        "location": {
+          "page": 2,
+          "printedRow": 10,
+          "parsedRow": 10,
+          "description": "IPS MLTI SCH BLDG IN AD VALOREM 1ST MTG RFDG REV IMPT B/E ST INTRCPT 5.00 % Due Jan 15 2028"
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "printed row 10 missing from OCR extraction (rows run 1..516)"
+      },
+      {
+        "location": {
+          "page": 2,
+          "printedRow": 21,
+          "parsedRow": 21,
+          "description": "CLARK CNTY NV ARPT SYS JR SUB LIEN NT SER B REV B/E AMT 5.00 % Due Jul 1 2027"
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "printed row 21 missing from OCR extraction (rows run 1..516)"
+      },
+      {
+        "location": {
+          "page": 2,
+          "printedRow": 22,
+          "parsedRow": 22,
+          "description": "MICHIGAN FIN AUTH REV LOCAL GOVT LN RFDG PUB LTG AUTH LOC A BAM B/E 5.00 % Due Jul 1 2027"
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "printed row 22 missing from OCR extraction (rows run 1..516)"
+      },
+      {
+        "location": {
+          "page": null,
+          "printedRow": 25,
+          "parsedRow": 25,
+          "description": "MESQUITE TX WTRWKS & SWR SYS REV B/E 4.00 % Due Mar 1 2028"
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "printed row 25 missing from OCR extraction (rows run 1..516)"
+      },
+      {
+        "location": {
+          "page": 2,
+          "printedRow": 26,
+          "parsedRow": 26,
+          "description": "KALAMAZOO MI CAP IMPT 2022 AGI B/E 5.00 % Due Oct 1 2026"
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "printed row 26 missing from OCR extraction (rows run 1..516)"
+      },
+      {
+        "location": {
+          "page": 2,
+          "printedRow": 31,
+          "parsedRow": 31,
+          "description": "EVANSVILLE VANDERBURGH CNTY IN BLDG AUTH LSE RENT REV RFDG AGM B/E 4.00 % Due Jul 15 2027"
+        },
+        "modelSaid": null,
+        "textLayerSaid": null,
+        "detail": "printed row 31 missing from OCR extraction (rows run 1..516)"
+      }
+    ],
+    "holding": "every row of Donald-J-Trump.09.17.2026-278T.pdf; nothing from it is published until this is decided",
+    "emailSentAt": "2026-10-29T01:15:43.612Z",
+    "decision": "Resolved by normal ingest gate: Trevor confirmed IBM row 64 date 2026-08-03, ruled correction 107a649b0bdd32f9 applied; cached independent second read now agrees on all 517 rows, no unread or extra rows. Normal ingest merged 517 rows. This closes the stale disagreement; it is not a human override of the whole filing.",
+    "decidedBy": "Codex (gate reconciliation)",
+    "decidedAt": "2026-10-29T01:56:02.224Z"
   }
 ]

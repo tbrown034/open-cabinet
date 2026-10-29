@@ -8,70 +8,201 @@
   "mostRecentFilingDate": "2025-12-31",
   "transactions": [
     {
-      "description": "Old Farm Partners",
+      "description": "Apeiron (DE) Feeder Fund, LP - Mind Capital Fund One Series",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-01-28",
+      "date": "2025-12-02",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CF8CA0328CB1970085258E7B002D9B7E/$FILE/Scott-Bessent-2026-278ANNU.pdf",
+      "sourcePage": 11,
+      "sourceRow": 27,
+      "notes": "No matching issuer/date/type/amount occurrence in current local official JSON; reviewed source row, not imported."
+    },
+    {
+      "description": "GreenGage Global Holdings",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-11-27",
       "amount": "$100,001-$250,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 6,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FE9B4FD2E26CCFAC85258D7100343B09/$FILE/Scott-Bessent-12.05.2025-278T.pdf",
+      "sourceRow": 2,
+      "sourcePage": 2,
+      "notes": "Source range disagreement: the original 278-T reports $100,001-$250,000 for this 2025-11-27 sale. The annual report posted 2026-09-23, page 11, row 26, reports $50,001-$100,000. The original 278-T range is retained; the transaction is counted once. Both filings are listed as sources."
+    },
+    {
+      "description": "Totem Management Seed",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-09-23",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FE9B4FD2E26CCFAC85258D7100343B09/$FILE/Scott-Bessent-12.05.2025-278T.pdf",
+      "sourceRow": 1,
       "sourcePage": 2
     },
     {
-      "description": "Key Square Group LP",
+      "description": "JPMorgan Chase & Co. (JPM)",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-02-11",
+      "date": "2025-07-14",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CF8CA0328CB1970085258E7B002D9B7E/$FILE/Scott-Bessent-2026-278ANNU.pdf",
+      "sourcePage": 11,
+      "sourceRow": 29,
+      "notes": "No matching issuer/date/type/amount occurrence in current local official JSON; reviewed source row, not imported."
+    },
+    {
+      "description": "Totem Macro Global Alpha Select Onshore Fund, LLC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-06-30",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 7,
-      "sourcePage": 2
+      "sourceRow": 24,
+      "sourcePage": 3
     },
     {
-      "description": "Key Square Group LP",
+      "description": "Old Farm Partners Master",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-02-19",
+      "date": "2025-04-24",
       "amount": "$50,001-$100,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 8,
-      "sourcePage": 2
+      "sourceRow": 23,
+      "sourcePage": 3
     },
     {
-      "description": "Key Square Partners II LP",
+      "description": "Castle Hook LP",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-02-19",
-      "amount": "$100,001-$250,000",
+      "date": "2025-03-27",
+      "amount": "$15,001-$50,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 9,
-      "sourcePage": 2
+      "sourceRow": 20,
+      "sourcePage": 3
     },
     {
-      "description": "Key Square Group LP",
+      "description": "Castle Hook LP",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-02-20",
-      "amount": "$250,001-$500,000",
+      "date": "2025-03-27",
+      "amount": "$15,001-$50,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 11,
-      "sourcePage": 2
+      "sourceRow": 21,
+      "sourcePage": 3
     },
     {
-      "description": "Key Square Master Fund SP",
+      "description": "Castle Hook LP",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-02-21",
+      "date": "2025-03-27",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
+      "sourceRow": 22,
+      "sourcePage": 3
+    },
+    {
+      "description": "Totem Macro Global Alpha Select Onshore Fund, LLC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-03-27",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 12,
+      "sourceRow": 19,
+      "sourcePage": 3
+    },
+    {
+      "description": "Key Square Partners II LLP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
+      "sourceRow": 17,
+      "sourcePage": 3
+    },
+    {
+      "description": "Key Square Partners II LLP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
+      "sourceRow": 18,
+      "sourcePage": 3
+    },
+    {
+      "description": "Roxo Energy Funding IV LLC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
+      "sourceRow": 16,
       "sourcePage": 2
+    },
+    {
+      "description": "Roxo Energy Funding IV LLC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
+      "sourceRow": 14,
+      "sourcePage": 2
+    },
+    {
+      "description": "Roxo Energy Funding IV LLC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-03-25",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
+      "sourceRow": 15,
+      "sourcePage": 2
+    },
+    {
+      "description": "Skye Global Fund",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-03-11",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
+      "sourceRow": 13,
+      "sourcePage": 2
+    },
+    {
+      "description": "Archer-Daniels-Midland Co. (ADM)",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2025-03-04",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CF8CA0328CB1970085258E7B002D9B7E/$FILE/Scott-Bessent-2026-278ANNU.pdf",
+      "sourcePage": 11,
+      "sourceRow": 28,
+      "notes": "No matching issuer/date/type/amount occurrence in current local official JSON; reviewed source row, not imported."
     },
     {
       "description": "iShares MSCI Germany ETF (EWG)",
@@ -107,6 +238,17 @@
       "sourcePage": 2
     },
     {
+      "description": "SPDR Gold Shares (GLD)",
+      "ticker": "GLD",
+      "type": "Sale",
+      "date": "2025-03-04",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
+      "sourceRow": 5,
+      "sourcePage": 2
+    },
+    {
       "description": "Verizon Communications, Inc. (VZ)",
       "ticker": "VZ",
       "type": "Sale",
@@ -118,135 +260,47 @@
       "sourcePage": 2
     },
     {
-      "description": "Skye Global Fund",
+      "description": "Key Square Master Fund SP",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-03-11",
-      "amount": "$15,001-$50,000",
+      "date": "2025-02-21",
+      "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 13,
+      "sourceRow": 12,
       "sourcePage": 2
     },
     {
-      "description": "Roxo Energy Funding IV LLC",
+      "description": "Key Square Group LP",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-03-25",
+      "date": "2025-02-20",
       "amount": "$250,001-$500,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 16,
+      "sourceRow": 11,
       "sourcePage": 2
     },
     {
-      "description": "Key Square Partners II LLP",
+      "description": "Key Square Group LP",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 17,
-      "sourcePage": 3
-    },
-    {
-      "description": "Roxo Energy Funding IV LLC",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$100,001-$250,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 14,
-      "sourcePage": 2
-    },
-    {
-      "description": "Roxo Energy Funding IV LLC",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2025-03-25",
-      "amount": "$500,001-$1,000,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 15,
-      "sourcePage": 2
-    },
-    {
-      "description": "Totem Macro Global Alpha Select Onshore Fund, LLC",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2025-03-27",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 19,
-      "sourcePage": 3
-    },
-    {
-      "description": "Castle Hook LP",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2025-03-27",
-      "amount": "$15,001-$50,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 20,
-      "sourcePage": 3
-    },
-    {
-      "description": "Old Farm Partners Master",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2025-04-24",
+      "date": "2025-02-19",
       "amount": "$50,001-$100,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 23,
-      "sourcePage": 3
-    },
-    {
-      "description": "Totem Macro Global Alpha Select Onshore Fund, LLC",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2025-06-30",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 24,
-      "sourcePage": 3
-    },
-    {
-      "description": "Totem Management Seed",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2025-09-23",
-      "amount": "$250,001-$500,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FE9B4FD2E26CCFAC85258D7100343B09/$FILE/Scott-Bessent-12.05.2025-278T.pdf",
-      "sourceRow": 1,
+      "sourceRow": 8,
       "sourcePage": 2
     },
     {
-      "description": "GreenGage Global Holdings",
+      "description": "Key Square Partners II LP",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-11-27",
+      "date": "2025-02-19",
       "amount": "$100,001-$250,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FE9B4FD2E26CCFAC85258D7100343B09/$FILE/Scott-Bessent-12.05.2025-278T.pdf",
-      "sourceRow": 2,
-      "sourcePage": 2
-    },
-    {
-      "description": "SPDR Gold Shares (GLD)",
-      "ticker": "GLD",
-      "type": "Sale",
-      "date": "2025-03-04",
-      "amount": "$50,001-$100,000",
-      "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 5,
+      "sourceRow": 9,
       "sourcePage": 2
     },
     {
@@ -261,43 +315,39 @@
       "sourcePage": 2
     },
     {
-      "description": "Key Square Partners II LLP",
+      "description": "Key Square Group LP",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-03-25",
+      "date": "2025-02-11",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 18,
-      "sourcePage": 3
+      "sourceRow": 7,
+      "sourcePage": 2
     },
     {
-      "description": "Castle Hook LP",
+      "description": "Old Farm Partners",
       "ticker": null,
       "type": "Sale",
-      "date": "2025-03-27",
-      "amount": "$15,001-$50,000",
+      "date": "2025-01-28",
+      "amount": "$100,001-$250,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 21,
-      "sourcePage": 3
-    },
-    {
-      "description": "Castle Hook LP",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2025-03-27",
-      "amount": "$15,001-$50,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
-      "sourceRow": 22,
-      "sourcePage": 3
+      "sourceRow": 6,
+      "sourcePage": 2
     }
   ],
   "summary": "Bessent reported 26 sales estimated at $3.3M between January 28, 2025 and November 27, 2025, with no purchases on record. None of the transactions were flagged as filed late.",
   "confirmedDate": "2025-01-27",
   "party": "R",
   "sourceFilings": [
+    {
+      "date": "2026-09-23",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CF8CA0328CB1970085258E7B002D9B7E/$FILE/Scott-Bessent-2026-278ANNU.pdf",
+      "label": "Scott-Bessent-2026-278ANNU",
+      "kind": "annual-278e",
+      "pageCount": 16
+    },
     {
       "date": "2025-12-31",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FE9B4FD2E26CCFAC85258D7100343B09/$FILE/Scott-Bessent-12.05.2025-278T.pdf",
@@ -308,5 +358,6 @@
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summaryStaleSince": "2026-10-29"
 }

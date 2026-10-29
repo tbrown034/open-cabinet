@@ -1,0 +1,317 @@
+{
+  "key": "5a8bf00f48be5e7d",
+  "pdfSha256": "2e667abb21d0d737f0860ba7ec18d5896e5974eec8895d21e451ee5718b010b2",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf",
+  "chunk": {
+    "first": 7,
+    "last": 7
+  },
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-10-29T01:06:33.743Z",
+  "transactions": [
+    {
+      "description": "APPLOVIN CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "CORE & MAIN INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "EVERPURE INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.75
+    },
+    {
+      "description": "COREWEAVE INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "CREDO TECHNOLOGY GROUP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "AECOM",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "CELSIUS HLDGS INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "MODERNA INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "ALNYLAM PHARMACEUTICALS",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "AKAMAI TECHNOLOGIES INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "TAKE-TWO INTERACTIVE SOF",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "MOBILITY GLOBAL INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "POST HLDGS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "CINCINNATI FINL CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "BROADCOM INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "L3HARRIS TECHNOLOGIES IN",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "THE TRADE DESK INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "SHIFT4 PMTS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "THE CIGNA GROUP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "AAON INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "RB GLOBAL INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "DELL TECHNOLOGIES INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "MARKEL GROUP INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "UPSTART HLDGS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "LUCID GROUP INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "SYNOPSYS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "CMS ENERGY CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "PPL CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "BERKSHIRE HATHAWAY",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "PALO ALTO NETWORKS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "WINGSTOP INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "ROCKET LAB CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "ATLASSIAN CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 3557,
+    "outputTokens": 2730,
+    "estimatedCostUsd": 0.0516
+  }
+}

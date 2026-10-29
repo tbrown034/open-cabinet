@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-09-14T19:01:46.853Z",
-  "generatedBy": "scripts/record-annual-verification.ts",
+  "generatedAt": "2026-10-29T02:38:33.126Z",
+  "generatedBy": "scripts/record-annual-verification.ts + approved Oct 28 source review",
   "inputs": {
     "audit/plumber-trump.json": "sha256:c4e921dad1aadbb6095ac7046b2e5dab0af78cb59cd4f1132075f30fb7274e2b (21279 rows)",
     "audit/model-reads/sonnet-p*.json": "229 chunks, 21285 rows",
@@ -11,11 +11,14 @@
     "audit/trump-visual*.md": "62 pages compared as images",
     "audit/lane-verify/report.md": "sha256:e388fe21787fd81cf739b66946780c7f02d0df64123527ab6f8b2ee24b6c7fdc",
     "audit/spot-check-2026-09-14.txt": "sha256:aafa5baddd57239038c07f852bb7053bd0a7bd8245b64406968001c2683480bc; hand-checked by Trevor Brown, Sept. 14, 2026, 1:34 PM EDT. 20 of 20 rows match the PDF page and row number (10 Trump annual, 10 Bisignano annual). Seed 20260914.",
-    "data/meta/row-trace-log.json": "full run 2026-09-14T18:51:40.103Z at d38df7e: PASS, 23127 paged rows passed, 322 located"
+    "data/meta/row-trace-log.json": "full run 2026-09-14T18:51:40.103Z at d38df7e: PASS, 23127 paged rows passed, 322 located",
+    "data/review/annual-import-2026-10-28-program-read.json": "Independent PDF coordinate extraction: 47/47 exact normalized source tuples match",
+    "data/review/annual-import-2026-10-28-model-read.json": "Independent source-image audit of all 277 annual-report transaction occurrences",
+    "row-trace-2026-10-28": "2026-10-29T02:37:34.153Z: 191/191 source-page checks pass; all mutated negative controls rejected"
   },
   "summary": {
-    "laneRows": 21251,
-    "recorded": 21251,
+    "laneRows": 21298,
+    "recorded": 21298,
     "gaps": 0
   },
   "rows": {
@@ -401792,6 +401795,852 @@
       "secondCompanyAgree": false,
       "rowTracePass": true,
       "imageChecked": false,
+      "nameAgree": true
+    },
+    "e2903db261a7aa644b2a0b0d": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 1,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "bc8f14802fd8edd57fceef9f": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 2,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "3ebd9c253a50dfba7f9cf78a": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 3,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "c17659fe044fee2cfd406108": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 4,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "95c61455d35ac61c74c71dfa": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 5,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "de3139e3f23243337da78396": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 6,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "fdd1b50c719baefe90ab0b75": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 7,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "45e9fd598da83fc414689035": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 8,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "197a6f5c9616396fa1e81dd6": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 9,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "144a7c8ee403091dfe869878": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 10,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "6d3936be4ba4886e973e6c50": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 11,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "a392d2acc33766fd247c9732": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 12,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "4810f74fe4316376bebe24c1": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 13,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "0e87a1799d74797fbbe42e2a": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 14,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "a32b21d0ece7d38102b4c0ec": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 15,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "8c1b85f9b11b01ceac5c68c7": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 16,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "b6826093d962e5a1145b13cc": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 17,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "ed60dc9ae2d1348a40a9c7da": {
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "sourcePage": 14,
+      "sourceRow": 18,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "d2ce821436ff3f8de0367b5e": {
+      "slug": "chavez-deremer-lori",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf",
+      "sourcePage": 12,
+      "sourceRow": 101,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "59f29b4a057c2e5bb421e769": {
+      "slug": "chavez-deremer-lori",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf",
+      "sourcePage": 12,
+      "sourceRow": 102,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "dda37729aaca94482ed2d5dd": {
+      "slug": "chavez-deremer-lori",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf",
+      "sourcePage": 12,
+      "sourceRow": 103,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "2bb2a381821ad0d2ddc6ebe1": {
+      "slug": "chavez-deremer-lori",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf",
+      "sourcePage": 12,
+      "sourceRow": 104,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "feb0156777fcb4d3306d01d2": {
+      "slug": "chavez-deremer-lori",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf",
+      "sourcePage": 12,
+      "sourceRow": 105,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "549682d6c29b3b21bf5fa287": {
+      "slug": "chavez-deremer-lori",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf",
+      "sourcePage": 12,
+      "sourceRow": 106,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "83bd2c4da17bb4f830ea9e00": {
+      "slug": "chavez-deremer-lori",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf",
+      "sourcePage": 12,
+      "sourceRow": 107,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "50480c4a64b71dc2988371b7": {
+      "slug": "chavez-deremer-lori",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf",
+      "sourcePage": 12,
+      "sourceRow": 108,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "e02d2440d705e5aafbd8daee": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 30,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "75d698957aa50e07404b22fe": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 31,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "06148fa21640172948ea3981": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 32,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "982183bfb2a05e4ff3153c27": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 33,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "dda37b863eca97033d5a9e5c": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 34,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "2e471a2e2798a7949009c2a7": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 35,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "4e5d20aee0faf80e28d1bd55": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 36,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "87b5de6dc97c40cd4040f401": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 37,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "7d0ee0665cfb7ef58772ca29": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 38,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "0b4e12e12a52a7728635e6bd": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 39,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "97d66a7aaba27e0b4029000e": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 41,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "968d734af0e6cd478952502b": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 42,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "4c405d7943f946ab68e0c6d6": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 43,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "be3f786aa8cf9f7218cd9ff8": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 44,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "38defcad58dcd95c2f783586": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 45,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "e91f3deb78f9f6e0dbfbd4be": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 46,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "b40a8433de9defa526f01521": {
+      "slug": "edgar-troy-d",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0E9E2AF702779A3C85258E7B002DABC9/$FILE/Troy-D-Edgar-2026-278ANNU.pdf",
+      "sourcePage": 13,
+      "sourceRow": 64,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "7e4165e8d540a4ee6b7d753c": {
+      "slug": "bessent-scott",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CF8CA0328CB1970085258E7B002D9B7E/$FILE/Scott-Bessent-2026-278ANNU.pdf",
+      "sourcePage": 11,
+      "sourceRow": 27,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "e44dde1c38a8f38c588f2bcf": {
+      "slug": "bessent-scott",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CF8CA0328CB1970085258E7B002D9B7E/$FILE/Scott-Bessent-2026-278ANNU.pdf",
+      "sourcePage": 11,
+      "sourceRow": 28,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "79414f5e9c9df57a33c34f45": {
+      "slug": "bessent-scott",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CF8CA0328CB1970085258E7B002D9B7E/$FILE/Scott-Bessent-2026-278ANNU.pdf",
+      "sourcePage": 11,
+      "sourceRow": 29,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
+      "nameAgree": true
+    },
+    "41fcc4961552b21764dc3487": {
+      "slug": "hegseth-pete",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 40,
+      "evidence": [
+        "pdfplumber-column-agree",
+        "independent-codex-page-read-agree",
+        "row-trace-pass",
+        "image-check"
+      ],
+      "programAgree": true,
+      "modelPageReadAgree": true,
+      "secondCompanyAgree": false,
+      "rowTracePass": true,
+      "imageChecked": true,
       "nameAgree": true
     }
   },

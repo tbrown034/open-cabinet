@@ -548,7 +548,7 @@ export function pendingNote(pending: {
   return (
     `Rows matching this question but not yet checked: ` +
     `${pending.underReview.toLocaleString("en-US")} under review, ` +
-    `${pending.auditPending.toLocaleString("en-US")} awaiting audit, ` +
+    `${pending.auditPending.toLocaleString("en-US")} waiting on a person, ` +
     `${pending.notYetCompared.toLocaleString("en-US")} not yet compared.`
   );
 }
@@ -563,7 +563,7 @@ export function pendingAnswer(
 
   const breakdown =
     `${pending.underReview.toLocaleString("en-US")} under review, ` +
-    `${pending.auditPending.toLocaleString("en-US")} awaiting the page audit and ` +
+    `${pending.auditPending.toLocaleString("en-US")} waiting on a person and ` +
     `${pending.notYetCompared.toLocaleString("en-US")} not yet compared`;
   const lead = subject
     ? `${subject} is tracked here.`

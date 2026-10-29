@@ -1,0 +1,89 @@
+{
+  "key": "97376743cb91fab9",
+  "pdfSha256": "e6d226440fd82a146d9e3cc93986bae512ca3c373cd38407c617e725709ef4cb",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-10-29T01:02:23.011Z",
+  "transactions": [
+    {
+      "description": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Class Shares (VTIP)",
+      "ticker": "VTIP",
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
+      "ticker": "VTEB",
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "iShares National Muni Bond ETF (MUB)",
+      "ticker": "MUB",
+      "type": "Purchase",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Schwab US TIPS ETF (SCHP)",
+      "ticker": "SCHP",
+      "type": "Purchase",
+      "date": "2026-09-10",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Class Shares (VTIP)",
+      "ticker": "VTIP",
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
+      "ticker": "VTEB",
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "iShares National Muni Bond ETF (MUB)",
+      "ticker": "MUB",
+      "type": "Purchase",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Schwab US TIPS ETF (SCHP)",
+      "ticker": "SCHP",
+      "type": "Purchase",
+      "date": "2026-09-10",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 6867,
+    "outputTokens": 774,
+    "estimatedCostUsd": 0.0322
+  }
+}

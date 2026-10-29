@@ -1,0 +1,35 @@
+{
+  "key": "0e8c329ee378d86e",
+  "pdfSha256": "0c3f8195b1256d9ef59f76fb789c102b8abc4d77d9b6008a52757e1118f4ca7e",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B157175D415FEC4685258E82002DBEBE/$FILE/Scott-A-Kupor-07.31.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-10-29T01:02:09.894Z",
+  "transactions": [
+    {
+      "description": "Erasca Inc. Common Stock (ERAS)",
+      "ticker": "ERAS",
+      "type": "Sale",
+      "date": "2026-07-30",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Revolution Medicines Inc. Common Stock (RVMD)",
+      "ticker": "RVMD",
+      "type": "Sale",
+      "date": "2026-07-30",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 6667,
+    "outputTokens": 188,
+    "estimatedCostUsd": 0.0228
+  }
+}

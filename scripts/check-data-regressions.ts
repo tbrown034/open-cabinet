@@ -8,7 +8,20 @@ interface ParsedTransactionsFile {
 
 interface OfficialData {
   slug: string;
-  transactions: unknown[];
+  sourceFilings?: Array<{ url: string }>;
+  transactions: Array<{
+    description: string;
+    sourceUrl?: string;
+    sourceKind?: string;
+    type: string;
+    date: string;
+    amount: string;
+    lateFilingFlag: boolean | null;
+    sourcePage?: number;
+    sourceRow?: number;
+    dateNote?: string;
+    notes?: string;
+  }>;
 }
 
 async function readJson<T>(relativePath: string): Promise<T> {
@@ -44,10 +57,13 @@ async function main() {
   // Sep 12, 2026, annual-report lane: Trump's 2026 annual 278e Part 7 adds
   // 21,115 rows (21,285 read, minus the 170 matched one-to-one to a posted
   // 278-T): 10,096 -> 31,211. His 278-T rows are unchanged.
-  assertEqual(trump.transactions.length, 31211, "Trump aggregate profile transaction count");
+  // Oct 28: Sept 17 filing adds 517 August transactions. IBM printed row
+  // 64 is corrected to Aug 3 by Trevor's source-image ruling, retained
+  // separately from the original model cache.
+  assertEqual(trump.transactions.length, 31728, "Trump aggregate profile transaction count");
   assertEqual(
     trump.transactions.filter((tx) => (tx as { sourceKind?: string }).sourceKind === undefined).length,
-    10096,
+    10613,
     "Trump 278-T transaction count"
   );
   // Aug 22, 2026 ingest: Trump 08.12.2026 filing (+1,051, rows 1-1051 visually
@@ -61,9 +77,11 @@ async function main() {
   // Sep 12: annual-report lane, +21,248 rows read from 19 annual and
   // termination reports (Trump 21,115; Ueland 56; Bisignano 37; Miran 12;
   // Sonderling 8; Turner 7; McMahon 6; Dixon 4; Bedford 2; Duffy 1): 33,964.
-  assertEqual(fullDataset.transactionCount, 33961, "Full dataset counted transaction count");
+  // Oct 28: Kupor three filings + Kratsios one add 17; Trump adds 517.
+  // Approved annual review: 46 clear additions and the printed-year AVUV row.
+  assertEqual(fullDataset.transactionCount, 34542, "Full dataset counted transaction count");
   assertEqual(fullDataset.historicalCount, 3, "Full dataset historical transaction count");
-  assertEqual(fullDataset.officials.reduce((n, o) => n + o.transactions.length, 0), 33964, "Full dataset preserved rows");
+  assertEqual(fullDataset.officials.reduce((n, o) => n + o.transactions.length, 0), 34545, "Full dataset preserved rows");
   assertEqual(
     fullDataset.officials.reduce(
       (n, o) => n + o.transactions.filter((tx) => (tx as { sourceKind?: string }).sourceKind === undefined).length,
@@ -71,7 +89,7 @@ async function main() {
     ),
     // Sep 13: Molinaro's three termination-report rows, parsed by the
     // 278-T pipeline in April, are termination-278e rows now: 11,555 -> 12,713.
-    12713,
+    13247,
     "Full dataset 278-T rows"
   );
 
@@ -81,9 +99,55 @@ async function main() {
   }
   assertEqual(
     exportedTrump.transactions.length,
-    31211,
+    31728,
     "Full dataset Trump aggregate transaction count"
   );
+
+  const august = trump.transactions.filter((tx) =>
+    tx.sourceUrl?.endsWith("/Donald-J-Trump.09.17.2026-278T.pdf")
+  );
+  assertEqual(august.length, 517, "Trump Sept 17 filing rows");
+  // Source-image anchors: page 3 row 64; page 13 rows 371, 383, 386.
+  // The two Chevron purchases have very different ranges; do not conflate them.
+  for (const expected of [
+    { description: "IBM CORP", date: "2026-08-03", amount: "$100,001-$250,000", lateFilingFlag: true },
+    { description: "CHEVRON CORP", date: "2026-08-26", amount: "$15,001-$50,000", lateFilingFlag: false },
+    { description: "CHEVRON CORP", date: "2026-08-21", amount: "$1,000,001-$5,000,000", lateFilingFlag: false },
+    { description: "CONOCOPHILLIPS", date: "2026-08-21", amount: "$1,000,001-$5,000,000", lateFilingFlag: false },
+  ]) {
+    assertEqual(august.filter((tx) => tx.type === "Purchase" &&
+      tx.description === expected.description && tx.date === expected.date &&
+      tx.amount === expected.amount && tx.lateFilingFlag === expected.lateFilingFlag
+    ).length, 1, `Source-image anchor ${expected.description} ${expected.date}`);
+  }
+  assertEqual(august.filter((tx) => tx.date < "2026-08-03" || tx.date > "2026-08-31").length,
+    0, "Trump Sept 17 filing dates outside August 3–31");
+
+  const approved = await readJson<{
+    rows: Array<{ slug: string; transaction: OfficialData["transactions"][number] }>;
+    filings: Array<{ slug: string; filing: { url: string } }>;
+    notes: Array<{ slug: string; sourceUrl: string; description: string; date: string; amount: string; note: string }>;
+  }>("data/review/annual-import-2026-10-28.json");
+  for (const { slug, transaction: expected } of approved.rows) {
+    const official = fullDataset.officials.find((o) => o.slug === slug)!;
+    const rows = official.transactions.filter((tx) => tx.sourceUrl === expected.sourceUrl && tx.sourcePage === expected.sourcePage && tx.sourceRow === expected.sourceRow);
+    if (rows.length !== 1 || rows[0].description !== expected.description || rows[0].date !== expected.date || rows[0].amount !== expected.amount || rows[0].type !== expected.type || rows[0].lateFilingFlag !== null || rows[0].sourceKind !== expected.sourceKind || rows[0].dateNote !== expected.dateNote) {
+      throw new Error(`Approved annual source row missing, duplicated or changed: ${slug} row ${expected.sourceRow}`);
+    }
+  }
+  assertEqual(approved.rows.length, 47, "Approved annual rows preserved, including printed-year note");
+  for (const { slug, filing } of approved.filings) {
+    const official = await readJson<OfficialData>(`data/officials/${slug}.json`);
+    assertEqual((official.sourceFilings ?? []).filter((f) => f.url === filing.url).length, 1, `Reviewed report source ${slug}`);
+  }
+  for (const expected of approved.notes) {
+    const official = fullDataset.officials.find((o) => o.slug === expected.slug)!;
+    const rows = official.transactions.filter((tx) => tx.sourceUrl === expected.sourceUrl && tx.description === expected.description && tx.date === expected.date);
+    if (rows.length !== 1 || rows[0].amount !== expected.amount || !rows[0].notes?.includes(expected.note)) {
+      throw new Error(`Original conflicting source range or note changed: ${expected.description}`);
+    }
+    console.log(`PASS Original source range retained with conflict note: ${expected.description}`);
+  }
 }
 
 main().catch((error) => {

@@ -62,8 +62,8 @@ export interface PublishedRow {
 /**
  * A parsed row that is not checked. Never answered from, always counted.
  * Three states, because they mean different things to a reader: a check
- * disagreed, a check agreed but the page audit has not run, or nothing has
- * compared it yet.
+ * disagreed and nobody has settled it, one read agreed but another lane
+ * disagreed so a person decides, or nothing has compared it yet.
  */
 export type PendingState = "underReview" | "auditPending" | "notYetCompared";
 
@@ -90,7 +90,7 @@ export interface PublishedRowsSummary {
   checked: number;
   /** Rows a check disagreed on; a person decides. */
   underReview: number;
-  /** A program or a second model agreed; the page audit has not run. */
+  /** Reads disagreed, so the row waits for a person to settle it. */
   auditPending: number;
   /** One model read it and nothing has compared it. */
   notYetCompared: number;

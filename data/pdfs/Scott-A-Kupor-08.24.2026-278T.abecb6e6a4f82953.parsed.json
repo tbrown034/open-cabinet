@@ -1,0 +1,62 @@
+{
+  "key": "abecb6e6a4f82953",
+  "pdfSha256": "6ace9bf6754e87fee551c8302ca5025d8bc655168f35cc85b69cb2607258da3a",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8FD9D6011188F9BE85258E9A002DB7D1/$FILE/Scott-A-Kupor-08.24.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-10-29T01:02:02.039Z",
+  "transactions": [
+    {
+      "description": "Airbnb Inc. Class A Common Stock",
+      "ticker": "ABNB",
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Figma Common Stock",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Samsara Inc. Class A Common Stock",
+      "ticker": "IOT",
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Okta, Inc.",
+      "ticker": "OKTA",
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Pinterest, Inc.",
+      "ticker": "PINS",
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 6817,
+    "outputTokens": 437,
+    "estimatedCostUsd": 0.027
+  }
+}

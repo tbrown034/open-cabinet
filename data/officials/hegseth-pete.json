@@ -8,103 +8,172 @@
   "mostRecentFilingDate": "2025-06-07",
   "transactions": [
     {
-      "description": "Walmart, Inc.",
-      "ticker": "WMT",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 1,
-      "sourcePage": 2
+      "description": "Avantis US Small Cap Value ETF (AVUV)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-03-25",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 40,
+      "dateNote": "Published as printed: this annual report gives March 25, 2026 (03/25/2026) for this purchase, while nearby transactions are dated 2025. The printed year has not been changed."
     },
     {
-      "description": "Thermo Fisher Scientific, Inc.",
-      "ticker": "TMO",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 2,
-      "sourcePage": 2
+      "description": "SPDR S&P 500 ETF Trust (SPY)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-10-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 46
     },
     {
-      "description": "PepsiCo, Inc.",
-      "ticker": "PEP",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 3,
-      "sourcePage": 2
+      "description": "Avantis US Equity ETF (AVUS)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-07-02",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 44
     },
     {
-      "description": "The PNC Financial Services Group, Inc.",
-      "ticker": "PNC",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 4,
-      "sourcePage": 2
+      "description": "Avantis US Small Cap Value ETF (AVUV)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-07-02",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 45
     },
     {
-      "description": "Microsoft Corp.",
-      "ticker": "MSFT",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 5,
-      "sourcePage": 2
+      "description": "Invesco QQQ Trust, Series 1 (QQQ)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-07-02",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 43
     },
     {
-      "description": "Lowe's Cos., Inc.",
-      "ticker": "LOW",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 6,
-      "sourcePage": 2
+      "description": "SPDR S&P 500 ETF Trust (SPY)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-07-02",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 42
     },
     {
-      "description": "International Business Machines Corp.",
-      "ticker": "IBM",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 7,
-      "sourcePage": 2
-    },
-    {
-      "description": "Danaher Corp.",
-      "ticker": "DHR",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 8,
-      "sourcePage": 2
-    },
-    {
-      "description": "Apple, Inc.",
-      "ticker": "AAPL",
-      "type": "Sale",
-      "date": "2025-03-24",
+      "description": "SPDR S&P 500 ETF Trust (SPY)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-04-03",
       "amount": "$15,001-$50,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 8,
+      "sourceRow": 41
+    },
+    {
+      "description": "Invesco QQQ Trust, Series 1 (QQQ)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-04-02",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 32
+    },
+    {
+      "description": "SPDR S&P 500 ETF Trust (SPY)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-04-02",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 33
+    },
+    {
+      "description": "Morgan Stanley",
+      "ticker": "MS",
+      "type": "Sale",
+      "date": "2025-04-01",
+      "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 9,
-      "sourcePage": 2
+      "sourceRow": 29,
+      "sourcePage": 3
+    },
+    {
+      "description": "Avantis US Equity ETF (AVUS)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-03-25",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 39
+    },
+    {
+      "description": "Invesco QQQ Trust, Series 1 (QQQ)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-03-25",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 38
+    },
+    {
+      "description": "SPDR S&P 500 ETF Trust (SPY)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-03-25",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 37
     },
     {
       "description": "Advanced Micro Devices, Inc.",
@@ -115,39 +184,6 @@
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
       "sourceRow": 10,
-      "sourcePage": 2
-    },
-    {
-      "description": "Trane Technologies plc",
-      "ticker": "TT",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 11,
-      "sourcePage": 2
-    },
-    {
-      "description": "Laboratory Corp. of America Holdings",
-      "ticker": "LH",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 12,
-      "sourcePage": 2
-    },
-    {
-      "description": "Chubb Ltd.",
-      "ticker": "CB",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 13,
       "sourcePage": 2
     },
     {
@@ -162,50 +198,6 @@
       "sourcePage": 2
     },
     {
-      "description": "Mastercard, Inc.",
-      "ticker": "MA",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 15,
-      "sourcePage": 2
-    },
-    {
-      "description": "Mondelez International, Inc.",
-      "ticker": "MDLZ",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 16,
-      "sourcePage": 2
-    },
-    {
-      "description": "T-Mobile US, Inc.",
-      "ticker": "TMUS",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$15,001-$50,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 17,
-      "sourcePage": 2
-    },
-    {
-      "description": "JPMorgan Chase & Co.",
-      "ticker": "JPM",
-      "type": "Sale",
-      "date": "2025-03-24",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 18,
-      "sourcePage": 2
-    },
-    {
       "description": "Amazon.com, Inc.",
       "ticker": "AMZN",
       "type": "Sale",
@@ -214,6 +206,17 @@
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
       "sourceRow": 19,
+      "sourcePage": 2
+    },
+    {
+      "description": "Apple, Inc.",
+      "ticker": "AAPL",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 9,
       "sourcePage": 2
     },
     {
@@ -228,15 +231,15 @@
       "sourcePage": 2
     },
     {
-      "description": "Oracle Corp.",
-      "ticker": "ORCL",
+      "description": "Chubb Ltd.",
+      "ticker": "CB",
       "type": "Sale",
       "date": "2025-03-24",
-      "amount": "$15,001-$50,000",
+      "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 21,
-      "sourcePage": 3
+      "sourceRow": 13,
+      "sourcePage": 2
     },
     {
       "description": "Costco Wholesale Corp.",
@@ -250,6 +253,160 @@
       "sourcePage": 3
     },
     {
+      "description": "Danaher Corp.",
+      "ticker": "DHR",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 8,
+      "sourcePage": 2
+    },
+    {
+      "description": "International Business Machines Corp.",
+      "ticker": "IBM",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 7,
+      "sourcePage": 2
+    },
+    {
+      "description": "JPMorgan Chase & Co.",
+      "ticker": "JPM",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 18,
+      "sourcePage": 2
+    },
+    {
+      "description": "Laboratory Corp. of America Holdings",
+      "ticker": "LH",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 12,
+      "sourcePage": 2
+    },
+    {
+      "description": "Lowe's Cos., Inc.",
+      "ticker": "LOW",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 6,
+      "sourcePage": 2
+    },
+    {
+      "description": "Mastercard, Inc.",
+      "ticker": "MA",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 15,
+      "sourcePage": 2
+    },
+    {
+      "description": "Microsoft Corp.",
+      "ticker": "MSFT",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 5,
+      "sourcePage": 2
+    },
+    {
+      "description": "Mondelez International, Inc.",
+      "ticker": "MDLZ",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 16,
+      "sourcePage": 2
+    },
+    {
+      "description": "Oracle Corp.",
+      "ticker": "ORCL",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 21,
+      "sourcePage": 3
+    },
+    {
+      "description": "PepsiCo, Inc.",
+      "ticker": "PEP",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 3,
+      "sourcePage": 2
+    },
+    {
+      "description": "T-Mobile US, Inc.",
+      "ticker": "TMUS",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 17,
+      "sourcePage": 2
+    },
+    {
+      "description": "The PNC Financial Services Group, Inc.",
+      "ticker": "PNC",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 4,
+      "sourcePage": 2
+    },
+    {
+      "description": "Thermo Fisher Scientific, Inc.",
+      "ticker": "TMO",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 2,
+      "sourcePage": 2
+    },
+    {
+      "description": "Trane Technologies plc",
+      "ticker": "TT",
+      "type": "Sale",
+      "date": "2025-03-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 11,
+      "sourcePage": 2
+    },
+    {
       "description": "Visa, Inc.",
       "ticker": "V",
       "type": "Sale",
@@ -261,26 +418,80 @@
       "sourcePage": 3
     },
     {
-      "description": "Northrop Grumman Corp.",
-      "ticker": "NOC",
+      "description": "Walmart, Inc.",
+      "ticker": "WMT",
       "type": "Sale",
-      "date": "2025-02-07",
+      "date": "2025-03-24",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 24,
-      "sourcePage": 3
+      "sourceRow": 1,
+      "sourcePage": 2
     },
     {
-      "description": "KKR & Co., Inc.",
-      "ticker": "KKR",
-      "type": "Sale",
-      "date": "2025-02-07",
+      "description": "Invesco QQQ Trust, Series 1 (QQQ)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-02-24",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 30
+    },
+    {
+      "description": "SPDR S&P 500 ETF Trust (SPY)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-02-24",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 31
+    },
+    {
+      "description": "Invesco QQQ Trust, Series 1 (QQQ)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-02-11",
       "amount": "$15,001-$50,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 25,
-      "sourcePage": 3
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 36
+    },
+    {
+      "description": "Invesco QQQ Trust, Series 1 (QQQ)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-02-10",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 34
+    },
+    {
+      "description": "SPDR S&P 500 ETF Trust (SPY)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-02-10",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": null,
+      "sourceKind": "annual-278e",
+      "periodicStatus": "unresolved",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "sourcePage": 7,
+      "sourceRow": 35
     },
     {
       "description": "Blackstone Inc. Common Stock",
@@ -305,6 +516,17 @@
       "sourcePage": 3
     },
     {
+      "description": "KKR & Co., Inc.",
+      "ticker": "KKR",
+      "type": "Sale",
+      "date": "2025-02-07",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
+      "sourceRow": 25,
+      "sourcePage": 3
+    },
+    {
       "description": "Lockheed Martin Corp.",
       "ticker": "LMT",
       "type": "Sale",
@@ -316,14 +538,14 @@
       "sourcePage": 3
     },
     {
-      "description": "Morgan Stanley",
-      "ticker": "MS",
+      "description": "Northrop Grumman Corp.",
+      "ticker": "NOC",
       "type": "Sale",
-      "date": "2025-04-01",
+      "date": "2025-02-07",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
-      "sourceRow": 29,
+      "sourceRow": 24,
       "sourcePage": 3
     }
   ],
@@ -332,9 +554,17 @@
   "party": "R",
   "sourceFilings": [
     {
+      "date": "2026-09-24",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "label": "Pete-Hegseth-2026-278ANNU",
+      "kind": "annual-278e",
+      "pageCount": 13
+    },
+    {
       "date": "2025-06-07",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summaryStaleSince": "2026-10-29"
 }

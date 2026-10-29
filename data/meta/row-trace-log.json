@@ -2,6 +2,136 @@
   "version": 1,
   "runs": [
     {
+      "ranAt": "2026-10-29T02:37:34.153Z",
+      "gitSha": "1b860e4",
+      "options": {
+        "all": false,
+        "officials": [
+          "vaden-stephen-a",
+          "hegseth-pete",
+          "chavez-deremer-lori",
+          "edgar-troy-d",
+          "bessent-scott",
+          "blanche-todd",
+          "bondi-pam",
+          "lawrence-paul"
+        ],
+        "sampleTrump": 500,
+        "fullTrump": false,
+        "seed": 20260913,
+        "controls": 200
+      },
+      "result": "PASS",
+      "totals": {
+        "paged": 191,
+        "passed": 191,
+        "failed": 0,
+        "unpaged": 0,
+        "located": 0,
+        "unlocated": 0,
+        "skipped": 97,
+        "officials": 8,
+        "pdfsFetched": 0
+      },
+      "perOfficial": {
+        "bessent-scott": {
+          "paged": 29,
+          "passed": 29,
+          "failed": 0,
+          "unpaged": 0,
+          "located": 0,
+          "unlocated": 0,
+          "skipped": 0
+        },
+        "blanche-todd": {
+          "paged": 15,
+          "passed": 15,
+          "failed": 0,
+          "unpaged": 0,
+          "located": 0,
+          "unlocated": 0,
+          "skipped": 0
+        },
+        "bondi-pam": {
+          "paged": 2,
+          "passed": 2,
+          "failed": 0,
+          "unpaged": 0,
+          "located": 0,
+          "unlocated": 0,
+          "skipped": 0
+        },
+        "chavez-deremer-lori": {
+          "paged": 8,
+          "passed": 8,
+          "failed": 0,
+          "unpaged": 0,
+          "located": 0,
+          "unlocated": 0,
+          "skipped": 97
+        },
+        "edgar-troy-d": {
+          "paged": 64,
+          "passed": 64,
+          "failed": 0,
+          "unpaged": 0,
+          "located": 0,
+          "unlocated": 0,
+          "skipped": 0
+        },
+        "hegseth-pete": {
+          "paged": 46,
+          "passed": 46,
+          "failed": 0,
+          "unpaged": 0,
+          "located": 0,
+          "unlocated": 0,
+          "skipped": 0
+        },
+        "lawrence-paul": {
+          "paged": 3,
+          "passed": 3,
+          "failed": 0,
+          "unpaged": 0,
+          "located": 0,
+          "unlocated": 0,
+          "skipped": 0
+        },
+        "vaden-stephen-a": {
+          "paged": 24,
+          "passed": 24,
+          "failed": 0,
+          "unpaged": 0,
+          "located": 0,
+          "unlocated": 0,
+          "skipped": 0
+        }
+      },
+      "failures": [],
+      "controls": {
+        "sample": 191,
+        "dateShift": {
+          "caught": 191,
+          "uncaught": 0,
+          "notEvaluable": 0
+        },
+        "rowShift": {
+          "caught": 191,
+          "uncaught": 0,
+          "notEvaluable": 0
+        },
+        "descSwap": {
+          "caught": 191,
+          "uncaught": 0,
+          "notEvaluable": 0
+        }
+      },
+      "problems": [
+        "Lori-Chavez-DeRemer-07.02.2025-278T.pdf: 278-T rows without a page are outside this check (text layer not lane-confirmed)"
+      ],
+      "durationSeconds": 0
+    },
+    {
       "ranAt": "2026-09-14T18:51:40.103Z",
       "gitSha": "d38df7e",
       "options": {

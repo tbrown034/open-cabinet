@@ -1,0 +1,317 @@
+{
+  "key": "0f3e41649ecbedcc",
+  "pdfSha256": "2e667abb21d0d737f0860ba7ec18d5896e5974eec8895d21e451ee5718b010b2",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf",
+  "chunk": {
+    "first": 16,
+    "last": 16
+  },
+  "parserVersion": "2026-09-05.2+images-200dpi",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "gpt-6-astra",
+  "parsedAt": "2026-10-29T01:15:32.365Z",
+  "transactions": [
+    {
+      "description": "BOEING COMPANY",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "LENNOX INTL INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "HOME DEPOT INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ZOETIS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "T-MOBILE US INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "DATADOG INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "CDW CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "TRANSDIGM GROUP INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "DELL TECHNOLOGIES INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "PALO ALTO NETWORKS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "NVIDIA CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "KIMBERLY-CLARK CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "CHURCH & DWIGHT INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ADVANCED MICRO DEVICES INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "L3harris Technologies Inc",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.98
+    },
+    {
+      "description": "Abbott Labs",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "D R Horton Inc",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Ge Healthcare Technologies Inc",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Microsoft Corp",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Cme Group Inc",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Lennar Corp",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Boeing Co",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Qnity Electronics Inc",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.98
+    },
+    {
+      "description": "Vistra Corp",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Zoetis Inc",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "At&t Inc",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Mcdonalds",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Lowes Cos Inc",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Te Connectivity",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Procter & Gamble Co",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Accenture Plc Ireland",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Amazon Com Inc",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Costco Whsl Corp",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-17",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 3625,
+    "outputTokens": 1758,
+    "estimatedCostUsd": 0.1242
+  }
+}

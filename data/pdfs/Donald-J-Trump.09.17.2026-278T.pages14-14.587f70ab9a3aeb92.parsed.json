@@ -1,0 +1,317 @@
+{
+  "key": "587f70ab9a3aeb92",
+  "pdfSha256": "2e667abb21d0d737f0860ba7ec18d5896e5974eec8895d21e451ee5718b010b2",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf",
+  "chunk": {
+    "first": 14,
+    "last": 14
+  },
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-10-29T01:09:27.988Z",
+  "transactions": [
+    {
+      "description": "MONDELEZ INTL INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "BERKSHIRE HATHAWAY INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "BOOKING HLDGS INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "S&P GLOBAL INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "KROGER",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "PROGRESSIVE CORP OHIO",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "Blackstone Inc.",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "VERIZON COMMUNICATIONS",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "OCCIDENTAL PETE CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "CAPITAL ONE FINL CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "MASTERCARD INCORPORATED",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "CONSTELLATION ENERGY CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "AMERICAN EXPRESS CO PERP -E 6.4500%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-05",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.82
+    },
+    {
+      "description": "MCCORMICK & CO NON VOTING",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "PFIZER INC COM",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "AMERICAN EXPRESS CO PERP -E 6.4500%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-05",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.82
+    },
+    {
+      "description": "EXPAND ENERGY CORPORATION COM",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "EOG RESOURCES INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "AMERICAN EXPRESS CO PERP -E 6.4500%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-05",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.82
+    },
+    {
+      "description": "STRYKER CORP COM",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "NRG ENERGY INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "GENERAC HLDGS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "VERSANT MEDIA GROUP INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "TEXAS PACIFIC LAND CORPORATION",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "TAPESTRY INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "IDEXX LABS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "VERISK ANALYTICS INC.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "BALL CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "PPG INDS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "Interactive Brokers Group Inc",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "QUALCOMM INC COM",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "PUBLIC SVC ENTERPRISE GROUP INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    },
+    {
+      "description": "KLA Corp.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.85
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 3640,
+    "outputTokens": 2760,
+    "estimatedCostUsd": 0.0523
+  }
+}

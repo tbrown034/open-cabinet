@@ -189,7 +189,7 @@ export function filterRows(plan: QueryPlan, rows: PublishedRow[]): PublishedRow[
 export interface PendingCounts {
   /** A check disagreed; a person decides. */
   underReview: number;
-  /** A program or a second model agreed; the page audit has not run. */
+  /** Reads disagreed, so the row waits for a person to settle it. */
   auditPending: number;
   /** One model read it and nothing has compared it. */
   notYetCompared: number;
