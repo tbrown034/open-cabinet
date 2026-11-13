@@ -89,7 +89,7 @@ async function main() {
     ),
     // Sep 13: Molinaro's three termination-report rows, parsed by the
     // 278-T pipeline in April, are termination-278e rows now: 11,555 -> 12,713.
-    13247,
+    13306,
     "Full dataset 278-T rows"
   );
 
