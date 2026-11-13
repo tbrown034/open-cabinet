@@ -1,0 +1,62 @@
+{
+  "key": "fcdaa5a62ed73bc8",
+  "pdfSha256": "29797dfb2cc90567c8aa02601b4f13a76a46936b368be8e9c74b8ddce93eeffc",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-11-13T15:57:15.240Z",
+  "transactions": [
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: Grub Club Pets Ltd (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-12",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: Luna Pet Healthcare Limited (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-13",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: LymeAlert, Inc. (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-14",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: SoluPet Inc. (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-11",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: Wynwood Dog Food, Co (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-13",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 7339,
+    "outputTokens": 492,
+    "estimatedCostUsd": 0.0294
+  }
+}

@@ -79,7 +79,7 @@ async function main() {
   // Sonderling 8; Turner 7; McMahon 6; Dixon 4; Bedford 2; Duffy 1): 33,964.
   // Oct 28: Kupor three filings + Kratsios one add 17; Trump adds 517.
   // Approved annual review: 46 clear additions and the printed-year AVUV row.
-  assertEqual(fullDataset.transactionCount, 34542, "Full dataset counted transaction count");
+  assertEqual(fullDataset.transactionCount, 34601, "Full dataset counted transaction count");
   assertEqual(fullDataset.historicalCount, 3, "Full dataset historical transaction count");
   assertEqual(fullDataset.officials.reduce((n, o) => n + o.transactions.length, 0), 34545, "Full dataset preserved rows");
   assertEqual(

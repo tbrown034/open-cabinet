@@ -1,0 +1,62 @@
+{
+  "key": "5f805783f675da5f",
+  "pdfSha256": "84e1ffc5b6868cf4d58281f13787f405b17fd299770ec0c38f387a5f2e60db3c",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/73ACE37DF4955F3D85258EAC00333CC2/$FILE/Arjun-Mody-09.16.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-11-13T15:58:01.721Z",
+  "transactions": [
+    {
+      "description": "HSBC Structured note linked to NVIDIA",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "HSBC Structured note linked to NVIDIA",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-08-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-08-26",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-08-26",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "Electronic Arts, Inc. (EA)",
+      "ticker": "EA",
+      "type": "Sale",
+      "date": "2026-08-05",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.95
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 7173,
+    "outputTokens": 456,
+    "estimatedCostUsd": 0.0284
+  }
+}

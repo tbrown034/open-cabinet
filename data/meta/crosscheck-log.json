@@ -1,7 +1,7 @@
 {
   "version": 1,
   "checkerVersion": "2026-09-06.1",
-  "generatedAt": "2026-10-29T02:04:47.740Z",
+  "generatedAt": "2026-11-13T15:58:03.259Z",
   "entries": [
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/EC797C6A3CC5ABA085258DD4002D9D81/$FILE/Bryan-Bedford-02.27.2026-278T.pdf",
@@ -2392,6 +2392,52 @@
       "state": "checked_tuple_agreement",
       "rowsCompared": 69,
       "parseRecord": "current"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/075B248D2FFAF99985258EAC00333CC7/$FILE/Arjun-Mody-08.06.2026-278T.pdf",
+      "slug": "mody-arjun",
+      "filingDate": "2026-11-11",
+      "pdfFile": "Arjun-Mody-08.06.2026-278T.pdf",
+      "pdfSha256": "c5a61b6b39e106af91de2126cc808d6f29ab720cb79e62ec9f34fa05ce05c4e2",
+      "candidateSha256": "d4174b4c5a68c00d8660ad4190595fdd8c0467db6d77e111afe934793f9bc462",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 51,
+      "publishedRows": 51,
+      "parseRecord": "current",
+      "checkedAt": "2026-11-13T15:57:53.231Z"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/73ACE37DF4955F3D85258EAC00333CC2/$FILE/Arjun-Mody-09.16.2026-278T.pdf",
+      "slug": "mody-arjun",
+      "filingDate": "2026-11-11",
+      "pdfFile": "Arjun-Mody-09.16.2026-278T.pdf",
+      "pdfSha256": "84e1ffc5b6868cf4d58281f13787f405b17fd299770ec0c38f387a5f2e60db3c",
+      "candidateSha256": "ec769a366eac2781b0e9277aeeb2301a30fc2595ac46ba5a963960dbec095c6c",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 5,
+      "publishedRows": 5,
+      "parseRecord": "current",
+      "checkedAt": "2026-11-13T15:58:03.259Z"
     },
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3F589CB2A272619D85258DD5002DC58C/$FILE/Arjun-Mody-02.27.2026-278T.pdf",
@@ -25499,6 +25545,52 @@
       "state": "checked_tuple_agreement",
       "rowsCompared": 6,
       "parseRecord": "current"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7EB6D61438B7DBCC85258EAC00335375/$FILE/Kevin-Warsh-10.07.2026-278T.pdf",
+      "slug": "warsh-kevin",
+      "filingDate": "2026-11-11",
+      "pdfFile": "Kevin-Warsh-10.07.2026-278T.pdf",
+      "pdfSha256": "771bb65ad1c4e897a8839e9780c39a2c42642b028d6a92d4cd5ba638afe4e27c",
+      "candidateSha256": "086b83075e09dd11b091d49132b88b797dd504ed3deccc5dbdac87fcb0b7ed1f",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 1,
+      "publishedRows": 1,
+      "parseRecord": "current",
+      "checkedAt": "2026-11-13T15:57:05.746Z"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "slug": "warsh-kevin",
+      "filingDate": "2026-11-11",
+      "pdfFile": "Kevin-Warsh-09.09.2026-278T.pdf",
+      "pdfSha256": "29797dfb2cc90567c8aa02601b4f13a76a46936b368be8e9c74b8ddce93eeffc",
+      "candidateSha256": "a0490f8b09190ac1ed658e3b14fbf58e136e2a51db3a5cf4e2fbe1fc93c37d77",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 5,
+      "publishedRows": 5,
+      "parseRecord": "current",
+      "checkedAt": "2026-11-13T15:57:16.773Z"
     },
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CC5D2BAFDF8EB24085258E6E002DF7E9/$FILE/Kevin-Warsh-08.06.2026-278T.pdf",

@@ -1,0 +1,26 @@
+{
+  "key": "49b3bf2409d97547",
+  "pdfSha256": "771bb65ad1c4e897a8839e9780c39a2c42642b028d6a92d4cd5ba638afe4e27c",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7EB6D61438B7DBCC85258EAC00335375/$FILE/Kevin-Warsh-10.07.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-11-13T15:57:04.214Z",
+  "transactions": [
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: NanosVet, Inc. (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-18",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 7052,
+    "outputTokens": 105,
+    "estimatedCostUsd": 0.0227
+  }
+}

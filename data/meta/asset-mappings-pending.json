@@ -3,7 +3,7 @@
     "version": 1,
     "generatedBy": "scripts/seed-asset-registry.ts",
     "reason": "symbols filed on published rows that the SEC company list does not carry; identity awaits a person",
-    "entries": 200
+    "entries": 202
   },
   "pending": {
     "AAGIY": {
@@ -698,6 +698,28 @@
       ],
       "aliases": [],
       "rows": 23,
+      "officials": 1,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "EA": {
+      "symbol": "EA",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "unknown",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "Electronic Arts, Inc. (EA)"
+      ],
+      "filedSymbols": [
+        "EA"
+      ],
+      "aliases": [],
+      "rows": 1,
       "officials": 1,
       "review": {
         "status": "unreviewed",
@@ -1681,7 +1703,7 @@
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 2,
+      "rows": 6,
       "officials": 1,
       "review": {
         "status": "unreviewed",
@@ -1704,7 +1726,7 @@
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 2,
+      "rows": 6,
       "officials": 1,
       "review": {
         "status": "unreviewed",
@@ -3769,7 +3791,7 @@
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 4,
+      "rows": 8,
       "officials": 2,
       "review": {
         "status": "unreviewed",
@@ -3883,6 +3905,28 @@
       ],
       "aliases": [],
       "rows": 4,
+      "officials": 1,
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "VGT": {
+      "symbol": "VGT",
+      "reason": "not in SEC company_tickers.json",
+      "instrumentType": "etf",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "Vanguard Information Technology Index Fund ETF Class Shares (VGT)"
+      ],
+      "filedSymbols": [
+        "VGT"
+      ],
+      "aliases": [],
+      "rows": 2,
       "officials": 1,
       "review": {
         "status": "unreviewed",
@@ -4116,6 +4160,7 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
+        "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
         "Vanguard Total Stock Market Index Fund ETF Class Shares",
         "VANGUARD TOTAL STOCK MARKET INDEX FUND ETF SHARES"
       ],
@@ -4124,8 +4169,8 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 9,
-      "officials": 3,
+      "rows": 22,
+      "officials": 4,
       "review": {
         "status": "unreviewed",
         "reviewer": null,
@@ -4232,15 +4277,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "Vanguard Growth Index Fund ETF Class Shares",
-        "Vanguard Growth Index Fund ETF Class Shares (VUG)"
+        "Vanguard Growth Index Fund ETF Class Shares (VUG)",
+        "Vanguard Growth Index Fund ETF Class Shares"
       ],
       "filedSymbols": [
         "VUG",
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 12,
+      "rows": 26,
       "officials": 2,
       "review": {
         "status": "unreviewed",
@@ -4279,14 +4324,15 @@
       "displayName": null,
       "filedAs": [
         "Vanguard Emerging Markets Stock Index Fund ETF Shares",
-        "Vanguard Emerging Markets Stock Index Fund ETF Shares (VWO)"
+        "Vanguard Emerging Markets Stock Index Fund ETF Shares (VWO)",
+        "VanguardEmerging Markets Stock Index Fund ETF Shares (VWO)"
       ],
       "filedSymbols": [
         "VWO",
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 7,
+      "rows": 8,
       "officials": 2,
       "review": {
         "status": "unreviewed",
@@ -4325,14 +4371,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
+        "Vanguard Total International Stock Index Fund ETF Shares (VXUS)",
         "Vanguard Total International Stock Index Fund ETF Shares"
       ],
       "filedSymbols": [
         "VXUS"
       ],
       "aliases": [],
-      "rows": 1,
-      "officials": 1,
+      "rows": 5,
+      "officials": 2,
       "review": {
         "status": "unreviewed",
         "reviewer": null,

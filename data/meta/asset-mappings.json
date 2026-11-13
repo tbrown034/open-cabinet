@@ -10,10 +10,10 @@
       "snapshotSha256": "367fb917a218886e0070b9c349d741600b03759fb078d9f58aaca24d25b9c4ab",
       "snapshotEntries": 10415
     },
-    "symbolsInData": 1619,
+    "symbolsInData": 1621,
     "withheldRows": 5,
     "entries": 1419,
-    "pending": 200,
+    "pending": 202,
     "noSharedWord": 80
   },
   "assets": {
@@ -739,12 +739,12 @@
         "ACCENTURE PLC IRELAND CL A",
         "ACCENTURE PLC IRELAND F CLASS CLASS A",
         "ACCENTURE PLC IRELAND SHS CL A",
+        "Accenture Plc (ACN)",
         "Accenture Plc",
         "Accenture Plc Ireland",
         "ACCENTURE PLC IRELAND",
         "ACCENTURE PLC IRELAND CL A UNSOLICITED",
         "ACCENTURE IRELAND",
-        "Accenture Plc (ACN)",
         "Accenture Plc Ireland Shs Cl A"
       ],
       "filedSymbols": [
@@ -754,7 +754,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 84,
+      "rows": 86,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -812,10 +812,10 @@
         "ADOBE INC",
         "Adobe Inc (ADBE)",
         "Adobe, Inc.",
+        "Adobe, Inc. (ADBE)",
         "ADOBE INC (DELAWARE) UNSOLICITED",
         "ADOBE INC. (DELAWARE)",
         "Adobe Inc",
-        "Adobe, Inc. (ADBE)",
         "ADOBE INC COM"
       ],
       "filedSymbols": [
@@ -825,8 +825,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 99,
-      "officials": 7,
+      "rows": 101,
+      "officials": 8,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -1144,15 +1144,17 @@
       "displayName": null,
       "filedAs": [
         "AMEREN CORP",
+        "Ameren Corp. (AEE)",
         "AMEREN CORP UNSOLICITED"
       ],
       "filedSymbols": [
         "AEE",
+        "resolved:R1",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 21,
-      "officials": 1,
+      "rows": 23,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -8412,7 +8414,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
+      "rows": 44,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -10023,10 +10025,10 @@
       "displayName": null,
       "filedAs": [
         "SALESFORCE INC",
+        "salesforce.com, inc. (CRM)",
         "Salesforce Inc.",
         "Salesforce Inc",
         "SALESFORCE INC UNSOLICITED",
-        "salesforce.com, inc. (CRM)",
         "SALESFORCE COM INC",
         "SALESFORCE, INC.",
         "Salesforce.com, inc.",
@@ -10041,7 +10043,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 85,
+      "rows": 87,
       "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
@@ -10912,15 +10914,17 @@
       "displayName": null,
       "filedAs": [
         "CVS HEALTH CORP",
-        "CVS HEALTH CORPORATION"
+        "CVS HEALTH CORPORATION",
+        "CVS Health Corp. (CVS)"
       ],
       "filedSymbols": [
         "CVS",
+        "resolved:R1",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 35,
-      "officials": 1,
+      "rows": 37,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -12045,7 +12049,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 80,
+      "rows": 82,
       "officials": 7,
       "source": {
         "kind": "sec-company-tickers",
@@ -17855,15 +17859,17 @@
       "displayName": null,
       "filedAs": [
         "GILEAD SCIENCES INC",
-        "GILEAD SCIENCES INC UNSOLICITED"
+        "GILEAD SCIENCES INC UNSOLICITED",
+        "Gilead Sciences, Inc. (GILD)"
       ],
       "filedSymbols": [
         "GILD",
+        "resolved:R1",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 63,
-      "officials": 1,
+      "rows": 65,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -20752,6 +20758,7 @@
         "International Business Machines Corp.",
         "INTERNATIONAL BUSINESS MACHINES CORP",
         "INTL BUSINESS MACH",
+        "International Business Machines Corp. (IBM)",
         "International Business Machs Corp",
         "INTL BUSINESS MACH UNSOLICITED",
         "INTERNATIONAL BUSINESS MACHS",
@@ -20765,8 +20772,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 85,
-      "officials": 3,
+      "rows": 87,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -21481,7 +21488,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 94,
+      "rows": 96,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -26399,6 +26406,7 @@
         "MONDELEZ INTERNATIONAL INC",
         "MONDELEZ INTERNATIONAL INC COM",
         "Mondelez International, Inc.",
+        "Mondelez International, Inc. (MDLZ)",
         "MONDELEZ INTL INC CLASS A"
       ],
       "filedSymbols": [
@@ -26407,8 +26415,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 68,
-      "officials": 2,
+      "rows": 70,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -27700,15 +27708,17 @@
       "displayName": null,
       "filedAs": [
         "MSCI INC",
+        "MSCI Inc Class A (MSCI)",
         "MSCI INC UNSOLICITED"
       ],
       "filedSymbols": [
         "MSCI",
+        "resolved:R1",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 33,
-      "officials": 1,
+      "rows": 35,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -29246,8 +29256,8 @@
       "filedAs": [
         "SERVICENOW INC",
         "SERVICENOW INC COM",
-        "SERVICENOW INC UNSOLICITED",
         "ServiceNow, Inc. (NOW)",
+        "SERVICENOW INC UNSOLICITED",
         "Service Now Inc",
         "Servicenow Inc",
         "ServiceNow, Inc."
@@ -29258,7 +29268,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 80,
+      "rows": 82,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -31463,15 +31473,17 @@
       "filedAs": [
         "PAYCHEX INC",
         "PAYCHEX INC COM",
+        "Paychex, Inc. (PAYX)",
         "PAYCHEX INC UNSOLICITED"
       ],
       "filedSymbols": [
         "PAYX",
+        "resolved:R1",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 63,
-      "officials": 1,
+      "rows": 65,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -40383,15 +40395,17 @@
       "displayName": null,
       "filedAs": [
         "TAPESTRY INC",
+        "Tapestry Inc (TPR)",
         "TAPESTRY INC COM"
       ],
       "filedSymbols": [
         "TPR",
+        "resolved:R1",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 16,
-      "officials": 1,
+      "rows": 18,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -41686,6 +41700,7 @@
         "UBER TECHNOLOGIES INC COM",
         "UBER TECHNOLOGIES INC UNSOLICITED",
         "Uber Technologies Inc",
+        "Uber Technologies, Inc. (UBER)",
         "UBER TECHNOLOGIES INC (UBER)",
         "Uber Technologies Inc Com",
         "Uber Technologies Inc Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent"
@@ -41696,8 +41711,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 84,
-      "officials": 3,
+      "rows": 86,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",

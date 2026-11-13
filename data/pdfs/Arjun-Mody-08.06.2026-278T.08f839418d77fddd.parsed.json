@@ -1,0 +1,476 @@
+{
+  "key": "08f839418d77fddd",
+  "pdfSha256": "c5a61b6b39e106af91de2126cc808d6f29ab720cb79e62ec9f34fa05ce05c4e2",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/075B248D2FFAF99985258EAC00333CC7/$FILE/Arjun-Mody-08.06.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-11-13T15:57:51.693Z",
+  "transactions": [
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-07-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Growth Index Fund ETF Class Shares (VUG)",
+      "ticker": "VUG",
+      "type": "Purchase",
+      "date": "2026-07-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-07-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Growth Index Fund ETF Class Shares (VUG)",
+      "ticker": "VUG",
+      "type": "Purchase",
+      "date": "2026-07-28",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-06-09",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Growth Index Fund ETF Class Shares (VUG)",
+      "ticker": "VUG",
+      "type": "Purchase",
+      "date": "2026-06-09",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total International Stock Index Fund ETF Shares (VXUS)",
+      "ticker": "VXUS",
+      "type": "Purchase",
+      "date": "2026-06-09",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Growth Index Fund ETF Class Shares (VUG)",
+      "ticker": "VUG",
+      "type": "Purchase",
+      "date": "2026-06-09",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total International Stock Index Fund ETF Shares (VXUS)",
+      "ticker": "VXUS",
+      "type": "Purchase",
+      "date": "2026-06-09",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-06-09",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total International Stock Index Fund ETF Shares (VXUS)",
+      "ticker": "VXUS",
+      "type": "Purchase",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Information Technology Index Fund ETF Class Shares (VGT)",
+      "ticker": "VGT",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Accenture Plc (ACN)",
+      "ticker": "ACN",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "CVS Health Corp. (CVS)",
+      "ticker": "CVS",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "Colgate-Palmolive Co. (CL)",
+      "ticker": "CL",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "Gilead Sciences, Inc. (GILD)",
+      "ticker": "GILD",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "Mondelez International, Inc. (MDLZ)",
+      "ticker": "MDLZ",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "Intuit, Inc. (INTU)",
+      "ticker": "INTU",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "International Business Machines Corp. (IBM)",
+      "ticker": "IBM",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "Paychex, Inc. (PAYX)",
+      "ticker": "PAYX",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "ServiceNow, Inc. (NOW)",
+      "ticker": "NOW",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "Uber Technologies, Inc. (UBER)",
+      "ticker": "UBER",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "salesforce.com, inc. (CRM)",
+      "ticker": "CRM",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "Adobe, Inc. (ADBE)",
+      "ticker": "ADBE",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "The Walt Disney Co. (DIS)",
+      "ticker": "DIS",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "Ameren Corp. (AEE)",
+      "ticker": "AEE",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Growth Index Fund ETF Class Shares (VUG)",
+      "ticker": "VUG",
+      "type": "Purchase",
+      "date": "2026-02-27",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-02-27",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-02-27",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Growth Index Fund ETF Class Shares (VUG)",
+      "ticker": "VUG",
+      "type": "Purchase",
+      "date": "2026-02-27",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-02-04",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Growth Index Fund ETF Class Shares (VUG)",
+      "ticker": "VUG",
+      "type": "Purchase",
+      "date": "2026-02-04",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total International Stock Index Fund ETF Shares (VXUS)",
+      "ticker": "VXUS",
+      "type": "Purchase",
+      "date": "2026-02-04",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Information Technology Index Fund ETF Class Shares (VGT)",
+      "ticker": "VGT",
+      "type": "Purchase",
+      "date": "2026-02-04",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "VanguardEmerging Markets Stock Index Fund ETF Shares (VWO)",
+      "ticker": "VWO",
+      "type": "Purchase",
+      "date": "2026-02-04",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-02-04",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-02-04",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Developed Markets Index Fund ETF Shares (VEA)",
+      "ticker": "VEA",
+      "type": "Sale",
+      "date": "2026-02-03",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-02-03",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "iShares Core S&P US Growth ETF (IUSG)",
+      "ticker": "IUSG",
+      "type": "Sale",
+      "date": "2026-02-03",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "iShares Core S&P US Value ETF (IUSV)",
+      "ticker": "IUSV",
+      "type": "Sale",
+      "date": "2026-02-03",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Developed Markets Index Fund ETF Shares (VEA)",
+      "ticker": "VEA",
+      "type": "Sale",
+      "date": "2026-02-03",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "iShares Core S&P US Value ETF (IUSV)",
+      "ticker": "IUSV",
+      "type": "Sale",
+      "date": "2026-02-03",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Growth Index Fund ETF Class Shares (VUG)",
+      "ticker": "VUG",
+      "type": "Purchase",
+      "date": "2026-02-03",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vanguard Total Stock Market Index Fund ETF Class Shares (VTI)",
+      "ticker": "VTI",
+      "type": "Purchase",
+      "date": "2026-02-03",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "iShares Core S&P US Growth ETF (IUSG)",
+      "ticker": "IUSG",
+      "type": "Sale",
+      "date": "2026-02-03",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Tapestry Inc (TPR)",
+      "ticker": "TPR",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "MSCI Inc Class A (MSCI)",
+      "ticker": "MSCI",
+      "type": "Sale",
+      "date": "2026-06-02",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "NB Crossroads Private Markets Fund VII LP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-03-17",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 13865,
+    "outputTokens": 3298,
+    "estimatedCostUsd": 0.0911
+  }
+}

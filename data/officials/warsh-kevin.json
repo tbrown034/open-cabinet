@@ -5,8 +5,92 @@
   "agency": "Federal Reserve System Board of Governors",
   "level": "Cabinet",
   "filingType": "278-T Periodic Transaction Report",
-  "mostRecentFilingDate": "2026-09-10",
+  "mostRecentFilingDate": "2026-11-11",
   "transactions": [
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: NanosVet, Inc. (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-18",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7EB6D61438B7DBCC85258EAC00335375/$FILE/Kevin-Warsh-10.07.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: LymeAlert, Inc. (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-14",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: Luna Pet Healthcare Limited (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-13",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: Wynwood Dog Food, Co (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-13",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: Grub Club Pets Ltd (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-12",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: SoluPet Inc. (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-11",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
     {
       "description": "Arcana Analytics, Inc.",
       "ticker": null,
@@ -725,6 +809,16 @@
   ],
   "sourceFilings": [
     {
+      "date": "2026-11-11",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7EB6D61438B7DBCC85258EAC00335375/$FILE/Kevin-Warsh-10.07.2026-278T.pdf",
+      "label": "Kevin-Warsh-10.07.2026-278T"
+    },
+    {
+      "date": "2026-11-11",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "label": "Kevin-Warsh-09.09.2026-278T"
+    },
+    {
       "date": "2026-09-10",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CC5D2BAFDF8EB24085258E6E002DF7E9/$FILE/Kevin-Warsh-08.06.2026-278T.pdf",
       "label": "Kevin-Warsh-08.06.2026-278T"
@@ -736,53 +830,92 @@
     }
   ],
   "summary": "Warsh disclosed 65 transactions between May 27, 2026, and Aug. 3, 2026, consisting of 64 sales (estimated $47.3 million) and one purchase (estimated $175,000). Fifty-five of the 65 rows were sales of numbered series of THSDFS LLC; the rest were sales of Bessemer Venture Associates funds, Lansing Management Onshore LP, DCM Investments, Goat Growth Fund II LP and stakes in the startups Aven, Hebbia and Arcana Analytics. The single purchase was an exercise of vested Aven stock options, paired with a same-day sale of the resulting stock. Eleven sales, including the Aug. 3, 2026, sale of Arcana Analytics, fell in the filings’ largest reported range, $1,000,001 to $5,000,000. None of the 65 transactions were late-filed.",
-  "lastIngestedDate": "2026-09-11",
-  "lastIngestedNewCount": 5,
+  "lastIngestedDate": "2026-11-13",
+  "lastIngestedNewCount": 6,
   "lastIngestedTrades": [
     {
-      "description": "Arcana Analytics, Inc.",
+      "description": "TAW LLC: TAW Fund I-A LLC: NanosVet, Inc. (pet care)",
       "ticker": null,
-      "type": "Sale",
-      "date": "2026-08-03",
-      "amount": "$1,000,001-$5,000,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CC5D2BAFDF8EB24085258E6E002DF7E9/$FILE/Kevin-Warsh-08.06.2026-278T.pdf"
-    },
-    {
-      "description": "Goat Growth Fund II LP",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2026-08-03",
-      "amount": "$100,001-$250,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CC5D2BAFDF8EB24085258E6E002DF7E9/$FILE/Kevin-Warsh-08.06.2026-278T.pdf"
-    },
-    {
-      "description": "THSDFS LLC - Series 06",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2026-07-14",
-      "amount": "$250,001-$500,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CC5D2BAFDF8EB24085258E6E002DF7E9/$FILE/Kevin-Warsh-08.06.2026-278T.pdf"
-    },
-    {
-      "description": "THSDFS LLC - Series 52",
-      "ticker": null,
-      "type": "Sale",
-      "date": "2026-07-14",
+      "type": "Purchase",
+      "date": "2026-09-18",
       "amount": "$50,001-$100,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CC5D2BAFDF8EB24085258E6E002DF7E9/$FILE/Kevin-Warsh-08.06.2026-278T.pdf"
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7EB6D61438B7DBCC85258EAC00335375/$FILE/Kevin-Warsh-10.07.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
     },
     {
-      "description": "THSDFS LLC - Series 58",
+      "description": "TAW LLC: TAW Fund I-A LLC: LymeAlert, Inc. (pet care)",
       "ticker": null,
-      "type": "Sale",
-      "date": "2026-07-14",
-      "amount": "$15,001-$50,000",
+      "type": "Purchase",
+      "date": "2026-08-14",
+      "amount": "$50,001-$100,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CC5D2BAFDF8EB24085258E6E002DF7E9/$FILE/Kevin-Warsh-08.06.2026-278T.pdf"
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: Luna Pet Healthcare Limited (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-13",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: Wynwood Dog Food, Co (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-13",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: Grub Club Pets Ltd (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-12",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "TAW LLC: TAW Fund I-A LLC: SoluPet Inc. (pet care)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-08-11",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
     }
   ],
   "confirmedDate": "2026-05-13",
@@ -791,5 +924,6 @@
   "summarySource": "model",
   "summaryModel": "claude-opus-4-8",
   "summaryFactSha256": "364ccd454af6486aee01072b2ff853f29667f9c0c22a0676c724610a2ef99e87",
-  "summaryPublishedAt": "2026-09-11T15:05:17.948Z"
+  "summaryPublishedAt": "2026-09-11T15:05:17.948Z",
+  "summaryStaleSince": "2026-11-13"
 }
