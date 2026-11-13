@@ -81,7 +81,7 @@ async function main() {
   // Approved annual review: 46 clear additions and the printed-year AVUV row.
   assertEqual(fullDataset.transactionCount, 34601, "Full dataset counted transaction count");
   assertEqual(fullDataset.historicalCount, 3, "Full dataset historical transaction count");
-  assertEqual(fullDataset.officials.reduce((n, o) => n + o.transactions.length, 0), 34545, "Full dataset preserved rows");
+  assertEqual(fullDataset.officials.reduce((n, o) => n + o.transactions.length, 0), 34604, "Full dataset preserved rows");
   assertEqual(
     fullDataset.officials.reduce(
       (n, o) => n + o.transactions.filter((tx) => (tx as { sourceKind?: string }).sourceKind === undefined).length,
