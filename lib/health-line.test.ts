@@ -51,16 +51,21 @@ describe("holding OGE's morning index lag for the same-day retry", () => {
   const lag = "OGE API returned an empty page before all records were fetched (start=16865)";
 
   it("holds the empty-last-page failure while a retry is still coming", () => {
-    expect(holdForSameDayRetry(lag, true)).toBe(true);
+    expect(holdForSameDayRetry(lag, true, true)).toBe(true);
   });
 
   it("does not hold it at the last slot of the day", () => {
-    expect(holdForSameDayRetry(lag, false)).toBe(false);
+    expect(holdForSameDayRetry(lag, false, true)).toBe(false);
+  });
+
+  it("does not hold it when the run before did not finish", () => {
+    // Yesterday's retry failed or never ran: the retry cannot be trusted.
+    expect(holdForSameDayRetry(lag, true, false)).toBe(false);
   });
 
   it("never holds any other error", () => {
-    expect(holdForSameDayRetry("fetch failed: ETIMEDOUT", true)).toBe(false);
-    expect(holdForSameDayRetry("OGE API returned zero records", true)).toBe(false);
+    expect(holdForSameDayRetry("fetch failed: ETIMEDOUT", true, true)).toBe(false);
+    expect(holdForSameDayRetry("OGE API returned zero records", true, true)).toBe(false);
   });
 });
 

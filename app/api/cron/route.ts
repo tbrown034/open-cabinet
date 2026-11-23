@@ -386,6 +386,7 @@ export async function GET(request: NextRequest) {
     const retryPending = retrySlotPending();
     let earlierFailureNote = "";
     let lastEmail: LastErrorEmail | null = null;
+    let previousRunCompleted = false;
     if (runId && db) {
       try {
         const { desc, eq, ne, and } = await import("drizzle-orm");
@@ -400,6 +401,7 @@ export async function GET(request: NextRequest) {
           .where(and(eq(pipelineRuns.trigger, "cron"), ne(pipelineRuns.id, runId)))
           .orderBy(desc(pipelineRuns.id))
           .limit(1);
+        previousRunCompleted = previous?.status === "completed";
         const sixHours = 6 * 60 * 60 * 1000;
         if (
           previous?.status === "failed" &&
@@ -432,8 +434,10 @@ export async function GET(request: NextRequest) {
 
     const decision = shouldEmailPipelineError(message, lastEmail);
     // OGE's morning index lag has a retry coming at 14:00 UTC; see
-    // holdForSameDayRetry. The failed run is recorded either way.
-    const heldForRetry = holdForSameDayRetry(message, retryPending);
+    // holdForSameDayRetry. Held only when the run before this one finished,
+    // so a retry that stopped running cannot keep failures quiet. The
+    // failed run is recorded either way.
+    const heldForRetry = holdForSameDayRetry(message, retryPending, previousRunCompleted);
     let errorEmailSent = false;
     if (!silent && decision.send && !heldForRetry) {
       errorEmailSent = await notify({

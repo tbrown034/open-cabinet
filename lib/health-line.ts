@@ -59,12 +59,18 @@ export function shouldEmailPipelineError(
  * the 14:00 UTC run succeeded every time, and each morning's failure
  * emailed as a "first failure" because a success sat between them.
  *
- * That one failure, with a retry still to come the same day, is held.
- * The run is still recorded as failed, the last slot of the day still
- * emails, and every other error still emails at once.
+ * That one failure, with a retry still to come the same day, is held,
+ * and only while the run before it finished: if yesterday's retry failed
+ * or never ran, the retry cannot be trusted and this failure emails.
+ * The run is still recorded as failed, the last slot of the day is never
+ * held, and every other error is never held.
  */
-export function holdForSameDayRetry(error: string, retryPending: boolean): boolean {
-  return retryPending && /returned an empty page before all records were fetched/.test(error);
+export function holdForSameDayRetry(error: string, retryPending: boolean, previousRunCompleted: boolean): boolean {
+  return (
+    retryPending &&
+    previousRunCompleted &&
+    /returned an empty page before all records were fetched/.test(error)
+  );
 }
 
 export interface HeldFiling {
