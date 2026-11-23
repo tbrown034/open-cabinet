@@ -52,6 +52,21 @@ export function shouldEmailPipelineError(
   return { send: false, reason: `the same error was already reported ${Math.floor(elapsed / (60 * 60 * 1000))} hours ago` };
 }
 
+/**
+ * OGE's record count runs ahead of its rows in the early morning: the
+ * index says 16,893 records and then serves an empty last page. From
+ * Nov. 9 to Nov. 21, 2026 the 10:00 UTC run failed that way ten times,
+ * the 14:00 UTC run succeeded every time, and each morning's failure
+ * emailed as a "first failure" because a success sat between them.
+ *
+ * That one failure, with a retry still to come the same day, is held.
+ * The run is still recorded as failed, the last slot of the day still
+ * emails, and every other error still emails at once.
+ */
+export function holdForSameDayRetry(error: string, retryPending: boolean): boolean {
+  return retryPending && /returned an empty page before all records were fetched/.test(error);
+}
+
 export interface HeldFiling {
   officialName: string;
   /** The filing's own date, when the queue recorded one. */

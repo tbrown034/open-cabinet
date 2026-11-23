@@ -3,6 +3,7 @@ import {
   ageInDays,
   ERROR_REPEAT_DAYS,
   renderHealthLine,
+  holdForSameDayRetry,
   shouldEmailPipelineError,
   type HealthInput,
 } from "./health-line";
@@ -43,6 +44,23 @@ describe("when a pipeline failure is worth an email", () => {
 
   it("emails rather than swallows when the last timestamp is unreadable", () => {
     expect(shouldEmailPipelineError("same", { error: "same", at: "not a date" }, NOW).send).toBe(true);
+  });
+});
+
+describe("holding OGE's morning index lag for the same-day retry", () => {
+  const lag = "OGE API returned an empty page before all records were fetched (start=16865)";
+
+  it("holds the empty-last-page failure while a retry is still coming", () => {
+    expect(holdForSameDayRetry(lag, true)).toBe(true);
+  });
+
+  it("does not hold it at the last slot of the day", () => {
+    expect(holdForSameDayRetry(lag, false)).toBe(false);
+  });
+
+  it("never holds any other error", () => {
+    expect(holdForSameDayRetry("fetch failed: ETIMEDOUT", true)).toBe(false);
+    expect(holdForSameDayRetry("OGE API returned zero records", true)).toBe(false);
   });
 });
 

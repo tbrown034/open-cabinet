@@ -47,6 +47,7 @@ import { listOpenReviews } from "@/lib/review-queue";
 import { readSpendLedger } from "@/lib/spend-ledger";
 import {
   renderHealthLine,
+  holdForSameDayRetry,
   shouldEmailPipelineError,
   type HealthInput,
   type LastErrorEmail,
@@ -430,8 +431,11 @@ export async function GET(request: NextRequest) {
     }
 
     const decision = shouldEmailPipelineError(message, lastEmail);
+    // OGE's morning index lag has a retry coming at 14:00 UTC; see
+    // holdForSameDayRetry. The failed run is recorded either way.
+    const heldForRetry = holdForSameDayRetry(message, retryPending);
     let errorEmailSent = false;
-    if (!silent && decision.send) {
+    if (!silent && decision.send && !heldForRetry) {
       errorEmailSent = await notify({
         type: "pipeline_error",
         details: `Cron job failed: ${message}${earlierFailureNote}\n\nEmailed because ${decision.reason}. The same error will stay quiet for three days unless its text changes; the Sunday health line reports it meanwhile.`,
