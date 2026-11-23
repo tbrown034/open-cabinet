@@ -10,11 +10,11 @@
       "snapshotSha256": "367fb917a218886e0070b9c349d741600b03759fb078d9f58aaca24d25b9c4ab",
       "snapshotEntries": 10415
     },
-    "symbolsInData": 1621,
+    "symbolsInData": 1627,
     "withheldRows": 5,
-    "entries": 1419,
+    "entries": 1425,
     "pending": 202,
-    "noSharedWord": 80
+    "noSharedWord": 81
   },
   "assets": {
     "A": {
@@ -211,7 +211,7 @@
           "evidence": "\"Apple Inc.\" filed with symbol APPL (Mullin, 6/24/2026)"
         }
       ],
-      "rows": 125,
+      "rows": 127,
       "officials": 15,
       "source": {
         "kind": "sec-company-tickers",
@@ -239,6 +239,7 @@
         "ABBVIE INC COM UNSOLICITED",
         "AbbVie, Inc.",
         "ABBVIE INC COM",
+        "Abbvie Inc",
         "Abbvie Inc Com",
         "Abbvie Inc Com Solicited Order Discretion Exercised",
         "AbbVie, Inc. (ABBV)"
@@ -249,7 +250,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 83,
+      "rows": 86,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -488,7 +489,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 89,
+      "rows": 90,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -552,7 +553,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 28,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -709,7 +710,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 12,
+      "rows": 13,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -825,7 +826,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 101,
+      "rows": 104,
       "officials": 8,
       "source": {
         "kind": "sec-company-tickers",
@@ -882,6 +883,7 @@
       "filedAs": [
         "ANALOG DEVICES INC",
         "ANALOG DEVICES INC UNSOLICITED",
+        "Analog Devices Inc",
         "Analog Devices, Inc. (ADI)"
       ],
       "filedSymbols": [
@@ -890,7 +892,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 53,
+      "rows": 55,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -925,7 +927,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 24,
+      "rows": 25,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -1057,7 +1059,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 59,
+      "rows": 61,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -1221,7 +1223,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 26,
+      "rows": 27,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -1253,7 +1255,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 11,
+      "rows": 12,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -1690,6 +1692,7 @@
         "GALLAGHER ARTHUR J & CO",
         "ARTHUR J GALLAGHER & CO",
         "Arthur J. Gallagher & Co.",
+        "Gallagher Arthur J & Co",
         "GALLAGHER ARTHUR J & CO UNSOLICITED"
       ],
       "filedSymbols": [
@@ -1699,7 +1702,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 50,
+      "rows": 51,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -1891,7 +1894,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 21,
+      "rows": 23,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -2075,8 +2078,8 @@
       "filedAs": [
         "ALLSTATE CORP",
         "ALLSTATE CORP/THE",
-        "ALLSTATE CORPORATION",
         "Allstate Corp",
+        "ALLSTATE CORPORATION",
         "Allstate Corp (ALL)",
         "ALLSTATE CORP COM",
         "ALLSTATE CORP UNSOLICITED"
@@ -2087,7 +2090,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 31,
+      "rows": 33,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -2181,7 +2184,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 28,
+      "rows": 30,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -2281,7 +2284,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 36,
+      "rows": 37,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -2346,6 +2349,7 @@
         "Advanced Micro Devices, Inc. (AMD)",
         "ADVANCED MICRO DEVICES INC UNSOLICITED",
         "ADVANCED MICRO DEVICES INC COM",
+        "Advanced Micro Devices Inc",
         "Advanced Micro Devices, Inc.",
         "ADVANCED MICRO DEVICES, INC.",
         "ADVANCED MICRO DEVICES"
@@ -2357,7 +2361,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 76,
+      "rows": 79,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -2419,6 +2423,7 @@
       "filedAs": [
         "AMGEN INC",
         "Amgen Inc.",
+        "Amgen Inc",
         "AMGEN INC UNSOLICITED"
       ],
       "filedSymbols": [
@@ -2427,7 +2432,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 70,
+      "rows": 73,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -2588,7 +2593,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 8,
+      "rows": 9,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -2658,7 +2663,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 59,
+      "rows": 61,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -2726,6 +2731,7 @@
         "Amazon.com Inc.",
         "Amazon Com Inc Com",
         "Amazon Com Inc Com Average Unit Price Transaction Your Broker Acted As Agent",
+        "Amazon Inc",
         "AMAZON INC",
         "Amazon Stock"
       ],
@@ -2736,7 +2742,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 168,
+      "rows": 172,
       "officials": 18,
       "source": {
         "kind": "sec-company-tickers",
@@ -2794,6 +2800,7 @@
         "ARISTA NETWORKS INC",
         "ARISTA NETWORKS INC UNSOLICITED",
         "Arista Networks Inc.",
+        "Arista Networks Inc",
         "Arista Networks Inc Com New",
         "Arista Networks Inc Com New Solicited Order Discretion Exercised"
       ],
@@ -2803,7 +2810,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 38,
+      "rows": 40,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -2938,7 +2945,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 43,
+      "rows": 46,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -3097,7 +3104,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 10,
+      "rows": 11,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -3127,9 +3134,10 @@
         "AMPHENOL CORP CLASS A",
         "AMPHENOL CORP NEW CL A UNSOLICITED",
         "AMPHENOL CORP NEW CLASS A",
+        "AMPHENOL CORPORATION",
+        "Amphenol Corp",
         "AMPHENOL CORP",
         "Amphenol Corp New Cl A Average Unit Price Transaction Your Broker Acted As Agent",
-        "AMPHENOL CORPORATION",
         "Amphenol Corporation (APH)",
         "AMPHENOL CORPORATION CLASS A"
       ],
@@ -3139,7 +3147,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 39,
+      "rows": 41,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -3245,7 +3253,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 68,
+      "rows": 71,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -3312,7 +3320,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 17,
+      "rows": 18,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -3411,7 +3419,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 10,
+      "rows": 11,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -3730,7 +3738,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 13,
+      "rows": 15,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -3856,7 +3864,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 13,
+      "rows": 14,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -4053,7 +4061,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 114,
+      "rows": 117,
       "officials": 8,
       "source": {
         "kind": "sec-company-tickers",
@@ -4235,9 +4243,9 @@
       "displayName": null,
       "filedAs": [
         "AMERICAN EXPRESS CO",
+        "American Express Co",
         "AMERICAN EXPRESS COMPANY",
         "AMER EXPRESS CO",
-        "American Express Co",
         "American Express Co Com",
         "AMER EXPRESS CO UNSOLICITED",
         "American Express Co Com Solicited Order Discretion Exercised",
@@ -4249,8 +4257,39 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 47,
+      "rows": 48,
       "officials": 4,
+      "source": {
+        "kind": "sec-company-tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "fetchedAt": "2026-09-05T23:27:18Z"
+      },
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "AXTI": {
+      "symbol": "AXTI",
+      "secSymbol": "AXTI",
+      "secName": "AXT INC",
+      "cik": 1051627,
+      "nameAgreement": "no_shared_word",
+      "instrumentType": "common",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "AXT INC"
+      ],
+      "filedSymbols": [
+        "AXTI",
+        "resolved:R3"
+      ],
+      "aliases": [],
+      "rows": 1,
+      "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -4312,7 +4351,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 34,
+      "rows": 36,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -4444,7 +4483,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 67,
+      "rows": 70,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -5215,14 +5254,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "BIOGEN INC"
+        "BIOGEN INC",
+        "Biogen Inc"
       ],
       "filedSymbols": [
         "BIIB",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 23,
+      "rows": 24,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -5374,6 +5414,7 @@
         "BOOKING HOLDINGS INC",
         "Booking Holdings Inc.",
         "BOOKING HLDGS INC FORWARD SPLIT WITH STOCK SPLIT SHARES",
+        "Booking Hldgs Inc",
         "BOOKING HLDGS INC COM",
         "BOOKING HLDGS INC UNSOLICITED"
       ],
@@ -5384,7 +5425,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 80,
+      "rows": 82,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -5410,8 +5451,8 @@
       "filedAs": [
         "BAKER HUGHES COMPANY CLASS A",
         "BAKER HUGHES CO",
-        "BAKER HUGHES COMPANY",
         "BAKER HUGHES CO.",
+        "BAKER HUGHES COMPANY",
         "BAKER HUGHES CO CL A",
         "BAKER HUGHES CO CL A UNSOLICITED"
       ],
@@ -5420,7 +5461,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 16,
+      "rows": 17,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -5514,7 +5555,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 22,
+      "rows": 25,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -5581,7 +5622,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 44,
+      "rows": 45,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -5735,6 +5776,7 @@
         "BRISTOL MYERS SQUIBB CO UNSOLICITED",
         "BRISTOL MYERS SQUIBB CO.",
         "Bristol-Myers Squibb",
+        "Bristol Myers Squibb Co",
         "BRISTOL MYERS SQUIBB CO COM"
       ],
       "filedSymbols": [
@@ -5743,7 +5785,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 55,
+      "rows": 57,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -5969,7 +6011,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 35,
+      "rows": 36,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -6147,7 +6189,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 38,
+      "rows": 39,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -6186,7 +6228,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 76,
+      "rows": 80,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -6221,7 +6263,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 15,
+      "rows": 16,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -6470,7 +6512,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 2,
+      "rows": 3,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -6634,7 +6676,8 @@
         "Citigroup Inc (C)",
         "CITIGROUP INC UNSOLICITED",
         "Citigroup, Inc.",
-        "Citigroup, Inc. (C)"
+        "Citigroup, Inc. (C)",
+        "Citigroup Inc"
       ],
       "filedSymbols": [
         "C",
@@ -6642,7 +6685,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 58,
+      "rows": 59,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -6769,7 +6812,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 28,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -6990,7 +7033,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 43,
+      "rows": 44,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -7107,8 +7150,8 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "Casey's General Stores, Inc. (CASY)",
         "CASEYS GENERAL STORES INC",
+        "Casey's General Stores, Inc. (CASY)",
         "CASEYS GENL STORES INC"
       ],
       "filedSymbols": [
@@ -7117,7 +7160,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 3,
+      "rows": 4,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -7144,9 +7187,9 @@
         "CATERPILLAR INC",
         "CATERPILLAR INC UNSOLICITED",
         "CATERPILLAR INC.",
+        "Caterpillar Inc",
         "Caterpillar Inc Com",
         "Caterpillar, Inc.",
-        "Caterpillar Inc",
         "Caterpillar Inc Com Solicited Order Discretion Exercised"
       ],
       "filedSymbols": [
@@ -7155,7 +7198,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 53,
+      "rows": 54,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -7319,14 +7362,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "CEREBRAS SYSTEMS INC CL A"
+        "CEREBRAS SYSTEMS INC CL A",
+        "CEREBRAS SYSTEMS INC"
       ],
       "filedSymbols": [
         "CBRS",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 2,
+      "rows": 3,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -7580,7 +7624,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 28,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -7668,10 +7712,10 @@
         "CADENCE DESIGN SYSTEMS INC",
         "CADENCE DESIGN SYS INC",
         "CADENCE DESIGN SYSTEM UNSOLICITED",
+        "Cadence Design Sys Inc",
         "CADENCE DESIGN SYSTEM",
         "CADENCE DESIGN SYSTEM INC",
         "Cadence Design Systems Inc.",
-        "Cadence Design Sys Inc",
         "Cadence Design Sys Inc Com Solicited Order Discretion Exercised"
       ],
       "filedSymbols": [
@@ -7681,7 +7725,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 55,
+      "rows": 58,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -7775,8 +7819,8 @@
       "displayName": null,
       "filedAs": [
         "CONSTELLATION ENERGY COR",
-        "CONSTELLATION ENERGY CORP",
         "CONSTELLATION ENERGY CORPORATION",
+        "CONSTELLATION ENERGY CORP",
         "CONSTELLATION ENERGY",
         "CONSTELLATION ENERGY CORP COM",
         "CONSTELLATION ENERGY UNSOLICITED"
@@ -7787,7 +7831,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 52,
+      "rows": 55,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -7938,14 +7982,15 @@
       "filedAs": [
         "CITIZENS FINANCIAL GROUP INC",
         "CITIZENS FINANCIAL GROUP INC COM",
-        "CITIZENS FINL GROUP INC"
+        "CITIZENS FINL GROUP INC",
+        "Citizens Finl Group Inc"
       ],
       "filedSymbols": [
         "CFG",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 13,
+      "rows": 14,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -7978,7 +8023,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 15,
+      "rows": 16,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -8203,7 +8248,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 6,
+      "rows": 7,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -8243,7 +8288,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 51,
+      "rows": 52,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -8300,9 +8345,9 @@
       "filedAs": [
         "THE CIGNA GROUP",
         "CIGNA GROUP/THE",
+        "CIGNA GROUP (THE)",
         "CIGNA CORP",
         "Cigna Corp. (CI)",
-        "CIGNA GROUP (THE)",
         "The Cigna Group"
       ],
       "filedSymbols": [
@@ -8311,7 +8356,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 47,
+      "rows": 51,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -8345,7 +8390,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 12,
+      "rows": 14,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -8414,7 +8459,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 44,
+      "rows": 45,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -8571,7 +8616,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 34,
+      "rows": 35,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -8628,9 +8673,9 @@
       "filedAs": [
         "COMCAST CORP CL A",
         "COMCAST CORP NEW",
+        "COMCAST CORP",
         "COMCAST CORP NEW CL A",
         "COMCAST CORP NEW CLASS A",
-        "COMCAST CORP",
         "Comcast Corp",
         "COMCAST CORP NEW CL A UNSOLICITED",
         "Comcast Corp. (CMCSA)"
@@ -8641,7 +8686,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 96,
+      "rows": 100,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -8680,7 +8725,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 55,
+      "rows": 58,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -8783,7 +8828,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 29,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -8908,7 +8953,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 4,
+      "rows": 5,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -8973,7 +9018,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 15,
+      "rows": 16,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -9270,7 +9315,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 53,
+      "rows": 56,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -9403,7 +9448,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 69,
+      "rows": 73,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -9436,7 +9481,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 26,
+      "rows": 27,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -9467,7 +9512,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 24,
+      "rows": 25,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -9499,8 +9544,8 @@
         "COSTCO WHOLESALE CORP-NEW",
         "Costco Wholesale Corp. (COST)",
         "Costco Whsl Corp",
-        "Costco",
         "COSTCO WHSL CORP",
+        "Costco",
         "Costco Whsl Corp New",
         "Costco Whsl Corp New Com Solicited Order Discretion Exercised"
       ],
@@ -9511,7 +9556,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 104,
+      "rows": 110,
       "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
@@ -9674,7 +9719,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 24,
+      "rows": 25,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -9708,7 +9753,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 63,
+      "rows": 65,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -9902,7 +9947,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 30,
+      "rows": 33,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -10026,8 +10071,8 @@
       "filedAs": [
         "SALESFORCE INC",
         "salesforce.com, inc. (CRM)",
-        "Salesforce Inc.",
         "Salesforce Inc",
+        "Salesforce Inc.",
         "SALESFORCE INC UNSOLICITED",
         "SALESFORCE COM INC",
         "SALESFORCE, INC.",
@@ -10043,7 +10088,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 87,
+      "rows": 90,
       "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
@@ -10303,7 +10348,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 20,
+      "rows": 21,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -10339,7 +10384,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 77,
+      "rows": 78,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -10373,7 +10418,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 47,
+      "rows": 48,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -10636,7 +10681,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 50,
+      "rows": 51,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -10667,7 +10712,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 28,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -10889,7 +10934,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 19,
+      "rows": 20,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -10923,7 +10968,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 37,
+      "rows": 38,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -10962,7 +11007,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 96,
+      "rows": 97,
       "officials": 7,
       "source": {
         "kind": "sec-company-tickers",
@@ -10993,7 +11038,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 7,
+      "rows": 8,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -11207,7 +11252,8 @@
       "displayName": null,
       "filedAs": [
         "DOMINION ENERGY INC",
-        "Dominion Energy, Inc. (D)"
+        "Dominion Energy, Inc. (D)",
+        "Dominion Energy Inc"
       ],
       "filedSymbols": [
         "D",
@@ -11215,7 +11261,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 39,
+      "rows": 40,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -11341,6 +11387,7 @@
         "DOORDASH INC CLASS A",
         "DOORDASH INC CL A UNSOLICITED",
         "DoorDash Inc. Class A Common Stock (DASH)",
+        "Doordash Inc",
         "Doordash Inc Cl A",
         "DOORDASH INC CL A (DASH)",
         "Doordash Inc Cl A Solicited Order Discretion Exercised"
@@ -11351,7 +11398,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 72,
+      "rows": 75,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -11507,7 +11554,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 24,
+      "rows": 25,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -11545,7 +11592,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 49,
+      "rows": 50,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -11582,7 +11629,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
+      "rows": 43,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -11615,7 +11662,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 19,
+      "rows": 20,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -11675,14 +11722,15 @@
         "DELL TECHNOLOGIES INC",
         "DELL TECHNOLOGIES INC CLASS C",
         "DELL TECHNOLOGIES INC CL C",
-        "DELL TECHNOLOGIES INC CL C UNSOLICITED"
+        "DELL TECHNOLOGIES INC CL C UNSOLICITED",
+        "Dell Technologies Inc"
       ],
       "filedSymbols": [
         "DELL",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 35,
+      "rows": 36,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -11875,7 +11923,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 34,
+      "rows": 35,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -12147,7 +12195,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 9,
+      "rows": 10,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -12491,14 +12539,15 @@
       "displayName": null,
       "filedAs": [
         "DOVER CORP",
-        "DOVER CORPORATION"
+        "DOVER CORPORATION",
+        "Dover Corp"
       ],
       "filedSymbols": [
         "DOV",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 16,
+      "rows": 17,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -12530,7 +12579,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 66,
+      "rows": 67,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -12723,7 +12772,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 29,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -12782,6 +12831,7 @@
         "DUKE ENERGY CORP",
         "DUKE ENERGY CORPORATION HOLDING COMPANY",
         "Duke Energy Corp.",
+        "Duke Energy Corp",
         "DUKE ENERGY CORP NEW UNSOLICITED",
         "Duke Energy Corp. (DUK)"
       ],
@@ -12791,7 +12841,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 63,
+      "rows": 67,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -12939,8 +12989,8 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "DEVON ENERGY CORP NEW",
         "DEVON ENERGY CORP",
+        "DEVON ENERGY CORP NEW",
         "DEVON ENERGY CORPORATION NE",
         "DEVON ENERGY CORPORATION NEW",
         "DEVON ENERGY CORPORATION",
@@ -12951,7 +13001,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 25,
+      "rows": 26,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -13135,6 +13185,7 @@
       "displayName": null,
       "filedAs": [
         "EBAY INC",
+        "Ebay Inc",
         "eBay, Inc. (EBAY)"
       ],
       "filedSymbols": [
@@ -13143,7 +13194,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
+      "rows": 44,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -13291,14 +13342,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "CONSOLIDATED EDISON INC"
+        "CONSOLIDATED EDISON INC",
+        "Consolidated Edison Inc"
       ],
       "filedSymbols": [
         "ED",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 38,
+      "rows": 39,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -13397,7 +13449,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 43,
+      "rows": 44,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -13588,7 +13640,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 30,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -14080,7 +14132,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 11,
+      "rows": 12,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -14377,7 +14429,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 32,
+      "rows": 33,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -14476,7 +14528,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 24,
+      "rows": 25,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -14766,7 +14818,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 19,
+      "rows": 20,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -14995,7 +15047,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 46,
+      "rows": 47,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -15030,7 +15082,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 21,
+      "rows": 22,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -15188,7 +15240,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 28,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -15919,7 +15971,8 @@
       "filedAs": [
         "FAIR ISAAC CORP",
         "FAIR ISAAC CORP UNSOLICITED",
-        "Fair Isaac Corp. (FICO)"
+        "Fair Isaac Corp. (FICO)",
+        "FAIR ISAAC INC"
       ],
       "filedSymbols": [
         "FICO",
@@ -15927,7 +15980,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 31,
+      "rows": 33,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -15996,7 +16049,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 49,
+      "rows": 51,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -16031,7 +16084,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 87,
+      "rows": 89,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -16121,14 +16174,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "COMFORT SYSTEMS USA INC UNSOLICITED"
+        "COMFORT SYSTEMS USA INC UNSOLICITED",
+        "COMFORT SYSTEMS USA INC"
       ],
       "filedSymbols": [
         "FIX",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 2,
+      "rows": 3,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -16340,15 +16394,15 @@
       "displayName": null,
       "filedAs": [
         "FLUTTER ENTMT PLC F",
-        "FLUTTER ENTMT",
-        "FLUTTER ENTMT PLC"
+        "FLUTTER ENTMT PLC",
+        "FLUTTER ENTMT"
       ],
       "filedSymbols": [
         "FLUT",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 40,
+      "rows": 41,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -17041,7 +17095,8 @@
       "filedAs": [
         "FORTINET INC",
         "FORTINET INC UNSOLICITED",
-        "Fortinet, Inc. (FTNT)"
+        "Fortinet, Inc. (FTNT)",
+        "Fortinet Inc"
       ],
       "filedSymbols": [
         "FTNT",
@@ -17049,7 +17104,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 55,
+      "rows": 56,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -17420,6 +17475,7 @@
         "GENERAL DYNAMICS CORP",
         "General Dynamics Corp.",
         "GENL DYNAMICS CORP",
+        "General Dynamics Corp",
         "GENERAL DYNAMICS CORP COM"
       ],
       "filedSymbols": [
@@ -17428,7 +17484,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 28,
+      "rows": 30,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -17574,7 +17630,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 72,
+      "rows": 75,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -17611,7 +17667,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 53,
+      "rows": 54,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -17678,7 +17734,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 36,
+      "rows": 38,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -17817,6 +17873,37 @@
         "evidence": null
       }
     },
+    "GH": {
+      "symbol": "GH",
+      "secSymbol": "GH",
+      "secName": "Guardant Health, Inc.",
+      "cik": 1576280,
+      "nameAgreement": "shares_a_word",
+      "instrumentType": "common",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "GUARDANT HEALTH INC"
+      ],
+      "filedSymbols": [
+        "GH",
+        "resolved:R3"
+      ],
+      "aliases": [],
+      "rows": 1,
+      "officials": 1,
+      "source": {
+        "kind": "sec-company-tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "fetchedAt": "2026-09-05T23:27:18Z"
+      },
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
     "GIII": {
       "symbol": "GIII",
       "secSymbol": "GIII",
@@ -17868,7 +17955,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 65,
+      "rows": 67,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -18063,7 +18150,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 24,
+      "rows": 25,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -18121,14 +18208,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "GAMESTOP CORP NEW"
+        "GAMESTOP CORP NEW",
+        "GAMESTOP CORP"
       ],
       "filedSymbols": [
         "GME",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 4,
+      "rows": 5,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -18439,6 +18527,7 @@
         "Alphabet, Inc.",
         "ALPHABET INC CAP STK CL C",
         "Alphabet, Inc. Class C (GOOG)",
+        "Alphabet Inc Cap Stk",
         "Alphabet Inc Cap Stk Cl C",
         "Alphabet Inc Cap Stk Cl C Average Unit Price Transaction Your Broker Acted As Agent",
         "Alphabet, Inc. (GOOG) (sale of stock per required CD)"
@@ -18450,7 +18539,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 46,
+      "rows": 47,
       "officials": 10,
       "source": {
         "kind": "sec-company-tickers",
@@ -18523,7 +18612,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 34,
+      "rows": 35,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -18578,14 +18667,16 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "GRAPHIC PACKAGING HLDG C"
+        "GRAPHIC PACKAGING HLDG C",
+        "GRAPHIC PACKAGING HLDG"
       ],
       "filedSymbols": [
         "GPK",
-        "resolved:R2"
+        "resolved:R2",
+        "resolved:R3"
       ],
       "aliases": [],
-      "rows": 16,
+      "rows": 17,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -18752,7 +18843,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 72,
+      "rows": 74,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -19358,9 +19449,9 @@
       "filedAs": [
         "HOME DEPOT INC",
         "The Home Depot, Inc.",
+        "Home Depot Inc",
         "HOME DEPOT INC COM",
         "HOME DEPOT INC UNSOLICITED",
-        "Home Depot Inc",
         "Home Depot Inc Com",
         "Home Depot Inc Com Solicited Order Discretion Exercised",
         "Home Depot Inc Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent"
@@ -19371,7 +19462,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 103,
+      "rows": 108,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -19499,7 +19590,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 5,
+      "rows": 7,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -19874,6 +19965,7 @@
         "HONEYWELL INTERNATIONAL INC",
         "Honeywell International, Inc.",
         "Honeywell International, Inc. (HON)",
+        "Honeywell Intl Inc",
         "Honeywell Intl Inc Com Solicited Order Discretion Exercised",
         "HONEYWELL INTL INC UNSOLICITED"
       ],
@@ -19883,7 +19975,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 60,
+      "rows": 63,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -19915,7 +20007,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 5,
+      "rows": 7,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -20165,6 +20257,37 @@
         "evidence": null
       }
     },
+    "HRI": {
+      "symbol": "HRI",
+      "secSymbol": "HRI",
+      "secName": "HERC HOLDINGS INC",
+      "cik": 1364479,
+      "nameAgreement": "shares_a_word",
+      "instrumentType": "common",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "HERC HLDGS INC"
+      ],
+      "filedSymbols": [
+        "HRI",
+        "resolved:R3"
+      ],
+      "aliases": [],
+      "rows": 1,
+      "officials": 1,
+      "source": {
+        "kind": "sec-company-tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "fetchedAt": "2026-09-05T23:27:18Z"
+      },
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
     "HRL": {
       "symbol": "HRL",
       "secSymbol": "HRL",
@@ -20182,7 +20305,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 24,
+      "rows": 25,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -20464,14 +20587,15 @@
         "HUBBELL INC",
         "Hubbell Inc",
         "HUBBELL INC UNSOLICITED",
-        "HUBBELL INCORPORATED COM"
+        "HUBBELL INCORPORATED COM",
+        "HUBBELL INCORPORATED"
       ],
       "filedSymbols": [
         "HUBB",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 11,
+      "rows": 12,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -20755,11 +20879,11 @@
       "filedAs": [
         "IBM CORP",
         "INTL BUSINESS MACHINES CORP",
-        "International Business Machines Corp.",
         "INTERNATIONAL BUSINESS MACHINES CORP",
+        "International Business Machines Corp.",
+        "International Business Machs Corp",
         "INTL BUSINESS MACH",
         "International Business Machines Corp. (IBM)",
-        "International Business Machs Corp",
         "INTL BUSINESS MACH UNSOLICITED",
         "INTERNATIONAL BUSINESS MACHS",
         "International Business Machs Corp Com",
@@ -20772,7 +20896,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 87,
+      "rows": 91,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -20811,7 +20935,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 59,
+      "rows": 60,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -20920,6 +21044,37 @@
         "evidence": null
       }
     },
+    "IDA": {
+      "symbol": "IDA",
+      "secSymbol": "IDA",
+      "secName": "IDACORP INC",
+      "cik": 1057877,
+      "nameAgreement": "shares_a_word",
+      "instrumentType": "common",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "IDACORP INC"
+      ],
+      "filedSymbols": [
+        "IDA",
+        "resolved:R3"
+      ],
+      "aliases": [],
+      "rows": 1,
+      "officials": 1,
+      "source": {
+        "kind": "sec-company-tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "fetchedAt": "2026-09-05T23:27:18Z"
+      },
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
     "IDCC": {
       "symbol": "IDCC",
       "secSymbol": "IDCC",
@@ -20961,8 +21116,8 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "IDEXX LABS INC",
         "IDEXX LABORATORIES INC",
+        "IDEXX LABS INC",
         "IDEXX LABORATORIES CORP",
         "IDEXX Laboratories, Inc. (IDXX)",
         "IDEXX LABS",
@@ -20974,7 +21129,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 45,
+      "rows": 46,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -21443,14 +21598,15 @@
       "displayName": null,
       "filedAs": [
         "INTEL CORP",
-        "INTEL CORP UNSOLICITED"
+        "INTEL CORP UNSOLICITED",
+        "Intel Corp"
       ],
       "filedSymbols": [
         "INTC",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 49,
+      "rows": 50,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -21488,7 +21644,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 96,
+      "rows": 99,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -21746,7 +21902,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
+      "rows": 43,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -21803,8 +21959,8 @@
       "filedAs": [
         "IQVIA HLDGS INC",
         "IQVIA HOLDINGS INC",
-        "Iqvia Holdings Inc",
         "Iqvia Hldgs Inc",
+        "Iqvia Holdings Inc",
         "IQVIA HLDGS INC COM",
         "IQVIA HLDGS INC UNSOLICITED",
         "IQVIA Holdings, Inc. (IQV)"
@@ -21815,7 +21971,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 33,
+      "rows": 34,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -21948,7 +22104,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 85,
+      "rows": 91,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -22143,7 +22299,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 33,
+      "rows": 34,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -22359,8 +22515,8 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "JOHNSON CONTROLS INTERNATIONAL",
         "JOHNSON CONTROLS INTERNATIONAL PLC",
+        "JOHNSON CONTROLS INTERNATIONAL",
         "Johnson Controls International Plc",
         "JOHNSON CONTROLS INTL PLC",
         "JOHNSON CTLS INTL PLC",
@@ -22374,7 +22530,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 19,
+      "rows": 21,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -22560,6 +22716,7 @@
         "JOHNSON & JOHNSON COM UNSOLICITED",
         "JOHNSON AND JOHNSON CO",
         "JOHNSON & JOHNSON COM",
+        "Johnson & Johnson",
         "Johnson & Johnson (JNJ)",
         "Johnson & Johnson Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent"
       ],
@@ -22569,7 +22726,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 77,
+      "rows": 79,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -22662,8 +22819,8 @@
         "JPMORGAN CHASE & CO UNSOLICITED",
         "JPMorgan Chase & Co. (JPM)",
         "JP Morgan Chase & Co Com",
-        "Jpmorgan Chase & Co Com Average Unit Price Transaction Your Broker Acted As Agent",
         "Jpmorgan Chase & Co",
+        "Jpmorgan Chase & Co Com Average Unit Price Transaction Your Broker Acted As Agent",
         "Jpmorgan Chase & Co Com Solicited Order Discretion Exercised",
         "JPMORGAN CHASE & CO."
       ],
@@ -22673,7 +22830,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 92,
+      "rows": 95,
       "officials": 9,
       "source": {
         "kind": "sec-company-tickers",
@@ -23127,7 +23284,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 56,
+      "rows": 57,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -23165,7 +23322,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 56,
+      "rows": 57,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -23269,7 +23426,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 45,
+      "rows": 46,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -23484,13 +23641,14 @@
       "filedAs": [
         "THE COCA-COLA CO",
         "COCA-COLA COMPANY",
-        "COCA-COLA CO",
         "COCA COLA COMPANY (THE)",
+        "COCA-COLA CO",
         "COCA COLA CO COM",
         "COCA COLA CO",
         "Coca Cola Co Com",
         "COCA COLA CO COM UNSOLICITED",
         "The Coca-Cola Co.",
+        "Coca Cola Co",
         "The Coca-Cola Co. (KO)"
       ],
       "filedSymbols": [
@@ -23499,7 +23657,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 73,
+      "rows": 75,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -23570,7 +23728,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
+      "rows": 45,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -23665,7 +23823,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 17,
+      "rows": 18,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -23759,7 +23917,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 51,
+      "rows": 52,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -24260,14 +24418,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "CENTRUS ENERGY CORP CLASS A"
+        "CENTRUS ENERGY CORP CLASS A",
+        "CENTRUS ENERGY CORP"
       ],
       "filedSymbols": [
         "LEU",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 2,
+      "rows": 3,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -24431,7 +24590,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 32,
+      "rows": 34,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -24494,7 +24653,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 19,
+      "rows": 20,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -24535,7 +24694,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 72,
+      "rows": 74,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -24568,7 +24727,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 12,
+      "rows": 13,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -24662,8 +24821,8 @@
         "ELI LILLY AND CO.",
         "Eli Lilly & Co. (LLY)",
         "LILLY ELI & CO",
-        "ELI LILLY & CO.",
         "Lilly Eli & Co",
+        "ELI LILLY & CO.",
         "Lilly Eli & Co Com Average Unit Price Transaction Your Broker Acted As Agent",
         "Lilly Eli & Co Com Solicited Order Discretion Exercised",
         "Lily Eli & Co Com"
@@ -24675,7 +24834,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 69,
+      "rows": 72,
       "officials": 7,
       "source": {
         "kind": "sec-company-tickers",
@@ -24866,7 +25025,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 14,
+      "rows": 17,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -24999,7 +25158,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 74,
+      "rows": 77,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -25064,7 +25223,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 14,
+      "rows": 15,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -25157,6 +25316,7 @@
         "Lam Research Corp.",
         "Lam Research Corp Com New Solicited Order Discretion Exercised",
         "Lam Research Corp. (LRCX)",
+        "Lam Resh Corp",
         "LAM Resh Corp Com New"
       ],
       "filedSymbols": [
@@ -25166,7 +25326,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 53,
+      "rows": 54,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -25390,7 +25550,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 8,
+      "rows": 9,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -25423,7 +25583,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 16,
+      "rows": 17,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -25731,7 +25891,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 106,
+      "rows": 109,
       "officials": 9,
       "source": {
         "kind": "sec-company-tickers",
@@ -25852,14 +26012,15 @@
         "MARRIOTT INTL INC NEW",
         "MARRIOTT INTERNATIONAL INC/MD",
         "MARRIOTT INTERNATIONAL CLASS A",
-        "MARRIOTT INTL INC NEW CL A"
+        "MARRIOTT INTL INC NEW CL A",
+        "MARRIOTT INTL INC"
       ],
       "filedSymbols": [
         "MAR",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 26,
+      "rows": 27,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -26047,7 +26208,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 18,
+      "rows": 19,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -26079,7 +26240,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 6,
+      "rows": 7,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -26181,7 +26342,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 88,
+      "rows": 93,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -26213,7 +26374,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
+      "rows": 44,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -26346,7 +26507,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 17,
+      "rows": 18,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -26415,7 +26576,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 70,
+      "rows": 71,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -26452,7 +26613,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 68,
+      "rows": 70,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -26510,6 +26671,7 @@
       "displayName": null,
       "filedAs": [
         "METLIFE INC",
+        "Metlife Inc",
         "METLIFE INC UNSOLICITED"
       ],
       "filedSymbols": [
@@ -26517,7 +26679,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 47,
+      "rows": 48,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -26546,8 +26708,8 @@
         "META PLATFORMS INC CLASS A",
         "Meta Platforms Inc. Class A Common Stock (META)",
         "META PLATFORMS INC-CLASS A",
-        "Meta Platforms Inc. Class A Common Stock",
         "Meta Platforms Inc",
+        "Meta Platforms Inc. Class A Common Stock",
         "META PLATFORMS INC CL A UNSOLICITED",
         "META PLATFORMS INC CLASS CLASS A",
         "Meta Platforms Inc CL A",
@@ -26564,7 +26726,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 149,
+      "rows": 152,
       "officials": 10,
       "source": {
         "kind": "sec-company-tickers",
@@ -27014,7 +27176,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 31,
+      "rows": 33,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -27210,7 +27372,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 59,
+      "rows": 61,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -27371,7 +27533,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 7,
+      "rows": 8,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -27442,7 +27604,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 28,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -27483,7 +27645,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 69,
+      "rows": 70,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -27517,7 +27679,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 15,
+      "rows": 16,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -27609,7 +27771,8 @@
       "filedAs": [
         "MARVELL TECHNOLOGY INC",
         "Marvell Technology Group Ltd. (MRVL)",
-        "MARVELL TECHNOLOGY GROUP LTD"
+        "MARVELL TECHNOLOGY GROUP LTD",
+        "Marvell Technology Inc"
       ],
       "filedSymbols": [
         "MRVL",
@@ -27617,7 +27780,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 40,
+      "rows": 43,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -27652,7 +27815,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 53,
+      "rows": 55,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -27717,7 +27880,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 35,
+      "rows": 36,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -27759,7 +27922,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 180,
+      "rows": 183,
       "officials": 17,
       "source": {
         "kind": "sec-company-tickers",
@@ -27824,7 +27987,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 58,
+      "rows": 60,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -28141,14 +28304,15 @@
       "filedAs": [
         "MICRON TECHNOLOGY INC",
         "MICRON TECHNOLOGY INC UNSOLICITED",
-        "MICRON TECHNOLOGY INC COM"
+        "MICRON TECHNOLOGY INC COM",
+        "Micron Technology Inc"
       ],
       "filedSymbols": [
         "MU",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 58,
+      "rows": 59,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -28696,7 +28860,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 79,
+      "rows": 81,
       "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
@@ -28734,7 +28898,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 39,
+      "rows": 41,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -28822,6 +28986,7 @@
       "filedAs": [
         "CLOUDFLARE INC",
         "CLOUDFLARE INC CLASS A",
+        "Cloudflare Inc",
         "CLOUDFLARE INC - CLASS A",
         "Cloudflare Inc Cl A",
         "CLOUDFLARE INC CL A (NET)",
@@ -28833,7 +28998,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 19,
+      "rows": 21,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -28860,10 +29025,10 @@
         "NETFLIX INC",
         "NETFLIX INC COM",
         "Netflix, Inc. (NFLX)",
+        "Netflix Inc",
         "NETFLIX INC UNSOLICITED",
         "Netflix, Inc.",
         "NETFLIX COM INC",
-        "Netflix Inc",
         "Netflix Inc Com Average Unit Price Transaction Your Broker Acted As Agent",
         "Netflix Inc Com Solicited Order Discretion Exercised"
       ],
@@ -28873,7 +29038,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 121,
+      "rows": 125,
       "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
@@ -28937,7 +29102,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 13,
+      "rows": 15,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -29032,7 +29197,8 @@
         "Nike Inc.",
         "Nike Inc Cl B Average Unit Price Transaction Your Broker Acted As Agent",
         "Nike Inc Cl B Solicited Order Discretion Exercised",
-        "NIKE INC CL B UNSOLICITED"
+        "NIKE INC CL B UNSOLICITED",
+        "NIKE INC CLASS"
       ],
       "filedSymbols": [
         "NKE",
@@ -29041,7 +29207,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 70,
+      "rows": 75,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -29137,7 +29303,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 31,
+      "rows": 32,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -29257,9 +29423,9 @@
         "SERVICENOW INC",
         "SERVICENOW INC COM",
         "ServiceNow, Inc. (NOW)",
+        "Servicenow Inc",
         "SERVICENOW INC UNSOLICITED",
         "Service Now Inc",
-        "Servicenow Inc",
         "ServiceNow, Inc."
       ],
       "filedSymbols": [
@@ -29268,7 +29434,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 82,
+      "rows": 83,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -29332,7 +29498,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 22,
+      "rows": 23,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -29363,7 +29529,7 @@
         "resolved:R1"
       ],
       "aliases": [],
-      "rows": 4,
+      "rows": 6,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -29748,7 +29914,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 124,
+      "rows": 129,
       "officials": 9,
       "source": {
         "kind": "sec-company-tickers",
@@ -30035,7 +30201,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 49,
+      "rows": 51,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -30545,7 +30711,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 34,
+      "rows": 35,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -30773,7 +30939,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 94,
+      "rows": 99,
       "officials": 8,
       "source": {
         "kind": "sec-company-tickers",
@@ -30839,7 +31005,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 56,
+      "rows": 59,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -30999,7 +31165,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 33,
+      "rows": 35,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -31310,8 +31476,8 @@
       "filedAs": [
         "PALO ALTO NETWORKS INC",
         "PALO ALTO NETWORKS INC UNSOLICITED",
-        "Palo Alto Networks Inc Com",
         "Palo Alto Networks Inc",
+        "Palo Alto Networks Inc Com",
         "Palo Alto Networks Inc Com Solicited Order Discretion Exercised"
       ],
       "filedSymbols": [
@@ -31320,7 +31486,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 77,
+      "rows": 78,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -31639,7 +31805,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 30,
+      "rows": 31,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -31856,7 +32022,8 @@
         "PUBLIC SVC ENTERPRISE GR",
         "PUBLIC SERVICE ENTERPRISE GROUP INC",
         "PUBLIC SVC ENTERPRISE GROUP INC",
-        "Public Service Enterprise Group, Inc. (PEG)"
+        "Public Service Enterprise Group, Inc. (PEG)",
+        "Public Svc Enterprise Group Inc"
       ],
       "filedSymbols": [
         "PEG",
@@ -31865,7 +32032,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
+      "rows": 47,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -32028,7 +32195,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 89,
+      "rows": 93,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -32065,7 +32232,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 71,
+      "rows": 72,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -32098,6 +32265,37 @@
       ],
       "aliases": [],
       "rows": 20,
+      "officials": 1,
+      "source": {
+        "kind": "sec-company-tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "fetchedAt": "2026-09-05T23:27:18Z"
+      },
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "PFGC": {
+      "symbol": "PFGC",
+      "secSymbol": "PFGC",
+      "secName": "Performance Food Group Co",
+      "cik": 1618673,
+      "nameAgreement": "shares_a_word",
+      "instrumentType": "common",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "PERFORMANCE FOOD GROUP"
+      ],
+      "filedSymbols": [
+        "PFGC",
+        "resolved:R3"
+      ],
+      "aliases": [],
+      "rows": 1,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -32156,8 +32354,8 @@
         "PROCTER GAMBLE CO",
         "Procter & Gamble Co.",
         "PROCTER & GAMBLE CO/THE",
-        "PROCTER & GAMBLE CO UNSOLICITED",
         "Procter & Gamble Co",
+        "PROCTER & GAMBLE CO UNSOLICITED",
         "Procter & Gamble Co (PG)",
         "PROCTER & GAMBLE",
         "Procter & Gamble Co Com Solicited Order Discretion Exercised",
@@ -32171,7 +32369,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 97,
+      "rows": 100,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -32243,7 +32441,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 74,
+      "rows": 76,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -32278,7 +32476,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 37,
+      "rows": 39,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -32341,7 +32539,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 17,
+      "rows": 18,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -32407,7 +32605,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 17,
+      "rows": 19,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -32559,14 +32757,15 @@
         "PROLOGIS INC",
         "PRO LOGIS INC",
         "PROLOGIS INC COM",
-        "PROLOGIS INC COM UNSOLICITED"
+        "PROLOGIS INC COM UNSOLICITED",
+        "Prologis Inc"
       ],
       "filedSymbols": [
         "PLD",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 37,
+      "rows": 38,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -32673,7 +32872,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 91,
+      "rows": 93,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -32766,6 +32965,7 @@
         "Philip Morris International Inc. (PM)",
         "Philip Morris International, Inc.",
         "Philip Morris International, Inc. (PM)",
+        "Philip Morris Intl Inc",
         "Phillip Morris Intl Inc Com"
       ],
       "filedSymbols": [
@@ -32774,7 +32974,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 87,
+      "rows": 89,
       "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
@@ -32940,7 +33140,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 29,
+      "rows": 30,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -32973,7 +33173,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 28,
+      "rows": 29,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -33091,14 +33291,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "PILGRIMS PRIDE CORP NEW"
+        "PILGRIMS PRIDE CORP NEW",
+        "PILGRIMS PRIDE CORP"
       ],
       "filedSymbols": [
         "PPC",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 5,
+      "rows": 6,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -33132,7 +33333,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 28,
+      "rows": 29,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -33158,6 +33359,7 @@
       "filedAs": [
         "PPL CORP",
         "PPL CORPORATION",
+        "Ppl Corp",
         "PPL Corp. (PPL)"
       ],
       "filedSymbols": [
@@ -33166,7 +33368,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 28,
+      "rows": 32,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -33604,7 +33806,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 30,
+      "rows": 31,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -33725,6 +33927,7 @@
       "filedAs": [
         "PHILLIPS 66",
         "PHILLIPS 66 COM",
+        "Phillips 66",
         "PHILLIPS 66 UNSOLICITED"
       ],
       "filedSymbols": [
@@ -33732,7 +33935,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 33,
+      "rows": 34,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -34025,7 +34228,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 54,
+      "rows": 56,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -34090,7 +34293,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 13,
+      "rows": 14,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -34129,7 +34332,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 76,
+      "rows": 78,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -34317,7 +34520,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 3,
+      "rows": 4,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -34483,7 +34686,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 43,
+      "rows": 44,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -34573,7 +34776,9 @@
         "ROYAL CARIBBEAN GROU F",
         "ROYAL CARIBBEAN CRUISES",
         "ROYAL CARIBBEAN CRUISES LTD",
-        "ROYAL CARIBBEAN GROUP F"
+        "ROYAL CARIBBEAN GROUP F",
+        "ROYAL CARIBBEAN",
+        "Royal Caribbean Group"
       ],
       "filedSymbols": [
         "RCL",
@@ -34581,7 +34786,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 40,
+      "rows": 44,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -34771,7 +34976,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 30,
+      "rows": 31,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -35269,14 +35474,15 @@
       "displayName": null,
       "filedAs": [
         "ROCKET LAB CORP",
-        "ROCKET LAB CORP CLASS A"
+        "ROCKET LAB CORP CLASS A",
+        "Rocket Lab Corp"
       ],
       "filedSymbols": [
         "RKLB",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 15,
+      "rows": 17,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -35624,7 +35830,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 20,
+      "rows": 24,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -35689,7 +35895,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 14,
+      "rows": 15,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -35748,6 +35954,7 @@
       "filedAs": [
         "ROSS STORES INC",
         "ROSS STORES INC DE",
+        "Ross Stores Inc",
         "ROSS STORES INC UNSOLICITED",
         "Ross Stores, Inc. (ROST)"
       ],
@@ -35757,7 +35964,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 30,
+      "rows": 31,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -35815,6 +36022,7 @@
         "ROYALTY PHARMA PLC CL A",
         "ROYALTY PHARMA PLC F",
         "Royalty Pharma plc Class A Ordinary Shares (RPRX)",
+        "ROYALTY PHARMA PLC",
         "ROYALTY PHARMA PLC SHS CLASS A (RPRX)"
       ],
       "filedSymbols": [
@@ -35823,7 +36031,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 12,
+      "rows": 13,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -36010,7 +36218,8 @@
         "RTX CORPORATION",
         "RTX CORP UNSOLICITED",
         "RTX Corp Com",
-        "Raytheon Technologies Corporation Common Stock"
+        "Raytheon Technologies Corporation Common Stock",
+        "Rtx Corp"
       ],
       "filedSymbols": [
         "RTX",
@@ -36018,7 +36227,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 48,
+      "rows": 50,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -36550,7 +36759,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 3,
+      "rows": 4,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -36575,8 +36784,8 @@
       "displayName": null,
       "filedAs": [
         "SBA COMMUNICATIONS CORP",
-        "SBA COMMUNICATIONS CORP NEW CLASS A",
         "SBA COMMUNICATIONS CORP REIT",
+        "SBA COMMUNICATIONS CORP NEW CLASS A",
         "SBA COMMUNICATIONS CORP CLASS A",
         "SBA COMMUNICATIONS CORP NEW CL A",
         "SBA COMMUNICATIONS CORP NEW REIT UNSOLICITED"
@@ -36587,7 +36796,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 18,
+      "rows": 20,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -36653,7 +36862,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 72,
+      "rows": 73,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -36710,14 +36919,15 @@
       "filedAs": [
         "SCHWAB CHARLES CORP NEW",
         "SCHWAB CHARLES CORP",
-        "SCHWAB CHARLES CORP NEW UNSOLICITED"
+        "SCHWAB CHARLES CORP NEW UNSOLICITED",
+        "Schwab Charles Corp"
       ],
       "filedSymbols": [
         "SCHW",
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 19,
+      "rows": 20,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -36903,7 +37113,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 3,
+      "rows": 4,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -37135,7 +37345,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 52,
+      "rows": 54,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -37330,7 +37540,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 19,
+      "rows": 20,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -37743,8 +37953,8 @@
       "filedAs": [
         "SNOWFLAKE INC",
         "SNOWFLAKE INC CLASS A",
-        "SNOWFLAKE INC CLASS CLASS A",
         "Snowflake Inc",
+        "SNOWFLAKE INC CLASS CLASS A",
         "SNOWFLAKE INC CL A (SNOW)",
         "Snowflake Inc Com Solicited Order Discretion Exercised",
         "Snowflake Inc. Class A Common Stock (SNOW)"
@@ -37756,7 +37966,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 32,
+      "rows": 34,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -37789,7 +37999,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 62,
+      "rows": 66,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -37888,7 +38098,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 75,
+      "rows": 78,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -37919,7 +38129,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 9,
+      "rows": 10,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -38041,14 +38251,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "SPACE EXPLORATION TECHNOLOGIES CORP CL A"
+        "SPACE EXPLORATION TECHNOLOGIES CORP CL A",
+        "SPACE EXPLORATION TECHNOLOGIES CORP"
       ],
       "filedSymbols": [
         "SPCX",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 2,
+      "rows": 3,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -38119,7 +38330,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 74,
+      "rows": 75,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -38310,7 +38521,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 31,
+      "rows": 32,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -38660,7 +38871,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 15,
+      "rows": 16,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -38750,10 +38961,10 @@
         "SEAGATE TECHNOLOGY H F",
         "SEAGATE TECHNOLOGY HOLDING",
         "SEAGATE TECHNOLOGY HOLDINGS PLC ORDINARY SHARES",
+        "SEAGATE TECHNOLOGY",
         "SEAGATE TECHNOLOGY HLDGS",
         "SEAGATE TECHNOLOGY HLDGS UNSOLICITED",
         "SEAGATE TECHNOLOGY HOLDINGS",
-        "SEAGATE TECHNOLOGY",
         "SEAGATE TECHNOLOGY HOLDINGS PLC"
       ],
       "filedSymbols": [
@@ -38762,7 +38973,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 21,
+      "rows": 23,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -38795,7 +39006,38 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 41,
+      "rows": 44,
+      "officials": 1,
+      "source": {
+        "kind": "sec-company-tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json",
+        "fetchedAt": "2026-09-05T23:27:18Z"
+      },
+      "review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewedAt": null,
+        "evidence": null
+      }
+    },
+    "SUNB": {
+      "symbol": "SUNB",
+      "secSymbol": "SUNB",
+      "secName": "Sunbelt Rentals Holdings, Inc.",
+      "cik": 2083785,
+      "nameAgreement": "shares_a_word",
+      "instrumentType": "common",
+      "instrumentTypeSource": "inferred_from_name",
+      "displayName": null,
+      "filedAs": [
+        "SUNBELT RENTALS HLDGS IN"
+      ],
+      "filedSymbols": [
+        "SUNB",
+        "resolved:R3"
+      ],
+      "aliases": [],
+      "rows": 1,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -39078,8 +39320,8 @@
       "displayName": null,
       "filedAs": [
         "STRYKER CORP",
-        "STRYKER CORP COM",
         "Stryker Corp",
+        "STRYKER CORP COM",
         "STRYKER CORP UNSOLICITED",
         "Stryker Corp."
       ],
@@ -39089,7 +39331,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 78,
+      "rows": 83,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -39120,7 +39362,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 35,
+      "rows": 36,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -39147,8 +39389,8 @@
         "AT&T INC",
         "AT T INC",
         "AT&T Inc (T)",
-        "AT&T INC UNSOLICITED",
         "At&t Inc",
+        "AT&T INC UNSOLICITED",
         "AT & T INC"
       ],
       "filedSymbols": [
@@ -39157,7 +39399,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 89,
+      "rows": 93,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -39314,7 +39556,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 53,
+      "rows": 54,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -39409,7 +39651,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 16,
+      "rows": 17,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -39508,10 +39750,10 @@
         "TE CONNECTIVITY PLC F",
         "TE CONNECTIVITY PLC ORD SHS",
         "TE CONNECTIVITY PLC UNSOLICITED",
+        "Te Connectivity Plc",
         "TE CONNECTIVITY PLC ORDINARY SHARES",
         "Te Connectivity",
         "TE Connectivity Ltd. (TEL)",
-        "Te Connectivity Plc",
         "Te Connectivity Plc Ord Shs Isin#Ie000Ivnqz81 Solicited Order Discretion Exercised"
       ],
       "filedSymbols": [
@@ -39520,7 +39762,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 30,
+      "rows": 31,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -39643,6 +39885,7 @@
         "TRUIST FINL CORP",
         "TRUIST FINANCIAL CORPORATION",
         "Truist Financial Corporation Common Stock (TFC)",
+        "Truist Finl Corp",
         "TRUIST FINL CORP UNSOLICITED"
       ],
       "filedSymbols": [
@@ -39651,7 +39894,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 36,
+      "rows": 38,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -39961,12 +40204,13 @@
       "filedAs": [
         "TJX COS INC NEW",
         "TJX COMPANIES INC NEW",
+        "TJX COMPANIES INC",
+        "TJX COS INC",
         "The TJX Cos., Inc.",
         "The TJX Cos., Inc. (TJX)",
-        "TJX COMPANIES INC",
         "TJX COMPANIES INC.",
         "TJX Cos Inc New Com",
-        "TJX COS INC",
+        "Tjx Cos Inc",
         "Tjx Cos Inc New Com Solicited Order Discretion Exercised",
         "TJX COS INC NEW UNSOLICITED"
       ],
@@ -39976,7 +40220,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 45,
+      "rows": 51,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -40034,8 +40278,8 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "TALEN ENERGY CORP NEW CLASS EQUITY",
         "TALEN ENERGY CORP",
+        "TALEN ENERGY CORP NEW CLASS EQUITY",
         "TALEN ENERGY CORP NEW"
       ],
       "filedSymbols": [
@@ -40044,7 +40288,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 7,
+      "rows": 8,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -40136,6 +40380,7 @@
         "Thermo Fisher Scientific Inc Com",
         "Thermo Fisher Scientific Inc.",
         "Thermo Fisher Scientific, Inc.",
+        "Thermo Fisher Scientific Inc",
         "Thermo Fisher Scientific, Inc. (TMO)"
       ],
       "filedSymbols": [
@@ -40144,7 +40389,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 55,
+      "rows": 56,
       "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
@@ -40211,7 +40456,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 76,
+      "rows": 80,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -40370,7 +40615,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 13,
+      "rows": 14,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -40404,7 +40649,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 18,
+      "rows": 19,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -40493,6 +40738,7 @@
         "TARGA RES CORP",
         "TARGA RESOURCES CORP",
         "Targa Resources Corp.",
+        "Targa Res Corp",
         "TARGA RESOURCES CORP UNSOLICITED"
       ],
       "filedSymbols": [
@@ -40502,7 +40748,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 34,
+      "rows": 35,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -40790,8 +41036,8 @@
         "TRAVELERS COMPANIES INC",
         "THE TRAVELERS COMPANIES INC",
         "The Travelers Companies, Inc. (TRV)",
-        "TRAVELERS COS INC/THE",
-        "Travelers Cos Inc"
+        "Travelers Cos Inc",
+        "TRAVELERS COS INC/THE"
       ],
       "filedSymbols": [
         "TRV",
@@ -40799,7 +41045,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 34,
+      "rows": 35,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -40834,7 +41080,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 51,
+      "rows": 53,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -40872,7 +41118,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 92,
+      "rows": 97,
       "officials": 7,
       "source": {
         "kind": "sec-company-tickers",
@@ -40969,7 +41215,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 31,
+      "rows": 32,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -41010,7 +41256,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 48,
+      "rows": 49,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -41100,8 +41346,8 @@
         "THE TRADE DESK INC CLASS A",
         "TRADE DESK INC (THE) CL A",
         "THE TRADE DESK INC CLASS CLASS A",
-        "THE TRADE DESK INC CL A",
         "TRADE DESK INC",
+        "THE TRADE DESK INC CL A",
         "TRADE DESK INC (THE) CLASS A",
         "TRADE DESK INC/THE",
         "THE TRADE DESK INC CL A UNSOLICITED",
@@ -41118,7 +41364,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 63,
+      "rows": 65,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -41249,7 +41495,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 37,
+      "rows": 38,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -41407,6 +41653,7 @@
         "TEXAS INSTRUMENTS INCORPORATED",
         "Texas Instruments Inc",
         "Texas Instruments Incorporated",
+        "Texas Instrs Inc",
         "TEXAS INSTRUMENTS COM"
       ],
       "filedSymbols": [
@@ -41415,7 +41662,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 99,
+      "rows": 102,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -41509,7 +41756,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 4,
+      "rows": 5,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -41671,7 +41918,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
+      "rows": 28,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -41711,7 +41958,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 86,
+      "rows": 88,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -42090,7 +42337,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 33,
+      "rows": 35,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -42182,6 +42429,7 @@
         "UNITEDHEALTH GROUP INC UNSOLICITED",
         "UnitedHealth Group, Inc. (UNH)",
         "United Health Group Inc",
+        "Unitedhealth Group Inc",
         "Unitedhealth Group Inc Com",
         "Unitedhealth Group Inc Com Average Unit Price Transaction Your Broker Acted As Agent"
       ],
@@ -42191,7 +42439,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 95,
+      "rows": 97,
       "officials": 7,
       "source": {
         "kind": "sec-company-tickers",
@@ -42284,6 +42532,7 @@
         "Union Pacific Corp.",
         "Union Pacific Corp. (UNP)",
         "Union Pacific Corporation (UNP)",
+        "Union Pac Corp",
         "UNION PACIFIC CORP UNSOLICITED"
       ],
       "filedSymbols": [
@@ -42293,7 +42542,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 62,
+      "rows": 64,
       "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
@@ -42363,7 +42612,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 60,
+      "rows": 62,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -42617,7 +42866,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 7,
+      "rows": 8,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -42716,6 +42965,7 @@
         "Visa Inc Com CL A",
         "Visa Inc. (V)",
         "Visa, Inc. (V)",
+        "Visa Inc",
         "Visa Inc Com Cl A Solicited Order Discretion Exercised",
         "Visa Inc Com Cl A Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent"
       ],
@@ -42726,7 +42976,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 112,
+      "rows": 113,
       "officials": 7,
       "source": {
         "kind": "sec-company-tickers",
@@ -42979,6 +43229,7 @@
         "VICI PROPERTIES INC",
         "VICI PPTYS INC REIT",
         "VICI Properties Inc.",
+        "Vici Pptys Inc",
         "VICI PROPERTIES INC REIT"
       ],
       "filedSymbols": [
@@ -42987,7 +43238,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 34,
+      "rows": 36,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -43203,6 +43454,7 @@
         "VALERO ENERGY CORP-NEW",
         "Valero Energy Corp. (VLO)",
         "Valero Energy Corp New Com",
+        "Valero Energy Corp",
         "VALERO ENERGY CORP NEW UNSOLICITED"
       ],
       "filedSymbols": [
@@ -43211,7 +43463,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 36,
+      "rows": 37,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -43244,7 +43496,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 29,
+      "rows": 30,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -43283,7 +43535,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 25,
+      "rows": 26,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -43345,7 +43597,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 4,
+      "rows": 5,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -43436,8 +43688,8 @@
         "VERISK ANALYTICS INC CLASS A",
         "VERISK ANALYTICS INC COM",
         "VERISK ANALYTICS, INC.",
-        "Verisk Analytics, Inc. (VRSK)",
         "Verisk Analytics Inc",
+        "Verisk Analytics, Inc. (VRSK)",
         "VERISK ANALYTICS INC UNSOLICITED",
         "VERISK ANALYTICS INC."
       ],
@@ -43447,7 +43699,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 38,
+      "rows": 40,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -43550,7 +43802,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 65,
+      "rows": 66,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -43711,7 +43963,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 52,
+      "rows": 54,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -43967,7 +44219,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 105,
+      "rows": 107,
       "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
@@ -44027,7 +44279,8 @@
         "WABTEC CORP",
         "WABTEC",
         "Westinghouse Air Brake Technologies Corporation (WAB)",
-        "WABTEC INC"
+        "WABTEC INC",
+        "Wabtec"
       ],
       "filedSymbols": [
         "WAB",
@@ -44035,7 +44288,7 @@
         "resolved:R2"
       ],
       "aliases": [],
-      "rows": 25,
+      "rows": 26,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -44395,7 +44648,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 37,
+      "rows": 40,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -44422,6 +44675,7 @@
         "WELLTOWER INC",
         "WELLTOWER INC REIT",
         "WELLTOWER",
+        "Welltower Inc",
         "WELLTOWER INC REIT UNSOLICITED"
       ],
       "filedSymbols": [
@@ -44430,7 +44684,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 28,
+      "rows": 30,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -44553,9 +44807,9 @@
         "WELLS FARGO & CO NEW - WFC",
         "WELLS FARGO AND CO NEW",
         "WELLS FARGO & CO NEW UNSOLICITED",
+        "Wells Fargo & Co",
         "Wells Fargo & Co New Com Solicited Order Discretion Exercised",
         "Wells Fargo & Co.",
-        "Wells Fargo & Co",
         "Wells Fargo & Co. (WFC)"
       ],
       "filedSymbols": [
@@ -44564,7 +44818,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 67,
+      "rows": 68,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -44914,7 +45168,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 44,
+      "rows": 45,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -44952,7 +45206,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 41,
+      "rows": 42,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -45042,7 +45296,8 @@
         "Walmart, Inc. (WMT)",
         "WALMART INC UNSOLICITED",
         "Walmart, Inc.",
-        "Walmart Inc Com Solicited Order Discretion Exercised"
+        "Walmart Inc Com Solicited Order Discretion Exercised",
+        "Walmart Inc"
       ],
       "filedSymbols": [
         "WMT",
@@ -45050,7 +45305,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 90,
+      "rows": 94,
       "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
@@ -45696,7 +45951,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 26,
+      "rows": 27,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -45763,7 +46018,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 32,
+      "rows": 34,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -45850,11 +46105,12 @@
       "filedAs": [
         "EXXON MOBIL CORP",
         "EXXON MOBIL CORP UNSOLICITED",
-        "Exxon Mobil Corp.",
         "EXXONMOBIL HLDGS CORP",
+        "Exxon Mobil Corp.",
         "Exxon Mobil Corp Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent",
         "Exxon Mobil Corp. (XOM)",
-        "EXXONMOBIL HOLDINGS CORP"
+        "EXXONMOBIL HOLDINGS CORP",
+        "EXXONMOBIL HOLDINGS CORPORATION"
       ],
       "filedSymbols": [
         "XOM",
@@ -45862,7 +46118,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 88,
+      "rows": 90,
       "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
@@ -46020,7 +46276,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 20,
+      "rows": 22,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -46157,7 +46413,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 32,
+      "rows": 34,
       "officials": 1,
       "source": {
         "kind": "sec-company-tickers",
@@ -46314,8 +46570,8 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "ZOOM COMMUNICATIONS INC CL A",
         "ZOOM COMMUNICATIONS INC",
+        "ZOOM COMMUNICATIONS INC CL A",
         "ZOOM COMMUNICATIONS INC CLASS A"
       ],
       "filedSymbols": [
@@ -46323,7 +46579,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 12,
+      "rows": 13,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
@@ -46393,7 +46649,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 71,
+      "rows": 75,
       "officials": 2,
       "source": {
         "kind": "sec-company-tickers",

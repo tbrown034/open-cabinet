@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-11-13T15:58:05.838Z",
+  "lastChecked": "2026-11-23T15:37:28.014Z",
   "knownFilingUrls": [
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/024D876AAE518C5085258CEB006E7E2E/$FILE/Donald-J-Trump-08.12.2025-278T(2)%20AMENDED.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/026D1034BC6C312785258E9A002DB7CB/$FILE/Scott-A-Kupor-09.21.2026-278T.pdf",
@@ -18,6 +18,7 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1B3A289F103446F685258D6500343C16/$FILE/Bryan-Bedford-10.07.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1D97817A20B559D085258CA2002C8C51/$FILE/Pete-Hegseth-04.11.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1F2CA5D27DDE1D9085258D460031984D/$FILE/Lee-Zeldin-09-24-2025-278T.pdf",
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20DBB4C97563F8DE85258E0D002DCD7A/$FILE/John-Phelan-03.12.2026-278T(2).pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/22DA3D3F7F65344C85258CC8002C8F08/$FILE/Christopher-A-Wright-04.29.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/22DE32094599FF7A85258D09002C0B42/$FILE/Michael-Kratsios-08.19.2025-278T.pdf",
@@ -128,6 +129,7 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F3E4FE48A7ADA0E285258D4F00319101/$FILE/Scott-A-Kupor-09.26.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F4060C7CB31DC8DA85258E31002DCF6A/$FILE/Michael-Kratsios-06.10.2026-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F6D5E76DFD84296785258DC6002DC61D/$FILE/John-Phelan-10.02.2025-278T(2).pdf",
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F6D7A4BD04B7AEE685258EB600334EBA/$FILE/Lee-Zeldin-10.19.2026-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F9CA13B970439E8F85258E27002DDF15/$FILE/Donald-J-Trump-06.25.2026-278T%20(2).pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FB264D7E3496773E85258CCC002C7F4A/$FILE/Frank-J-Bisignano-07.03.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FCA8E4D588C234CD85258D5F00343F83/$FILE/Frank-J-Bisignano-08.08.2025-278T.pdf",
@@ -137,11 +139,12 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FED6F4F51D33882F85258C8A002C760E/$FILE/Sean-Duffy-04.23.2025-278T.pdf"
   ],
   "knownFilingsByOfficial": {
+    "Zeldin, Lee": 3,
+    "Trump, Donald J.": 21,
     "Warsh, Kevin": 4,
     "Mody, Arjun": 3,
     "Kupor, Scott A": 17,
     "Kratsios, Michael J": 13,
-    "Trump, Donald J.": 20,
     "Ueland, Eric M": 1,
     "McMaster, Sean": 7,
     "Duffy, Sean": 2,
@@ -159,7 +162,6 @@
     "McMahon, Linda": 2,
     "Bessent, Scott": 2,
     "Lutnick, Howard": 2,
-    "Zeldin, Lee": 2,
     "Faulkender, Michael W": 1,
     "Chavez-DeRemer, Lori": 1,
     "MacGregor, Katharine": 1,
@@ -178,39 +180,21 @@
   },
   "newFilings": [
     {
-      "name": "Warsh, Kevin",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7EB6D61438B7DBCC85258EAC00335375/$FILE/Kevin-Warsh-10.07.2026-278T.pdf",
-      "docDate": "2026-11-11T04:20:37",
-      "agency": "Federal Reserve System Board of Governors",
-      "title": "Governor & Chairman",
-      "level": "Level I",
-      "status": "imported"
-    },
-    {
-      "name": "Warsh, Kevin",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
-      "docDate": "2026-11-11T04:20:37",
-      "agency": "Federal Reserve System Board of Governors",
-      "title": "Governor & Chairman",
-      "level": "Level I",
-      "status": "imported"
-    },
-    {
-      "name": "Mody, Arjun",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/075B248D2FFAF99985258EAC00333CC7/$FILE/Arjun-Mody-08.06.2026-278T.pdf",
-      "docDate": "2026-11-11T04:19:38",
-      "agency": "Social Security Administration",
-      "title": "Deputy Commissioner",
+      "name": "Zeldin, Lee",
+      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F6D7A4BD04B7AEE685258EB600334EBA/$FILE/Lee-Zeldin-10.19.2026-278T.pdf",
+      "docDate": "2026-11-21T04:20:24",
+      "agency": "Environmental Protection Agency",
+      "title": "Administrator",
       "level": "Level II",
       "status": "imported"
     },
     {
-      "name": "Mody, Arjun",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/73ACE37DF4955F3D85258EAC00333CC2/$FILE/Arjun-Mody-09.16.2026-278T.pdf",
-      "docDate": "2026-11-11T04:19:38",
-      "agency": "Social Security Administration",
-      "title": "Deputy Commissioner",
-      "level": "Level II",
+      "name": "Trump, Donald J.",
+      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
+      "docDate": "2026-11-19T04:19:55",
+      "agency": "White House Office",
+      "title": "President",
+      "level": "n/a",
       "status": "imported"
     }
   ],

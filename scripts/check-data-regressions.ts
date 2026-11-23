@@ -60,10 +60,10 @@ async function main() {
   // Oct 28: Sept 17 filing adds 517 August transactions. IBM printed row
   // 64 is corrected to Aug 3 by Trevor's source-image ruling, retained
   // separately from the original model cache.
-  assertEqual(trump.transactions.length, 31728, "Trump aggregate profile transaction count");
+  assertEqual(trump.transactions.length, 32479, "Trump aggregate profile transaction count");
   assertEqual(
     trump.transactions.filter((tx) => (tx as { sourceKind?: string }).sourceKind === undefined).length,
-    10613,
+    11364,
     "Trump 278-T transaction count"
   );
   // Aug 22, 2026 ingest: Trump 08.12.2026 filing (+1,051, rows 1-1051 visually
@@ -79,9 +79,9 @@ async function main() {
   // Sonderling 8; Turner 7; McMahon 6; Dixon 4; Bedford 2; Duffy 1): 33,964.
   // Oct 28: Kupor three filings + Kratsios one add 17; Trump adds 517.
   // Approved annual review: 46 clear additions and the printed-year AVUV row.
-  assertEqual(fullDataset.transactionCount, 34601, "Full dataset counted transaction count");
+  assertEqual(fullDataset.transactionCount, 35353, "Full dataset counted transaction count");
   assertEqual(fullDataset.historicalCount, 3, "Full dataset historical transaction count");
-  assertEqual(fullDataset.officials.reduce((n, o) => n + o.transactions.length, 0), 34604, "Full dataset preserved rows");
+  assertEqual(fullDataset.officials.reduce((n, o) => n + o.transactions.length, 0), 35356, "Full dataset preserved rows");
   assertEqual(
     fullDataset.officials.reduce(
       (n, o) => n + o.transactions.filter((tx) => (tx as { sourceKind?: string }).sourceKind === undefined).length,
@@ -89,7 +89,7 @@ async function main() {
     ),
     // Sep 13: Molinaro's three termination-report rows, parsed by the
     // 278-T pipeline in April, are termination-278e rows now: 11,555 -> 12,713.
-    13306,
+    14058,
     "Full dataset 278-T rows"
   );
 
@@ -99,7 +99,7 @@ async function main() {
   }
   assertEqual(
     exportedTrump.transactions.length,
-    31728,
+    32479,
     "Full dataset Trump aggregate transaction count"
   );
 

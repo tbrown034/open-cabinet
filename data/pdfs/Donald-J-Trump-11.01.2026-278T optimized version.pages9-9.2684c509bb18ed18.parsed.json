@@ -1,0 +1,317 @@
+{
+  "key": "2684c509bb18ed18",
+  "pdfSha256": "ca4181381d21ae54f2a1e7378c8261ae1e186ec0cebe4dfc6dbb62aa9173f6fa",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
+  "chunk": {
+    "first": 9,
+    "last": 9
+  },
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-11-23T15:21:18.895Z",
+  "transactions": [
+    {
+      "description": "ALAMO TC CMNTY CLLG DIST MAINT NT 8/E 5.00 % Due Feb 15, 2028",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-09",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "CAMPBELL & KENTON CNTYS KY SANT DIST 1 REV RFDG B/E 5.00 % Due Aug 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-10",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "ORLANDO FL CMNTY REDEV AGY TAX INCRMT REV 2026A B/E 5.00 % Due Sep 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-09",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "CUYAHOGA CNTY OH CTF PARTN RFDG CONVNTN HOTEL PJ REV B/E 5.00 % Due Dec 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-03",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "SAN ANTONIO TX MUN FACS CORP LSE REV CITY TWR RENO PJ B/E 5.00 % Due Aug 1, 2050",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-08",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "MINNESOTA MUN GAS AGY COMMODITY SPLY REV SUB SER A B/E RBC 4.00 % Due Dec 1, 2052",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-03",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "BURLESON TX RFDG IMPT 2026 B/E 5.00 % Due Mar 1, 2028",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-03",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "HARRIS CNTY HOUSTON SPORTS AUTH TX SR LIEN REV RFDG A ASRD GTY B/E 5.00 % Due Nov 15, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-16",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "ARIZONA INDL DEV AUTH REV LINCOLN SOUTH BELTWAY PJ B/E 5.00 % Due Nov 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "SAN ANTONIO TX COMBINATION TAX REV CTF OBLIG 2024 DB B/E 5.00 % Due Feb 1, 2028",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "SCHOOLCRAFT MI CMNTY CLLG DIST FACS B/E 5.00 % Due May 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-08",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "HAMILTON CNTY OH SALES TAX REV RFDG SER A B/E PTC 4.00 % Due Dec 1, 2031",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-08",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "BURKE CNTY GA DEV AUTH POLLTN CTL REV GA PWR CO PLANT VOGTLE PJ B/E 3.375 % Due Nov 1, 2048",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-02",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "PUEBLO CNTY CO SCH DIST 60 B/E ENH PG 5.00 % Due Dec 15, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-10",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "INDIANAPOLIS IN LOC PUB IMPT BD BK RFDG SER C B/E 5.00 % Due Jan 15, 2028",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "WESTMORELAND CNTY VA INDL DEV AUTH PUB FAC RFDG PJS REV B/E 5.00 % Due Nov 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-02",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "COLORADO ST CTF PARTN RURAL REV B/E 6.00 % Due Dec 15, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-10",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "MAIN STR NAT GAS INC GA GAS SPLY REV SER A B/E 4.00 % Due Jul 1, 2052",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-10",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "CONNECTICUT ST HLTH & EDL FACS AUTH REV YALE UNIV SER A3 B/E 2.95 % Due Jul 1, 2049",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-02",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "BEXAR CNTY TX HOSP DIST CTF OBLIG DB B/E 5.00 % Due Feb 15, 2028",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-03",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "KENTUCKY INC KY PUB ENERGY AUTH GAS SPLY REV SER C 1 B/E 4.00 % Due Feb 1, 2050",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-09",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "DAVIESS CNTY KY SCH DIST FIN CORP SCH BLDG REV SCH BLDG B/E B/Q 3.00 % Due Apr 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-08",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "WHITEFACE TX CONS INDPT SCH DIST BLDG 2026 B/E B/Q PSF GTD 5.00 % Due Feb 15, 2028",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-02",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "FAIRVIEW PARK OH CITY SCH DIST IMPT RFDG B/E 4.00 % Due Dec 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-02",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "ST CHARLES MN INDPT SCH DIST 858 BLDG 2019 A B/E B/Q CR ENH 4.00 % Due Feb 1, 2028",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-16",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "DISTRICT COLUMBIA INCM TAX REV RFDG SECD SER C B/E 5.00 % Due Dec 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-04",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "MONTGOMERY CNTY AL BRD ED CAP OUTLAY SCH WTS REV B/E OID@98.551 3.62% 3.50 % Due Sep 1, 2030",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.85
+    },
+    {
+      "description": "KENTUCKY INC KY PUB ENERGY AUTH GAS SPLY REV SER C 1 B/E 4.00 % Due Feb 1, 2050",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-03",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "COLUMBIA MO WTR & ELEC REV SYS RFDG SER B B/E 5.00 % Due Oct 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "ALLEGHENY CNTY PA SAN AUTH SWR REV B/E 5.00 % Due Dec 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-02",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "NORTH THURSTON PUB SCHS WA RFDG B/E 5.00 % Due Dec 1, 2027",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-16",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.9
+    },
+    {
+      "description": "MIDLAND TX INDPT SCH DIST BLDG 2024 B/E PSF GTD 5.00 % Due Feb 15, 2050",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "FAIRFIELD IN SCH BLDG CORP AD VALOREM PPTY TAX 1ST MTG REV RFDG B/E 5.00 % Due Jan 15, 2028",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-04",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 4916,
+    "outputTokens": 3870,
+    "estimatedCostUsd": 0.0728
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "key": "5b76a7984d8b9547",
+  "pdfSha256": "ca4181381d21ae54f2a1e7378c8261ae1e186ec0cebe4dfc6dbb62aa9173f6fa",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
+  "chunk": {
+    "first": 18,
+    "last": 18
+  },
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-11-23T15:25:33.895Z",
+  "transactions": [
+    {
+      "description": "OLIN CORP DUE 08/01/2029 05.625%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "VICTORIAS SECRET CO REGS DUE 07/15/2029 04.625%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "COREWEAVE INC REGS DUE 02/01/2031 09.000%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "FIRST HORIZON BK MEMPHIS TENN DUE 05/01/2030 05.750%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "SIRIUS XM RADIO INC SENIOR NOTES REGS DUE 07/01/2029 05.500%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "SPACE EXPLORATION TECHN SENIOR UNSECURED NOTES REGS DUE 07/15/2031 05.350%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "SPDR SERIES TRUST STATE STREET SPDR PORTFOLIO S&P 500 ETF",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "MCDONALDS CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "WHIRLPOOL CORP DEB SENIOR NOTES DUE 02/26/2029 04.750%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "UNITED RENTALS NORTH AMER INC SENIOR SECURED NOTES REGS DUE 12/15/2029 06.000%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "AMPHENOL CORPORATION",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "TESLA INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "NEWELL RUBBERMAID INC SENIOR UNSECURED NOTES DUE 09/15/2029 06.625%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "OCCIDENTAL PETE SR DEBS-REG SENIOR NOTES DUE 09/01/2030 06.625%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "NETFLIX INC REGS DUE 11/15/2029 05.375%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "THE BOEING COMPANY SENIOR UNSECURED NOTE DUE 05/01/2027 05.040%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "PEPSICO INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "ISHARES TRUST ISHARES EXPANDED TECH SECTOR ETF",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "CME GROUP INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-02",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "INTUITIVE SURGICAL INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "COSTCO WHOLESALE CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "ORACLE CORPORATION",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "ROLLINS INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "ORACLE CORPORATION",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-02",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "BLOCK FINL LLC SENIOR UNSECURED NOTE DUE 08/15/2030 03.875%",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "BOSTON SCIENTIFIC CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "MASTERCARD INCORPORATED",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-02",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "WORLD GOLD TRUST SPDR GOLD MINISHARES",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "JOHNSON CONTROLS INTERNATIONAL PLC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "ISHARES RUSSELL MID CAP ETF",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    },
+    {
+      "description": "CONSTELLATION ENERGY CORPORATION",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-01",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": true,
+      "confidence": 0.9
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 3952,
+    "outputTokens": 2080,
+    "estimatedCostUsd": 0.0431
+  }
+}

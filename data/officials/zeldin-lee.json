@@ -5,8 +5,22 @@
   "agency": "Environmental Protection Agency",
   "level": "Cabinet",
   "filingType": "278-T Periodic Transaction Report",
-  "mostRecentFilingDate": "2025-11-18",
+  "mostRecentFilingDate": "2026-11-21",
   "transactions": [
+    {
+      "description": "NeuroSense Therapeutics Ltd. Ordinary Shares",
+      "ticker": "NRSN",
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F6D7A4BD04B7AEE685258EB600334EBA/$FILE/Lee-Zeldin-10.19.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
     {
       "description": "NeuroSense Therapeutics Ltd. Ordinary Shares",
       "ticker": "NRSN",
@@ -57,6 +71,11 @@
   "party": "R",
   "sourceFilings": [
     {
+      "date": "2026-11-21",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F6D7A4BD04B7AEE685258EB600334EBA/$FILE/Lee-Zeldin-10.19.2026-278T.pdf",
+      "label": "Lee-Zeldin-10.19.2026-278T"
+    },
+    {
       "date": "2026-05-27",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/A9F88F6167796EF985258E04002DDA12/$FILE/Lee-Zeldin-2026-278ANNU.pdf",
       "label": "Lee-Zeldin-2026-278ANNU",
@@ -73,5 +92,24 @@
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BFB742EED1C86DA85258CC8002C8F28/$FILE/Lee-Zeldin-06.17.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "lastIngestedDate": "2026-11-23",
+  "lastIngestedNewCount": 1,
+  "lastIngestedTrades": [
+    {
+      "description": "NeuroSense Therapeutics Ltd. Ordinary Shares",
+      "ticker": "NRSN",
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F6D7A4BD04B7AEE685258EB600334EBA/$FILE/Lee-Zeldin-10.19.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    }
+  ],
+  "summaryStaleSince": "2026-11-23"
 }

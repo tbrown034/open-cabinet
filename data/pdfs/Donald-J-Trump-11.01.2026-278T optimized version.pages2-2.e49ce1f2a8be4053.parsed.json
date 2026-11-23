@@ -1,0 +1,317 @@
+{
+  "key": "e49ce1f2a8be4053",
+  "pdfSha256": "ca4181381d21ae54f2a1e7378c8261ae1e186ec0cebe4dfc6dbb62aa9173f6fa",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
+  "chunk": {
+    "first": 2,
+    "last": 2
+  },
+  "parserVersion": "2026-09-05.2+images-200dpi",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "gpt-6-astra",
+  "parsedAt": "2026-11-23T15:29:42.773Z",
+  "transactions": [
+    {
+      "description": "STATE STREET SPDR BLOOMBERG INTERNATIONAL TREASURY BOND ETF",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-23",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "STATE STREET HEALTH CARE SELECT SECTOR SPDR ETF",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-10",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "VANGUARD SHORT-TERM BOND INDEX FUND ETF SHARES",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-23",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ISHARES U.S. TREASURY BOND ETF",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "STATE STREET COMMUNICATION SERVICES SELECT SECTOR SPDR ETF",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": true,
+      "confidence": 0.99
+    },
+    {
+      "description": "ISHARES INTERNATIONAL TREASURY BOND ETF",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "VANGUARD DIVIDEND APPRECIATION INDEX FUND ETF",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-23",
+      "amount": "$5,000,001-$25,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "TJX COS INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-15",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "TJX COS INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-16",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ROCKWELL AUTOMATION INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-18",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ROCKWELL AUTOMATION INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-16",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ROCKWELL AUTOMATION INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-17",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ROCKWELL AUTOMATION INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-15",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.75
+    },
+    {
+      "description": "MOTOROLA SOLUTIONS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-15",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "JPMORGAN CHASE & CO",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-15",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "CONSTELLATION BRANDS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "NIKE INC CLASS",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "COMCAST CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "FIDELITY NATL INFORMATION",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "MCDONALDS CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "HOME DEPOT INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$1,000,001-$5,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "CORCEPT THERAPEUTICS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "THE TRADE DESK INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "BUILDERS FIRSTSOURCE INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "HERC HLDGS INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "MASTERBRAND INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "CENTRUS ENERGY CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "AXT INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "SOLARIS ENERGY INFRSTR",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.98
+    },
+    {
+      "description": "HOME DEPOT INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-24",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "COSTCO WHSL CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-24",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "MCDONALDS CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "PUBLIC SVC ENTERPRISE GR",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 3692,
+    "outputTokens": 2514,
+    "estimatedCostUsd": 0.1626
+  }
+}

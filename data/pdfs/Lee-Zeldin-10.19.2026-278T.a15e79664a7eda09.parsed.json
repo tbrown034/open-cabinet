@@ -1,0 +1,26 @@
+{
+  "key": "a15e79664a7eda09",
+  "pdfSha256": "6152835a63f5cad433ed13d047cb24f94b92e1d8b94162c1f2884dfaf98b59cb",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F6D7A4BD04B7AEE685258EB600334EBA/$FILE/Lee-Zeldin-10.19.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-11-23T15:17:21.528Z",
+  "transactions": [
+    {
+      "description": "NeuroSense Therapeutics Ltd. Ordinary Shares",
+      "ticker": "NRSN",
+      "type": "Sale",
+      "date": "2026-09-23",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 7015,
+    "outputTokens": 69,
+    "estimatedCostUsd": 0.0221
+  }
+}

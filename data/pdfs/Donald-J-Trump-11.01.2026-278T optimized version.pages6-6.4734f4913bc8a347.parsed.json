@@ -1,0 +1,317 @@
+{
+  "key": "4734f4913bc8a347",
+  "pdfSha256": "ca4181381d21ae54f2a1e7378c8261ae1e186ec0cebe4dfc6dbb62aa9173f6fa",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
+  "chunk": {
+    "first": 6,
+    "last": 6
+  },
+  "parserVersion": "2026-09-05.2+images-200dpi",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "gpt-6-astra",
+  "parsedAt": "2026-11-23T15:30:55.290Z",
+  "transactions": [
+    {
+      "description": "ALLIANT ENERGY CORP",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "SOFI TECHNOLOGIES INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "XCEL ENERGY INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "WALMART INC",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "TJX COS INC NEW",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-24",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "SPACE EX TECH SPACEX",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2026-09-24",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "PROCTER & GAMBLE CO",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "NETFLIX INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "AMAZON.COM INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "TJX COS INC NEW",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "STRYKER CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "CRH PUBLIC LIMITED CO",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "AUTODESK INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "BOSTON SCIENTIFIC CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "WASTE MGMT INC DEL",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "PINTEREST INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "L3HARRIS TECHNOLOGIES INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "AON PLC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "TALEN ENERGY CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "VERISK ANALYTICS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "LINDE PLC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "LENNAR CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ZILLOW GROUP INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "APPLOVIN CORP CLASS",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "T-MOBILE US INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "BOEING CO",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "SYNOPSYS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ROYAL CARIBBEAN GROUP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "PPL CORP",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "UNITED PARCEL SVC INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "CADENCE DESIGN SYS INC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "EDISON INTL",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "SOUTHERN CO",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-10",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 3692,
+    "outputTokens": 1695,
+    "estimatedCostUsd": 0.1217
+  }
+}
