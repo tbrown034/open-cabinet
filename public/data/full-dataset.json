@@ -1,8 +1,8 @@
 {
-  "exportedAt": "2026-11-27T16:41:11.843Z",
+  "exportedAt": "2026-11-27T17:02:30.333Z",
   "extractionNote": "Rows are extracted from OGE filings by automated parsing (Claude PDF reading, PDF-parser and OCR cross-checks) and reviewed by a mix of software and human checks; the status on each row says which. A row is marked Checked when two independent reads of the filing agree on it and no check that ran disagrees. A page-image check also ran on filings through September 2026 and has been retired; the rows it covered keep their recorded status. Open the source PDF to confirm any row, and tell us if something is wrong. How rows are checked: https://open-cabinet.org/methodology#verification. Report an error: https://open-cabinet.org/about#feedback.",
   "officialCount": 40,
-  "transactionCount": 35355,
+  "transactionCount": 35383,
   "underReviewCount": 0,
   "historicalCount": 3,
   "officials": [
@@ -5691,11 +5691,600 @@
       "confirmedDate": "2025-01-30",
       "departedDate": null,
       "formerOfficial": false,
-      "transactionCount": 155,
+      "transactionCount": 183,
       "underReviewCount": 0,
       "historicalCount": 0,
       "mostRecentFilingDate": "2026-11-26",
       "transactions": [
+        {
+          "description": "Arthur Ventures Growth IV, LP",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$1,000,001-$5,000,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "425f26e172e68add25cb7b87",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "private",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "AV VBA Investment 3 Inc (Cloud based software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": null,
+          "amountNote": "no amount printed",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "b5f1722635146c8d1ac74cf4",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "CertifID, Inc. (wire fraud security solution)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$250,001-$500,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "77772f6c5e656c2bc9050501",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Documo Inc. (fax and document management software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$50,001-$100,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "d731d49ba429dde82d1b6a91",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Foundant Parent Holdings, LP (non-profit grant management software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "15f7f6f8a34a089eeab15a87",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "private",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Nucleus Security, Inc. (risk management software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "9d4fb078bd41a34e496e6426",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Office Puzzle Holdings, Inc.",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "c8ed6b8ed55982da2e04a626",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Perry Weather, Inc. (weather safety management software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "2efd06b18a8859ed7a4ac3b4",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "PSG Recast Holdings, LP (productivity suite for configuration manager)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "56eefa5d7201b3e4612e25bf",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "private",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "ThreatLocker, Inc (application and storage whitelisting software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$250,001-$500,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "7f3ce0bf9072421920951221",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Virtual Benefits Administrator (cloud based software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-24",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "db41107ac4c9a5cf71682b63",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Aqua Platform, Inc.",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$50,001-$100,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "c61593d048df755c7671bf97",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Arthur Ventures V, LP",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$1,000,001-$5,000,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "9d4696e564244d5a4db4e86a",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "private",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Circadian Risk, Inc.",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "907d65eb6a5cb543edcd71fb",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Civic Plus Holdings",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$50,001-$100,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "fd188191b43b315a718929dd",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Hudu Technologies, Inc.",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "8954c1ff91f24e0b99156227",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Northteq",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$50,001-$100,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "fac58e90bb19b9fd336b306b",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Office Puzzle Holdings, Inc.",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "42bfdec270d5df5ca055935b",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Opterrix Group, Inc.",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "388151e9b18655d88e1eac7c",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Payroll Integration Holdings, Inc (employee benefits recordkeeper)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "33a99c003345a99ee886aa01",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Pearly Holdings, Inc.",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "0c699a76c0775e5c8537dd78",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Praxis Campus Management Software, Inc. (comprehensive campus management software for higher education institutions)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "559fe7ed29e06857b5a2df83",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "RFX Solutions, Inc (software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$50,001-$100,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "e79cca63a9ab428f855c7e0f",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Senior Sign (software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "93e740aceec707fb4d077f59",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Sliced Health Inc (revenue software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "c13dfe7c40c6d46426d42a3a",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Steppingblock, Inc (data and analytics software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "04881abaa39dbf0ccb3798e7",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "zizzi holding company, inc. (ICHRA administration)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$50,001-$100,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "0ba62584313cab51a27955c9",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Zum Rails Inc (payment software)",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-07-23",
+          "amount": "$50,001-$100,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "fd3be220e2f0ec807057842b",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
         {
           "description": "Arthur Ventures Growth IV, LP - Nucleus Security, Inc.",
           "ticker": null,
@@ -46619,25 +47208,28 @@
           "resolutionTier": "T1"
         },
         {
-          "description": "Crowdstrike Hidgs Inc",
+          "description": "Crowdstrike Hldgs Inc",
           "ticker": null,
           "type": "Purchase",
           "date": "2026-09-10",
           "amount": "$15,001-$50,000",
           "lateFilingFlag": true,
+          "corrections": [
+            "af681266c03aa4ce"
+          ],
           "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
           "read": {
             "parser": "2026-09-05.2",
             "model": "claude-sonnet-4-6",
             "prompt": "2662c84e"
           },
-          "recordId": "db246aead71eabfe37b0bdf4",
+          "recordId": "768bc365fc6d410480ed73d7",
           "verificationScore": 3,
-          "verificationState": "checked",
+          "verificationState": "human_verified",
           "instrumentType": "common_stock",
           "issuerLabel": null,
-          "resolvedTicker": null,
-          "resolutionTier": null
+          "resolvedTicker": "CRWD",
+          "resolutionTier": "T1"
         },
         {
           "description": "CURTISS WRIGHT CORP",
@@ -48131,25 +48723,28 @@
           "resolutionTier": "T1"
         },
         {
-          "description": "Sunbelt Rentals Hidgs Inc",
+          "description": "Sunbelt Rentals Hldgs Inc",
           "ticker": null,
           "type": "Purchase",
           "date": "2026-09-10",
           "amount": "$15,001-$50,000",
           "lateFilingFlag": true,
+          "corrections": [
+            "ae81307abe3b52dd"
+          ],
           "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
           "read": {
             "parser": "2026-09-05.2",
             "model": "claude-sonnet-4-6",
             "prompt": "2662c84e"
           },
-          "recordId": "2a34d5057950cdff0c756247",
+          "recordId": "c604272f73b4f595c1b38b13",
           "verificationScore": 3,
-          "verificationState": "checked",
+          "verificationState": "human_verified",
           "instrumentType": "common_stock",
           "issuerLabel": null,
-          "resolvedTicker": null,
-          "resolutionTier": null
+          "resolvedTicker": "SUNB",
+          "resolutionTier": "T1"
         },
         {
           "description": "SYNOPSYS INC",
@@ -48740,23 +49335,26 @@
           "resolutionTier": "T1"
         },
         {
-          "description": "ALAMO TC CMNTY CLLG DIST MAINT NT 8/E 5.00 % Due Feb 15, 2028",
+          "description": "ALAMO TX CMNTY CLLG DIST MAINT NT B/E 5.00 % Due Feb 15, 2028",
           "ticker": null,
           "type": "Purchase",
           "date": "2026-09-09",
           "amount": "$1,000,001-$5,000,000",
           "lateFilingFlag": false,
+          "corrections": [
+            "a4157246521692ec"
+          ],
           "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
           "read": {
             "parser": "2026-09-05.2",
             "model": "claude-sonnet-4-6",
             "prompt": "2662c84e"
           },
-          "recordId": "4766184b15637ba2010bba39",
+          "recordId": "388053ebdb5ce4d6eda055f8",
           "verificationScore": 3,
-          "verificationState": "checked",
-          "instrumentType": "corporate_note",
-          "issuerLabel": "Corporate note, Alamo Tc Cmnty Cllg Dist Maint",
+          "verificationState": "human_verified",
+          "instrumentType": "municipal_bond",
+          "issuerLabel": "Municipal bond, Alamo TX Cmnty Cllg Dist Maint",
           "resolvedTicker": null,
           "resolutionTier": null
         },
@@ -52079,25 +52677,28 @@
           "resolutionTier": "T1"
         },
         {
-          "description": "Exxonmobil Hidgs Corp",
+          "description": "Exxonmobil Hldgs Corp",
           "ticker": null,
           "type": "Purchase",
           "date": "2026-09-02",
           "amount": "$15,001-$50,000",
           "lateFilingFlag": true,
+          "corrections": [
+            "9cf4d5368c72a158"
+          ],
           "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
           "read": {
             "parser": "2026-09-05.2",
             "model": "claude-sonnet-4-6",
             "prompt": "2662c84e"
           },
-          "recordId": "bc86abc11f4f0e4893793fac",
+          "recordId": "bdae06d0a51a74e264a867f6",
           "verificationScore": 3,
-          "verificationState": "checked",
+          "verificationState": "human_verified",
           "instrumentType": "common_stock",
           "issuerLabel": null,
-          "resolvedTicker": null,
-          "resolutionTier": null
+          "resolvedTicker": "XOM",
+          "resolutionTier": "T1"
         },
         {
           "description": "EXXONMOBIL HOLDINGS CORPORATION",
@@ -52310,27 +52911,6 @@
           "resolutionTier": "T1"
         },
         {
-          "description": "HOUSTON TIC UTIL SYS REV COMB 1ST LIEN RFDG SER A B/E 4.00 % Due Nov 15, 2036",
-          "ticker": null,
-          "type": "Purchase",
-          "date": "2026-09-02",
-          "amount": "$50,001-$100,000",
-          "lateFilingFlag": true,
-          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
-          "read": {
-            "parser": "2026-09-05.2",
-            "model": "claude-sonnet-4-6",
-            "prompt": "2662c84e"
-          },
-          "recordId": "112f94b86a416d88f202f92a",
-          "verificationScore": 3,
-          "verificationState": "checked",
-          "instrumentType": "municipal_bond",
-          "issuerLabel": "Municipal bond, Houston Tic Util Sys",
-          "resolvedTicker": null,
-          "resolutionTier": null
-        },
-        {
           "description": "HOUSTON TX PUB IMPT RFDG SER A B/E 5.00 % Due Mar 1, 2027",
           "ticker": null,
           "type": "Purchase",
@@ -52348,6 +52928,30 @@
           "verificationState": "checked",
           "instrumentType": "municipal_bond",
           "issuerLabel": "Municipal bond, Houston TX Pub Impt",
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "HOUSTON TX UTIL SYS REV COMB 1ST LIEN RFDG SER A B/E 4.00 % Due Nov 15, 2036",
+          "ticker": null,
+          "type": "Purchase",
+          "date": "2026-09-02",
+          "amount": "$50,001-$100,000",
+          "lateFilingFlag": true,
+          "corrections": [
+            "e1f7ead007bdaad2"
+          ],
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "5057fcb8c0534d612f227b47",
+          "verificationScore": 3,
+          "verificationState": "human_verified",
+          "instrumentType": "municipal_bond",
+          "issuerLabel": "Municipal bond, Houston TX Util Sys",
           "resolvedTicker": null,
           "resolutionTier": null
         },
@@ -52877,21 +53481,24 @@
           "resolutionTier": "T1"
         },
         {
-          "description": "MEMPHIS TN HLTH EDL & HSG BRO MFHR BORDA TOWER & VENSON CTR REV B/E PTC 2.90 % Due Jul 1 2027",
+          "description": "MEMPHIS TN HLTH EDL & HSG BRD MFHR BORDA TOWER & VENSON CTR REV B/E PTC 2.90 % Due Jul 1, 2027",
           "ticker": null,
           "type": "Purchase",
           "date": "2026-09-02",
           "amount": "$1,000,001-$5,000,000",
           "lateFilingFlag": true,
+          "corrections": [
+            "e703dac3bcfbd449"
+          ],
           "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
           "read": {
             "parser": "2026-09-05.2",
             "model": "claude-sonnet-4-6",
             "prompt": "2662c84e"
           },
-          "recordId": "405437d1982f6c75d6723f6a",
+          "recordId": "0b4de2c06661ce6537da072f",
           "verificationScore": 3,
-          "verificationState": "checked",
+          "verificationState": "human_verified",
           "instrumentType": "municipal_bond",
           "issuerLabel": "Municipal bond, Memphis TN Health Edl And Housing",
           "resolvedTicker": null,

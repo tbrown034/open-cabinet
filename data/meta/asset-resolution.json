@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T16:41:10.826Z",
+  "generatedAt": "2026-11-27T17:02:29.305Z",
   "generatedBy": "scripts/build-asset-resolution.ts",
   "sources": {
     "nasdaqlisted.txt": {
@@ -17,41 +17,41 @@
     }
   },
   "summary": {
-    "rows": 35358,
+    "rows": 35386,
     "byType": {
-      "common_stock": 31177,
+      "common_stock": 31201,
       "mutual_fund": 440,
       "etf": 878,
-      "private": 396,
-      "municipal_bond": 1864,
+      "private": 400,
+      "municipal_bond": 1865,
       "crypto": 10,
       "option": 15,
-      "corporate_note": 321,
+      "corporate_note": 320,
       "preferred": 243,
       "treasury": 14
     },
     "byTier": {
-      "T1": 27610,
-      "n/a": 3303,
-      "none": 3507,
+      "T1": 27613,
+      "n/a": 3307,
+      "none": 3528,
       "T2": 938
     },
     "byRule": {
       "R1 filed ticker, corroborated": 1124,
       "typed mutual_fund: no stock ticker": 440,
-      "no exact match": 3204,
+      "no exact match": 3225,
       "R1 filed ETF symbol, every distinctive word in the listing": 147,
       "R6 filed ticker, uncorroborated": 277,
-      "typed private: no stock ticker": 396,
-      "typed municipal_bond: no stock ticker": 1864,
-      "R3 exact name, both lists agree": 23367,
+      "typed private: no stock ticker": 400,
+      "typed municipal_bond: no stock ticker": 1865,
+      "R3 exact name, both lists agree": 23370,
       "typed crypto: no stock ticker": 10,
       "R2 dictionary": 2785,
       "typed option: no stock ticker": 15,
       "R3 exact name + printed share class": 187,
       "ambiguous: name maps to several symbols": 294,
       "R4 exact name, one list only": 242,
-      "typed corporate_note: no stock ticker": 321,
+      "typed corporate_note: no stock ticker": 320,
       "R2 dictionary, class differs": 4,
       "typed preferred: no stock ticker": 243,
       "R1 refused: symbol names a non-stock listing": 1,
@@ -4792,6 +4792,322 @@
       ],
       "candidates": [],
       "slug": "bondi-pam"
+    },
+    "425f26e172e68add25cb7b87": {
+      "instrumentType": "private",
+      "issuerLabel": null,
+      "nameKey": "ARTHUR VENTURES GROWTH IV",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "typed private: no stock ticker",
+      "evidence": [
+        "private entity words"
+      ],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "b5f1722635146c8d1ac74cf4": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "AV VBA INVESTMENT 3 CLOUD BASED SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "77772f6c5e656c2bc9050501": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CERTIFID WIRE FRAUD SECURITY SOLUTION",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "d731d49ba429dde82d1b6a91": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "DOCUMO FAX DOCUMENT MGMT SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "15f7f6f8a34a089eeab15a87": {
+      "instrumentType": "private",
+      "issuerLabel": null,
+      "nameKey": "FOUNDANT PARENT NON PROFIT GRANT MGMT SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "typed private: no stock ticker",
+      "evidence": [
+        "private entity words"
+      ],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "9d4fb078bd41a34e496e6426": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "NUCLEUS SECURITY RISK MGMT SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "c8ed6b8ed55982da2e04a626": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "OFFICE PUZZLE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "2efd06b18a8859ed7a4ac3b4": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "PERRY WEATHER WEATHER SAFETY MGMT SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "56eefa5d7201b3e4612e25bf": {
+      "instrumentType": "private",
+      "issuerLabel": null,
+      "nameKey": "PSG RECAST PRODUCTIVITY SUITE FOR CONFIGURATION MANAGER",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "typed private: no stock ticker",
+      "evidence": [
+        "private entity words"
+      ],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "7f3ce0bf9072421920951221": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "THREATLOCKER APPLICATION STORAGE WHITELISTING SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "db41107ac4c9a5cf71682b63": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "VIRTUAL BENEFITS ADMINISTRATOR CLOUD BASED SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "c61593d048df755c7671bf97": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "AQUA PLATFORM",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "9d4696e564244d5a4db4e86a": {
+      "instrumentType": "private",
+      "issuerLabel": null,
+      "nameKey": "ARTHUR VENTURES V",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "typed private: no stock ticker",
+      "evidence": [
+        "private entity words"
+      ],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "907d65eb6a5cb543edcd71fb": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CIRCADIAN RISK",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "fd188191b43b315a718929dd": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CIVIC PLUS",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "8954c1ff91f24e0b99156227": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "HUDU TECHNOLOGIES",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "fac58e90bb19b9fd336b306b": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "NORTHTEQ",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "42bfdec270d5df5ca055935b": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "OFFICE PUZZLE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "388151e9b18655d88e1eac7c": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "OPTERRIX",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "33a99c003345a99ee886aa01": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "PAYROLL INTEGRATION EMPLOYEE BENEFITS RECORDKEEPER",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "0c699a76c0775e5c8537dd78": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "PEARLY",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "559fe7ed29e06857b5a2df83": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "PRAXIS CAMPUS MGMT SOFTWARE COMPREHENSIVE CAMPUS MGMT SOFTWARE FOR HIGHER EDUCATION INSTITUTIONS",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "e79cca63a9ab428f855c7e0f": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "RFX SOLUTIONS SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "93e740aceec707fb4d077f59": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "SENIOR SIGN SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "c13dfe7c40c6d46426d42a3a": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "SLICED HLTH REVENUE SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "04881abaa39dbf0ccb3798e7": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "STEPPINGBLOCK DATA ANALYTICS SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "0ba62584313cab51a27955c9": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ZIZZI ICHRA ADMINISTRATION",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "fd3be220e2f0ec807057842b": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ZUM RAILS PAYMENT SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
     },
     "66e8334cea409edba8eb4da8": {
       "instrumentType": "private",
@@ -39624,15 +39940,20 @@
       ],
       "slug": "trump-donald-j"
     },
-    "db246aead71eabfe37b0bdf4": {
+    "768bc365fc6d410480ed73d7": {
       "instrumentType": "common_stock",
       "issuerLabel": null,
-      "nameKey": "CROWDSTRIKE HIDGS",
-      "resolvedTicker": null,
-      "tier": null,
-      "rule": "no exact match",
-      "evidence": [],
-      "candidates": [],
+      "nameKey": "CROWDSTRIKE",
+      "resolvedTicker": "CRWD",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CROWDSTRIKE HLDGS INC\" = \"CrowdStrike Holdings, Inc. - Class A Common Stock\" (Nasdaq)",
+        "SEC: \"CrowdStrike Holdings, Inc.\" CIK 1535527"
+      ],
+      "candidates": [
+        "CRWD"
+      ],
       "slug": "trump-donald-j"
     },
     "724296262828e5e353cb9f5e": {
@@ -40744,15 +41065,20 @@
       ],
       "slug": "trump-donald-j"
     },
-    "2a34d5057950cdff0c756247": {
+    "c604272f73b4f595c1b38b13": {
       "instrumentType": "common_stock",
       "issuerLabel": null,
-      "nameKey": "SUNBELT RENTALS HIDGS",
-      "resolvedTicker": null,
-      "tier": null,
-      "rule": "no exact match",
-      "evidence": [],
-      "candidates": [],
+      "nameKey": "SUNBELT RENTALS",
+      "resolvedTicker": "SUNB",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"SUNBELT RENTALS HLDGS INC\" = \"Sunbelt Rentals Holdings, Inc. Common Stock\" (N)",
+        "SEC: \"Sunbelt Rentals Holdings, Inc.\" CIK 2083785"
+      ],
+      "candidates": [
+        "SUNB"
+      ],
       "slug": "trump-donald-j"
     },
     "203c38f8f1d66274cbe5aaef": {
@@ -41187,15 +41513,15 @@
       ],
       "slug": "trump-donald-j"
     },
-    "4766184b15637ba2010bba39": {
-      "instrumentType": "corporate_note",
-      "issuerLabel": "Corporate note, Alamo Tc Cmnty Cllg Dist Maint",
-      "nameKey": "ALAMO TC CMNTY CLLG DIST MAINT NT 8 E 5 00 DUE FEB 15 2028",
+    "388053ebdb5ce4d6eda055f8": {
+      "instrumentType": "municipal_bond",
+      "issuerLabel": "Municipal bond, Alamo TX Cmnty Cllg Dist Maint",
+      "nameKey": "ALAMO TX CMNTY CLLG DIST MAINT NT B E 5 00 DUE FEB 15 2028",
       "resolvedTicker": null,
       "tier": null,
-      "rule": "typed corporate_note: no stock ticker",
+      "rule": "typed municipal_bond: no stock ticker",
       "evidence": [
-        "note words or coupon + maturity"
+        "public issuer + state"
       ],
       "candidates": [],
       "slug": "trump-donald-j"
@@ -43565,15 +43891,20 @@
       ],
       "slug": "trump-donald-j"
     },
-    "bc86abc11f4f0e4893793fac": {
+    "bdae06d0a51a74e264a867f6": {
       "instrumentType": "common_stock",
       "issuerLabel": null,
-      "nameKey": "EXXONMOBIL HIDGS",
-      "resolvedTicker": null,
-      "tier": null,
-      "rule": "no exact match",
-      "evidence": [],
-      "candidates": [],
+      "nameKey": "EXXONMOBIL",
+      "resolvedTicker": "XOM",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"EXXONMOBIL HLDGS CORP\" = \"ExxonMobil Holdings Corporation Common Stock\" (N)",
+        "SEC: \"ExxonMobil Holdings Corp\" CIK 2115436"
+      ],
+      "candidates": [
+        "XOM"
+      ],
       "slug": "trump-donald-j"
     },
     "135e0e125c68d7e6eb8d8dd5": {
@@ -43732,23 +44063,23 @@
       ],
       "slug": "trump-donald-j"
     },
-    "112f94b86a416d88f202f92a": {
-      "instrumentType": "municipal_bond",
-      "issuerLabel": "Municipal bond, Houston Tic Util Sys",
-      "nameKey": "HOUSTON TIC UTIL SYS REV COMB 1ST LIEN RFDG SER A B E 4 00 DUE NOV 15 2036",
-      "resolvedTicker": null,
-      "tier": null,
-      "rule": "typed municipal_bond: no stock ticker",
-      "evidence": [
-        "muni markers + coupon/maturity"
-      ],
-      "candidates": [],
-      "slug": "trump-donald-j"
-    },
     "0a219caa59b5a8fe70ebdb4f": {
       "instrumentType": "municipal_bond",
       "issuerLabel": "Municipal bond, Houston TX Pub Impt",
       "nameKey": "HOUSTON TX PUB IMPT RFDG SER A B E 5 00 DUE MAR 1 2027",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "typed municipal_bond: no stock ticker",
+      "evidence": [
+        "public issuer + state"
+      ],
+      "candidates": [],
+      "slug": "trump-donald-j"
+    },
+    "5057fcb8c0534d612f227b47": {
+      "instrumentType": "municipal_bond",
+      "issuerLabel": "Municipal bond, Houston TX Util Sys",
+      "nameKey": "HOUSTON TX UTIL SYS REV COMB 1ST LIEN RFDG SER A B E 4 00 DUE NOV 15 2036",
       "resolvedTicker": null,
       "tier": null,
       "rule": "typed municipal_bond: no stock ticker",
@@ -44143,10 +44474,10 @@
       ],
       "slug": "trump-donald-j"
     },
-    "405437d1982f6c75d6723f6a": {
+    "0b4de2c06661ce6537da072f": {
       "instrumentType": "municipal_bond",
       "issuerLabel": "Municipal bond, Memphis TN Health Edl And Housing",
-      "nameKey": "MEMPHIS TN HLTH EDL HSG BRO MFHR BORDA TOWER VENSON CTR REV B E PTC 2 90 DUE JUL 1 2027",
+      "nameKey": "MEMPHIS TN HLTH EDL HSG BRD MFHR BORDA TOWER VENSON CTR REV B E PTC 2 90 DUE JUL 1 2027",
       "resolvedTicker": null,
       "tier": null,
       "rule": "typed municipal_bond: no stock ticker",

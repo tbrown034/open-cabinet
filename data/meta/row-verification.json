@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T16:41:09.575Z",
+  "generatedAt": "2026-11-27T17:02:28.027Z",
   "generatedBy": "scripts/build-row-verification.ts",
   "checkerVersion": "2026-09-06.1",
   "annualLane": {
@@ -8,10 +8,10 @@
     "rows": 21298
   },
   "summary": {
-    "rows": 35358,
+    "rows": 35386,
     "byState": {
-      "checked": 35115,
-      "human_verified": 207,
+      "checked": 35137,
+      "human_verified": 213,
       "deterministic_agree": 0,
       "two_models_agree": 36,
       "audit_only": 0,
@@ -23,7 +23,7 @@
       "0": 0,
       "1": 0,
       "2": 36,
-      "3": 35322
+      "3": 35350
     }
   },
   "rows": {
@@ -6338,6 +6338,566 @@
         "model2": "none",
         "session": "none",
         "audit": "confirm",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "425f26e172e68add25cb7b87": {
+      "id": "425f26e172e68add25cb7b87",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "b5f1722635146c8d1ac74cf4": {
+      "id": "b5f1722635146c8d1ac74cf4",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.9,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "77772f6c5e656c2bc9050501": {
+      "id": "77772f6c5e656c2bc9050501",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d731d49ba429dde82d1b6a91": {
+      "id": "d731d49ba429dde82d1b6a91",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "15f7f6f8a34a089eeab15a87": {
+      "id": "15f7f6f8a34a089eeab15a87",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "9d4fb078bd41a34e496e6426": {
+      "id": "9d4fb078bd41a34e496e6426",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "c8ed6b8ed55982da2e04a626": {
+      "id": "c8ed6b8ed55982da2e04a626",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "2efd06b18a8859ed7a4ac3b4": {
+      "id": "2efd06b18a8859ed7a4ac3b4",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "56eefa5d7201b3e4612e25bf": {
+      "id": "56eefa5d7201b3e4612e25bf",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "7f3ce0bf9072421920951221": {
+      "id": "7f3ce0bf9072421920951221",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "db41107ac4c9a5cf71682b63": {
+      "id": "db41107ac4c9a5cf71682b63",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "c61593d048df755c7671bf97": {
+      "id": "c61593d048df755c7671bf97",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "9d4696e564244d5a4db4e86a": {
+      "id": "9d4696e564244d5a4db4e86a",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "907d65eb6a5cb543edcd71fb": {
+      "id": "907d65eb6a5cb543edcd71fb",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "fd188191b43b315a718929dd": {
+      "id": "fd188191b43b315a718929dd",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "8954c1ff91f24e0b99156227": {
+      "id": "8954c1ff91f24e0b99156227",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "fac58e90bb19b9fd336b306b": {
+      "id": "fac58e90bb19b9fd336b306b",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "42bfdec270d5df5ca055935b": {
+      "id": "42bfdec270d5df5ca055935b",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "388151e9b18655d88e1eac7c": {
+      "id": "388151e9b18655d88e1eac7c",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "33a99c003345a99ee886aa01": {
+      "id": "33a99c003345a99ee886aa01",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "0c699a76c0775e5c8537dd78": {
+      "id": "0c699a76c0775e5c8537dd78",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "559fe7ed29e06857b5a2df83": {
+      "id": "559fe7ed29e06857b5a2df83",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "e79cca63a9ab428f855c7e0f": {
+      "id": "e79cca63a9ab428f855c7e0f",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "93e740aceec707fb4d077f59": {
+      "id": "93e740aceec707fb4d077f59",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "c13dfe7c40c6d46426d42a3a": {
+      "id": "c13dfe7c40c6d46426d42a3a",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "04881abaa39dbf0ccb3798e7": {
+      "id": "04881abaa39dbf0ccb3798e7",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "0ba62584313cab51a27955c9": {
+      "id": "0ba62584313cab51a27955c9",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "fd3be220e2f0ec807057842b": {
+      "id": "fd3be220e2f0ec807057842b",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
         "human": null,
         "implausible": [],
         "name": "agree"
@@ -52061,14 +52621,14 @@
         "name": "agree"
       }
     },
-    "db246aead71eabfe37b0bdf4": {
-      "id": "db246aead71eabfe37b0bdf4",
+    "768bc365fc6d410480ed73d7": {
+      "id": "768bc365fc6d410480ed73d7",
       "slug": "trump-donald-j",
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
       "score": 3,
-      "state": "checked",
-      "lane": "ocr",
-      "note": "An OCR program and an AI model each read this row and agreed.",
+      "state": "human_verified",
+      "lane": "human",
+      "note": "Checked by a person against the PDF on 2026-11-27.",
       "gates": {
         "read1Confidence": 0.85,
         "text": "none",
@@ -52076,7 +52636,7 @@
         "model2": "agree",
         "session": "none",
         "audit": "none",
-        "human": null,
+        "human": "corrected",
         "implausible": [],
         "name": "agree"
       }
@@ -53501,14 +54061,14 @@
         "name": "agree"
       }
     },
-    "2a34d5057950cdff0c756247": {
-      "id": "2a34d5057950cdff0c756247",
+    "c604272f73b4f595c1b38b13": {
+      "id": "c604272f73b4f595c1b38b13",
       "slug": "trump-donald-j",
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
       "score": 3,
-      "state": "checked",
-      "lane": "model2",
-      "note": "The PDF parser could not read this filing reliably, so two AI models from different companies read it and agreed.",
+      "state": "human_verified",
+      "lane": "human",
+      "note": "Checked by a person against the PDF on 2026-11-27.",
       "gates": {
         "read1Confidence": 0.85,
         "text": "none",
@@ -53516,7 +54076,7 @@
         "model2": "agree",
         "session": "none",
         "audit": "none",
-        "human": null,
+        "human": "corrected",
         "implausible": [],
         "name": "agree"
       }
@@ -54081,14 +54641,14 @@
         "name": "agree"
       }
     },
-    "4766184b15637ba2010bba39": {
-      "id": "4766184b15637ba2010bba39",
+    "388053ebdb5ce4d6eda055f8": {
+      "id": "388053ebdb5ce4d6eda055f8",
       "slug": "trump-donald-j",
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
       "score": 3,
-      "state": "checked",
-      "lane": "ocr",
-      "note": "An OCR program and an AI model each read this row and agreed.",
+      "state": "human_verified",
+      "lane": "human",
+      "note": "Checked by a person against the PDF on 2026-11-27.",
       "gates": {
         "read1Confidence": 0.9,
         "text": "none",
@@ -54096,7 +54656,7 @@
         "model2": "agree",
         "session": "none",
         "audit": "none",
-        "human": null,
+        "human": "corrected",
         "implausible": [],
         "name": "agree"
       }
@@ -57261,14 +57821,14 @@
         "name": "agree"
       }
     },
-    "bc86abc11f4f0e4893793fac": {
-      "id": "bc86abc11f4f0e4893793fac",
+    "bdae06d0a51a74e264a867f6": {
+      "id": "bdae06d0a51a74e264a867f6",
       "slug": "trump-donald-j",
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
       "score": 3,
-      "state": "checked",
-      "lane": "ocr",
-      "note": "An OCR program and an AI model each read this row and agreed.",
+      "state": "human_verified",
+      "lane": "human",
+      "note": "Checked by a person against the PDF on 2026-11-27.",
       "gates": {
         "read1Confidence": 0.85,
         "text": "none",
@@ -57276,7 +57836,7 @@
         "model2": "agree",
         "session": "none",
         "audit": "none",
-        "human": null,
+        "human": "corrected",
         "implausible": [],
         "name": "agree"
       }
@@ -57481,26 +58041,6 @@
         "name": "agree"
       }
     },
-    "112f94b86a416d88f202f92a": {
-      "id": "112f94b86a416d88f202f92a",
-      "slug": "trump-donald-j",
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
-      "score": 3,
-      "state": "checked",
-      "lane": "model2",
-      "note": "The PDF parser could not read this filing reliably, so two AI models from different companies read it and agreed.",
-      "gates": {
-        "read1Confidence": 0.9,
-        "text": "none",
-        "ocr": "unread",
-        "model2": "agree",
-        "session": "none",
-        "audit": "none",
-        "human": null,
-        "implausible": [],
-        "name": "agree"
-      }
-    },
     "0a219caa59b5a8fe70ebdb4f": {
       "id": "0a219caa59b5a8fe70ebdb4f",
       "slug": "trump-donald-j",
@@ -57517,6 +58057,26 @@
         "session": "none",
         "audit": "none",
         "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "5057fcb8c0534d612f227b47": {
+      "id": "5057fcb8c0534d612f227b47",
+      "slug": "trump-donald-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
+      "score": 3,
+      "state": "human_verified",
+      "lane": "human",
+      "note": "Checked by a person against the PDF on 2026-11-27.",
+      "gates": {
+        "read1Confidence": 0.9,
+        "text": "none",
+        "ocr": "unread",
+        "model2": "agree",
+        "session": "none",
+        "audit": "none",
+        "human": "corrected",
         "implausible": [],
         "name": "agree"
       }
@@ -58021,14 +58581,14 @@
         "name": "agree"
       }
     },
-    "405437d1982f6c75d6723f6a": {
-      "id": "405437d1982f6c75d6723f6a",
+    "0b4de2c06661ce6537da072f": {
+      "id": "0b4de2c06661ce6537da072f",
       "slug": "trump-donald-j",
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
       "score": 3,
-      "state": "checked",
-      "lane": "model2",
-      "note": "The PDF parser could not read this filing reliably, so two AI models from different companies read it and agreed.",
+      "state": "human_verified",
+      "lane": "human",
+      "note": "Checked by a person against the PDF on 2026-11-27.",
       "gates": {
         "read1Confidence": 0.9,
         "text": "none",
@@ -58036,7 +58596,7 @@
         "model2": "agree",
         "session": "none",
         "audit": "none",
-        "human": null,
+        "human": "corrected",
         "implausible": [],
         "name": "agree"
       }
