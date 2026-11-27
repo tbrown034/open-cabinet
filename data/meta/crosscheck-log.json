@@ -1,7 +1,7 @@
 {
   "version": 1,
   "checkerVersion": "2026-09-06.1",
-  "generatedAt": "2026-11-23T15:29:14.152Z",
+  "generatedAt": "2026-11-27T16:40:30.826Z",
   "entries": [
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/EC797C6A3CC5ABA085258DD4002D9D81/$FILE/Bryan-Bedford-02.27.2026-278T.pdf",
@@ -338,6 +338,33 @@
       "state": "checked_tuple_agreement",
       "rowsCompared": 2,
       "parseRecord": "current"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "slug": "burgum-douglas-j",
+      "filingDate": "2026-11-26",
+      "pdfFile": "Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "pdfSha256": "2477645d51a7622ada2a875c2f2991acdfa145f74e67f6de738996a35db9a68a",
+      "candidateSha256": "524056ad27ccf7ea7425ff99d32311fc77249d65323d7e5f17dc78be42241e33",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 2,
+      "publishedRows": 2,
+      "parseRecord": "current",
+      "checkedAt": "2026-11-27T16:40:30.821Z",
+      "problems": [
+        "date flag: 2025-04-18 is more than 400 days before the posting date 2026-11-26: \"Arthur Ventures V - Pearly Holdings, Inc (dental collection software)\"",
+        "date flag: 2025-04-18 is more than 400 days before the posting date 2026-11-26: \"Arthur Venture V, LP - Pearly Holdings, Inc (dental collection software)\""
+      ]
     },
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B215A2D9D7B0CC0E85258E4A002D8CC2/$FILE/Douglas-J-Burgum-05.12.2026-278T.pdf",

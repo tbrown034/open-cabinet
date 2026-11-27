@@ -1,0 +1,35 @@
+{
+  "key": "19ffbb5d025ff90f",
+  "pdfSha256": "2477645d51a7622ada2a875c2f2991acdfa145f74e67f6de738996a35db9a68a",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-11-27T16:37:56.532Z",
+  "transactions": [
+    {
+      "description": "Arthur Ventures V - Pearly Holdings, Inc (dental collection software)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-04-18",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "confidence": 0.95
+    },
+    {
+      "description": "Arthur Venture V, LP - Pearly Holdings, Inc (dental collection software)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-04-18",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "confidence": 0.95
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 7182,
+    "outputTokens": 190,
+    "estimatedCostUsd": 0.0244
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "exportedAt": "2026-11-23T15:38:07.282Z",
+  "exportedAt": "2026-11-27T16:41:11.843Z",
   "extractionNote": "Rows are extracted from OGE filings by automated parsing (Claude PDF reading, PDF-parser and OCR cross-checks) and reviewed by a mix of software and human checks; the status on each row says which. A row is marked Checked when two independent reads of the filing agree on it and no check that ran disagrees. A page-image check also ran on filings through September 2026 and has been retired; the rows it covered keep their recorded status. Open the source PDF to confirm any row, and tell us if something is wrong. How rows are checked: https://open-cabinet.org/methodology#verification. Report an error: https://open-cabinet.org/about#feedback.",
   "officialCount": 40,
-  "transactionCount": 35353,
+  "transactionCount": 35355,
   "underReviewCount": 0,
   "historicalCount": 3,
   "officials": [
@@ -5691,10 +5691,10 @@
       "confirmedDate": "2025-01-30",
       "departedDate": null,
       "formerOfficial": false,
-      "transactionCount": 153,
+      "transactionCount": 155,
       "underReviewCount": 0,
       "historicalCount": 0,
-      "mostRecentFilingDate": "2026-08-05",
+      "mostRecentFilingDate": "2026-11-26",
       "transactions": [
         {
           "description": "Arthur Ventures Growth IV, LP - Nucleus Security, Inc.",
@@ -6574,6 +6574,48 @@
           "verificationScore": 3,
           "verificationState": "checked",
           "instrumentType": "mutual_fund",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Arthur Venture V, LP - Pearly Holdings, Inc (dental collection software)",
+          "ticker": null,
+          "type": "Purchase",
+          "date": "2025-04-18",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": true,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "43394b4c23830238d89ac1b1",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "private",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Arthur Ventures V - Pearly Holdings, Inc (dental collection software)",
+          "ticker": null,
+          "type": "Purchase",
+          "date": "2025-04-18",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": true,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "59ae3f9343209d9368faa38a",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "private",
           "issuerLabel": null,
           "resolvedTicker": null,
           "resolutionTier": null

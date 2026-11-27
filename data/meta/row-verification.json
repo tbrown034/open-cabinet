@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-23T15:38:05.069Z",
+  "generatedAt": "2026-11-27T16:41:09.575Z",
   "generatedBy": "scripts/build-row-verification.ts",
   "checkerVersion": "2026-09-06.1",
   "annualLane": {
@@ -8,9 +8,9 @@
     "rows": 21298
   },
   "summary": {
-    "rows": 35356,
+    "rows": 35358,
     "byState": {
-      "checked": 35113,
+      "checked": 35115,
       "human_verified": 207,
       "deterministic_agree": 0,
       "two_models_agree": 36,
@@ -23,7 +23,7 @@
       "0": 0,
       "1": 0,
       "2": 36,
-      "3": 35320
+      "3": 35322
     }
   },
   "rows": {
@@ -7318,6 +7318,46 @@
         "model2": "none",
         "session": "none",
         "audit": "confirm",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "43394b4c23830238d89ac1b1": {
+      "id": "43394b4c23830238d89ac1b1",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "59ae3f9343209d9368faa38a": {
+      "id": "59ae3f9343209d9368faa38a",
+      "slug": "burgum-douglas-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
         "human": null,
         "implausible": [],
         "name": "agree"

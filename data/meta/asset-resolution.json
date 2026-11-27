@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-23T15:38:06.236Z",
+  "generatedAt": "2026-11-27T16:41:10.826Z",
   "generatedBy": "scripts/build-asset-resolution.ts",
   "sources": {
     "nasdaqlisted.txt": {
@@ -17,12 +17,12 @@
     }
   },
   "summary": {
-    "rows": 35356,
+    "rows": 35358,
     "byType": {
       "common_stock": 31177,
       "mutual_fund": 440,
       "etf": 878,
-      "private": 394,
+      "private": 396,
       "municipal_bond": 1864,
       "crypto": 10,
       "option": 15,
@@ -32,7 +32,7 @@
     },
     "byTier": {
       "T1": 27610,
-      "n/a": 3301,
+      "n/a": 3303,
       "none": 3507,
       "T2": 938
     },
@@ -42,7 +42,7 @@
       "no exact match": 3204,
       "R1 filed ETF symbol, every distinctive word in the listing": 147,
       "R6 filed ticker, uncorroborated": 277,
-      "typed private: no stock ticker": 394,
+      "typed private: no stock ticker": 396,
       "typed municipal_bond: no stock ticker": 1864,
       "R3 exact name, both lists agree": 23367,
       "typed crypto: no stock ticker": 10,
@@ -5438,6 +5438,32 @@
       "rule": "typed mutual_fund: no stock ticker",
       "evidence": [
         "fund words or five-letter X symbol"
+      ],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "43394b4c23830238d89ac1b1": {
+      "instrumentType": "private",
+      "issuerLabel": null,
+      "nameKey": "ARTHUR VENTURE V PEARLY DENTAL COLLECTION SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "typed private: no stock ticker",
+      "evidence": [
+        "private entity words"
+      ],
+      "candidates": [],
+      "slug": "burgum-douglas-j"
+    },
+    "59ae3f9343209d9368faa38a": {
+      "instrumentType": "private",
+      "issuerLabel": null,
+      "nameKey": "ARTHUR VENTURES V PEARLY DENTAL COLLECTION SOFTWARE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "typed private: no stock ticker",
+      "evidence": [
+        "private entity words"
       ],
       "candidates": [],
       "slug": "burgum-douglas-j"

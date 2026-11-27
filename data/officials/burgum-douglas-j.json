@@ -5,7 +5,7 @@
   "agency": "Department of the Interior",
   "level": "Cabinet",
   "filingType": "278-T Periodic Transaction Report",
-  "mostRecentFilingDate": "2026-08-05",
+  "mostRecentFilingDate": "2026-11-26",
   "transactions": [
     {
       "description": "Arthur Ventures Growth IV, LP - Nucleus Security, Inc.",
@@ -545,6 +545,34 @@
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/4570FD57E16F594E85258CC8002C7DA3/$FILE/Douglas-J-Burgum-06.12.2025-278T.pdf",
       "sourceRow": 3,
       "sourcePage": 2
+    },
+    {
+      "description": "Arthur Venture V, LP - Pearly Holdings, Inc (dental collection software)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-04-18",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Arthur Ventures V - Pearly Holdings, Inc (dental collection software)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-04-18",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
     },
     {
       "description": "Columbia Dividend Income Fund Institutional 2 Class Shares",
@@ -1696,6 +1724,11 @@
   "party": "R",
   "sourceFilings": [
     {
+      "date": "2026-11-26",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "label": "Douglas-J-Burgum-08.31.2026-278T"
+    },
+    {
       "date": "2026-08-05",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B215A2D9D7B0CC0E85258E4A002D8CC2/$FILE/Douglas-J-Burgum-05.12.2026-278T.pdf",
       "label": "Douglas-J-Burgum-05.12.2026-278T"
@@ -1726,6 +1759,37 @@
       "label": "278-T"
     }
   ],
-  "lastIngestedDate": "2026-08-05",
-  "lastIngestedNewCount": 6
+  "lastIngestedDate": "2026-11-27",
+  "lastIngestedNewCount": 2,
+  "lastIngestedTrades": [
+    {
+      "description": "Arthur Venture V, LP - Pearly Holdings, Inc (dental collection software)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-04-18",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Arthur Ventures V - Pearly Holdings, Inc (dental collection software)",
+      "ticker": null,
+      "type": "Purchase",
+      "date": "2025-04-18",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": true,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    }
+  ],
+  "summaryStaleSince": "2026-11-27"
 }
