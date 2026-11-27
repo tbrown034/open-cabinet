@@ -4,6 +4,7 @@ import {
   ERROR_REPEAT_DAYS,
   renderHealthLine,
   holdForSameDayRetry,
+  hasUnannouncedFilings,
   shouldEmailPipelineError,
   type HealthInput,
 } from "./health-line";
@@ -35,6 +36,13 @@ describe("when a pipeline failure is worth an email", () => {
     expect(d.reason).toMatch(/text changed/);
   });
 
+  it("treats a changed page offset as the same error", () => {
+    // Nov. 24 and Nov. 26, 2026: start=16893, then start=16902, both emailed.
+    const lag = (n: number) => `OGE API returned an empty page before all records were fetched (start=${n})`;
+    const d = shouldEmailPipelineError(lag(16902), { error: lag(16893), at: daysAgo(2) }, NOW);
+    expect(d.send).toBe(false);
+  });
+
   it("emails again after three days of the same error", () => {
     expect(shouldEmailPipelineError("same", { error: "same", at: daysAgo(ERROR_REPEAT_DAYS - 1) }, NOW).send).toBe(false);
     const d = shouldEmailPipelineError("same", { error: "same", at: daysAgo(ERROR_REPEAT_DAYS) }, NOW);
@@ -44,6 +52,30 @@ describe("when a pipeline failure is worth an email", () => {
 
   it("emails rather than swallows when the last timestamp is unreadable", () => {
     expect(shouldEmailPipelineError("same", { error: "same", at: "not a date" }, NOW).send).toBe(true);
+  });
+});
+
+describe("announcing un-ingested filings once", () => {
+  it("emails when a filing appears that the last run had not seen", () => {
+    expect(hasUnannouncedFilings(["a", "b"], ["a"])).toBe(true);
+  });
+
+  it("stays quiet while the same list waits to be ingested", () => {
+    expect(hasUnannouncedFilings(["a", "b"], ["a", "b"])).toBe(false);
+    expect(hasUnannouncedFilings(["a"], ["a", "b"])).toBe(false);
+  });
+
+  it("emails when no earlier run recorded a list, and never for an empty one", () => {
+    expect(hasUnannouncedFilings(["a"], null)).toBe(true);
+    expect(hasUnannouncedFilings([], null)).toBe(false);
+  });
+
+  it("puts the standing count in the Sunday line", () => {
+    const { summary } = renderHealthLine({
+      now: NOW, runsAttempted: 14, runsSucceeded: 14, publishedThisWeek: [], held: [],
+      subscribers: { active: 1, pending: 0 }, spend: emptyLedger(), filingsWaiting: 8,
+    });
+    expect(summary).toMatch(/Waiting to ingest: 8 filings/);
   });
 });
 

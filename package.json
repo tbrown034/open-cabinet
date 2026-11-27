@@ -20,6 +20,7 @@
     "test:data": "tsx scripts/check-data-regressions.ts",
     "parse-pdf": "tsx scripts/parse-pdf.ts",
     "ingest-filings": "tsx scripts/ingest-new-filings.ts",
+    "weekly": "bash scripts/weekly-run.sh",
     "check-news": "tsx scripts/check-news.ts",
     "repermission": "tsx scripts/repermission-alerts.ts",
     "backfill-notified": "tsx scripts/backfill-notified.ts",

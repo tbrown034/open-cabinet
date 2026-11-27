@@ -284,7 +284,20 @@ async function ingestForOfficial(
   const heldFilings = heldForAPerson;
   for (const filing of newPdfs) {
     const { pdfPath, sha256 } = await fetchFiling(slug, filing);
-    const rows = await readFiling(pdfPath, sha256, filing.pdfUrl);
+    let rows;
+    try {
+      rows = await readFiling(pdfPath, sha256, filing.pdfUrl);
+    } catch (err) {
+      // A read the validator rejects (Nov. 27, 2026: Burgum's second
+      // 08.31.2026 report prints no amount on row 19) used to throw here
+      // and take the official's other new filings down with it. It is one
+      // filing's problem: hold that filing for a person and go on. It is
+      // not merged or recorded as a source, so the next run reads it again.
+      const reason = (err as Error).message.replace(/\s+/g, " ").slice(0, 300);
+      console.warn(`  [${slug}] read rejected, held for a person: ${reason}`);
+      heldFilings.push(`${slug}: ${path.basename(pdfPath)} (read rejected: ${reason})`);
+      continue;
+    }
     let gate;
     try {
       gate = await checkFiling(slug, official.name, filing, pdfPath, sha256, rows);

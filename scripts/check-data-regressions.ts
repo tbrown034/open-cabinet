@@ -1,4 +1,4 @@
-import { readFile } from "fs/promises";
+import { readFile, writeFile } from "fs/promises";
 import path from "path";
 
 interface ParsedTransactionsFile {
@@ -36,7 +36,42 @@ function assertEqual(actual: number, expected: number, label: string): void {
   console.log(`PASS ${label}: ${actual.toLocaleString()}`);
 }
 
+/**
+ * The five totals that move with every ingest live in
+ * data/meta/regression-baseline.json, not in this file, so an unattended
+ * run can advance them without editing code. `--rebaseline` writes the
+ * current totals, and refuses when any total would go down: an ingest
+ * only adds rows, so a smaller number is a regression, not a new baseline.
+ * The file's diff in the pull request is the row count a person approves.
+ */
+const BASELINE_PATH = "data/meta/regression-baseline.json";
+const BASELINE_KEYS = ["trumpTotal", "trump278T", "counted", "preserved", "rows278T"] as const;
+type Baseline = Record<(typeof BASELINE_KEYS)[number], number>;
+const REBASELINE = process.argv.includes("--rebaseline");
+
 async function main() {
+  const pinned = await readJson<Baseline>(BASELINE_PATH);
+  if (REBASELINE) {
+    const trumpNow = await readJson<OfficialData>("data/officials/trump-donald-j.json");
+    const full = await readJson<{ transactionCount: number; officials: OfficialData[] }>("public/data/full-dataset.json");
+    const is278T = (tx: { sourceKind?: string }) => tx.sourceKind === undefined;
+    const now: Baseline = {
+      trumpTotal: trumpNow.transactions.length,
+      trump278T: trumpNow.transactions.filter(is278T).length,
+      counted: full.transactionCount,
+      preserved: full.officials.reduce((n, o) => n + o.transactions.length, 0),
+      rows278T: full.officials.reduce((n, o) => n + o.transactions.filter(is278T).length, 0),
+    };
+    for (const key of BASELINE_KEYS) {
+      if (now[key] < pinned[key]) {
+        throw new Error(`Refusing to rebaseline: ${key} would fall from ${pinned[key].toLocaleString()} to ${now[key].toLocaleString()}. Rows were lost.`);
+      }
+      console.log(`${key}: ${pinned[key].toLocaleString()} -> ${now[key].toLocaleString()} (+${now[key] - pinned[key]})`);
+    }
+    await writeFile(path.join(process.cwd(), BASELINE_PATH), JSON.stringify(now, null, 2) + "\n");
+    Object.assign(pinned, now);
+  }
+
   const trump = await readJson<OfficialData>("data/officials/trump-donald-j.json");
   const may8Part2 = await readJson<ParsedTransactionsFile>(
     "data/pdfs/Trump, Donald J.-05.08.2026-278T(2).text-parsed.json"
@@ -60,10 +95,10 @@ async function main() {
   // Oct 28: Sept 17 filing adds 517 August transactions. IBM printed row
   // 64 is corrected to Aug 3 by Trevor's source-image ruling, retained
   // separately from the original model cache.
-  assertEqual(trump.transactions.length, 32479, "Trump aggregate profile transaction count");
+  assertEqual(trump.transactions.length, pinned.trumpTotal, "Trump aggregate profile transaction count");
   assertEqual(
     trump.transactions.filter((tx) => (tx as { sourceKind?: string }).sourceKind === undefined).length,
-    11364,
+    pinned.trump278T,
     "Trump 278-T transaction count"
   );
   // Aug 22, 2026 ingest: Trump 08.12.2026 filing (+1,051, rows 1-1051 visually
@@ -79,9 +114,9 @@ async function main() {
   // Sonderling 8; Turner 7; McMahon 6; Dixon 4; Bedford 2; Duffy 1): 33,964.
   // Oct 28: Kupor three filings + Kratsios one add 17; Trump adds 517.
   // Approved annual review: 46 clear additions and the printed-year AVUV row.
-  assertEqual(fullDataset.transactionCount, 35353, "Full dataset counted transaction count");
+  assertEqual(fullDataset.transactionCount, pinned.counted, "Full dataset counted transaction count");
   assertEqual(fullDataset.historicalCount, 3, "Full dataset historical transaction count");
-  assertEqual(fullDataset.officials.reduce((n, o) => n + o.transactions.length, 0), 35356, "Full dataset preserved rows");
+  assertEqual(fullDataset.officials.reduce((n, o) => n + o.transactions.length, 0), pinned.preserved, "Full dataset preserved rows");
   assertEqual(
     fullDataset.officials.reduce(
       (n, o) => n + o.transactions.filter((tx) => (tx as { sourceKind?: string }).sourceKind === undefined).length,
@@ -89,7 +124,7 @@ async function main() {
     ),
     // Sep 13: Molinaro's three termination-report rows, parsed by the
     // 278-T pipeline in April, are termination-278e rows now: 11,555 -> 12,713.
-    14058,
+    pinned.rows278T,
     "Full dataset 278-T rows"
   );
 
@@ -99,7 +134,7 @@ async function main() {
   }
   assertEqual(
     exportedTrump.transactions.length,
-    32479,
+    pinned.trumpTotal,
     "Full dataset Trump aggregate transaction count"
   );
 

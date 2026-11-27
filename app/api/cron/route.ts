@@ -48,6 +48,7 @@ import { readSpendLedger } from "@/lib/spend-ledger";
 import {
   renderHealthLine,
   holdForSameDayRetry,
+  hasUnannouncedFilings,
   shouldEmailPipelineError,
   type HealthInput,
   type LastErrorEmail,
@@ -95,6 +96,7 @@ async function maybeSendHealthLine(
   db: ReturnType<typeof getDb>,
   runId: number,
   digestWaiting: number | null,
+  filingsWaiting: number | null = null,
   now: Date = new Date()
 ): Promise<boolean> {
   if (now.getUTCDay() !== 0 || retrySlotPending(now)) return false;
@@ -142,6 +144,7 @@ async function maybeSendHealthLine(
     },
     spend: readSpendLedger(),
     digestWaiting,
+    filingsWaiting,
   };
 
   const { headline, summary } = renderHealthLine(input);
@@ -247,6 +250,9 @@ export async function GET(request: NextRequest) {
       .where(and(eq(pipelineRuns.status, "completed"), ne(pipelineRuns.id, run.id)))
       .orderBy(desc(pipelineRuns.id))
       .limit(1);
+    const previousNewUrls =
+      (previousRun?.tokenUsage as { newFilingUrls?: string[] } | null)?.newFilingUrls ?? null;
+    const newFilingUrls = newFilings.map((f) => f.pdfUrl).sort();
     const previousTargets =
       (previousRun?.tokenUsage as { target278TFilings?: number } | null)?.target278TFilings ?? null;
     const indexIncomplete = indexLooksIncomplete(targetFilings.length, previousTargets);
@@ -279,6 +285,8 @@ export async function GET(request: NextRequest) {
           missingSourceListings: indexIncomplete ? null : sourceChanges.missing.length,
           indexIncomplete,
           previousTarget278TFilings: previousTargets,
+          // What the next run compares against, so a filing is announced once.
+          newFilingUrls,
         },
       })
       .where(eq(pipelineRuns.id, run.id));
@@ -316,7 +324,9 @@ export async function GET(request: NextRequest) {
     // for as long as a digest sat unsent. New filings and a missing source
     // listing are events; a waiting digest is a standing state, and the
     // Sunday line is where a standing state belongs.
-    if (!silent && (newFilings.length > 0 || sourceNote)) {
+    // A filing stays "new" until it is ingested and deployed, so the same
+    // list used to email twice a day; hasUnannouncedFilings sends it once.
+    if (!silent && (hasUnannouncedFilings(newFilingUrls, previousNewUrls) || sourceNote)) {
       await notify({
         type: "new_filings",
         headline:
@@ -347,7 +357,7 @@ export async function GET(request: NextRequest) {
     // as failed and email an OGE failure that never happened.
     let healthSent = false;
     try {
-      if (!silent) healthSent = await maybeSendHealthLine(db, run.id, digestOfficialsWaiting);
+      if (!silent) healthSent = await maybeSendHealthLine(db, run.id, digestOfficialsWaiting, newFilings.length);
     } catch (e) {
       console.warn("[cron] weekly health line failed:", (e as Error).message);
     }

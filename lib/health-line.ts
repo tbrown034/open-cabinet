@@ -30,6 +30,33 @@ export interface LastErrorEmail {
 }
 
 /**
+ * The part of an error that says what kind of failure it is. Page
+ * offsets, record counts and durations change on every run ("start=16893"
+ * one day, "start=16902" two days later), and comparing the full text
+ * made the same failure look new each time: Nov. 24 and Nov. 26, 2026
+ * both emailed "because the error text changed."
+ */
+export function errorFingerprint(error: string): string {
+  return error.replace(/\d+(\.\d+)?/g, "#");
+}
+
+/**
+ * Whether a run's list of un-ingested filings is worth an email.
+ *
+ * The monitor compares OGE's index with the deployed data, so a filing
+ * stays "new" until someone ingests and deploys it. From Nov. 22 to
+ * Nov. 27, 2026 the same six, then eight, filings were announced twice a
+ * day. A filing is news once: email only when this run found a filing the
+ * last completed run had not. The Sunday line carries the standing count.
+ */
+export function hasUnannouncedFilings(current: string[], previous: string[] | null | undefined): boolean {
+  if (current.length === 0) return false;
+  if (!previous) return true;
+  const seen = new Set(previous);
+  return current.some((url) => !seen.has(url));
+}
+
+/**
  * Whether to email about a pipeline failure.
  *
  * The first failure always emails. After that, only a changed error text
@@ -43,7 +70,7 @@ export function shouldEmailPipelineError(
   now: Date = new Date()
 ): { send: boolean; reason: string } {
   if (!last) return { send: true, reason: "first failure since the last successful report" };
-  if (last.error !== error) return { send: true, reason: "the error text changed" };
+  if (errorFingerprint(last.error) !== errorFingerprint(error)) return { send: true, reason: "the error text changed" };
   const elapsed = now.getTime() - new Date(last.at).getTime();
   if (!Number.isFinite(elapsed)) return { send: true, reason: "the last error email has no readable timestamp" };
   if (elapsed >= ERROR_REPEAT_DAYS * DAY_MS) {
@@ -106,6 +133,12 @@ export interface HealthInput {
    * standing state, so it belongs in a weekly line instead.
    */
   digestWaiting?: number | null;
+  /**
+   * Filings OGE has posted that the site has not ingested, or null when
+   * the check failed this run. A standing count: the daily email fires
+   * only when the list grows.
+   */
+  filingsWaiting?: number | null;
 }
 
 /** Whole days between an ISO timestamp and now, floored at 0. */
@@ -125,7 +158,7 @@ function plural(n: number, one: string, many = `${one}s`): string {
  * because its arrival is the signal.
  */
 export function renderHealthLine(input: HealthInput): { headline: string; summary: string } {
-  const { now, runsAttempted, runsSucceeded, publishedThisWeek, held, subscribers, spend, digestWaiting } = input;
+  const { now, runsAttempted, runsSucceeded, publishedThisWeek, held, subscribers, spend, digestWaiting, filingsWaiting } = input;
   const failed = Math.max(0, runsAttempted - runsSucceeded);
   const trades = publishedThisWeek.reduce((n, e) => n + e.trades, 0);
 
@@ -164,6 +197,10 @@ export function renderHealthLine(input: HealthInput): { headline: string; summar
           })
           .join("\n")}`
   );
+
+  if (typeof filingsWaiting === "number" && filingsWaiting > 0) {
+    lines.push(`Waiting to ingest: ${plural(filingsWaiting, "filing")} posted by OGE and not yet on the site.`);
+  }
 
   lines.push(`Subscribers: ${subscribers.active} confirmed, ${subscribers.pending} pending confirmation.`);
 
