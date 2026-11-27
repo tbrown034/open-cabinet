@@ -96,7 +96,10 @@ function isoDate(mmddyyyy: string): string {
 /** Token both lanes use when a filing states no value for a row. */
 export const UNKNOWN_AMOUNT_TOKEN = "unknown";
 
+const BLANK_AMOUNT = "(blank amount cell)";
+
 function normalizeAmount(raw: string): string {
+  if (raw === BLANK_AMOUNT) return UNKNOWN_AMOUNT_TOKEN;
   // The filing's own phrase for "no value stated". The AI lane stores these
   // rows as amount null; both sides compare as the same token.
   if (/not\s+readily\s+ascertainable/i.test(raw)) return UNKNOWN_AMOUNT_TOKEN;
@@ -219,6 +222,15 @@ export function parseTextLayer(text: string): Extraction {
         }
         if (high) amountRaw = `${low[1]}-${high}`;
       }
+    }
+    // A numbered row with a type, a date and a Yes/No but no dollar figure
+    // anywhere is a row whose amount cell is empty (Burgum 08.31.2026(1),
+    // row 19), not a non-row. Skipping it made this lane count 27 rows
+    // where the filing numbers 28. It compares as "unknown", the same token
+    // the AI lane's null amount uses.
+    if (!amountRaw && type && date && !blockText.includes("$") &&
+      /\b(Yes|No)\b/.test(blockText.slice(blockText.indexOf(date[1]) + date[1].length))) {
+      amountRaw = BLANK_AMOUNT;
     }
     if (!type || !date || !amountRaw) continue; // not a transaction row
     // The Yes/No notification column sits between the date and the amount.

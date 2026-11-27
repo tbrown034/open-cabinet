@@ -62,6 +62,9 @@ import {
 } from "./spend-ledger";
 import type { TargetFiling } from "./oge-filings";
 
+/** The note a row carries when the filing prints nothing in its amount cell. */
+export const BLANK_AMOUNT_NOTE = "no amount printed";
+
 export type { ParsedTransaction };
 
 export const PDF_DIR = path.resolve("data/pdfs");
@@ -305,6 +308,17 @@ export async function parseUnitWithRetry(
         // Enum and shape gate before anything is cached or merged.
         let rows: ReturnType<typeof assertParsedRows>;
         try {
+          // A filing can leave the amount cell empty (Burgum 08.31.2026(1),
+          // printed row 19). The model returns amount null with no note, and
+          // the validator rightly refuses a null amount with no wording. On
+          // Nov. 27, 2026 Trevor ruled such a row is published with this
+          // note. The other lanes still have to read the cell as empty too,
+          // so a value the model merely failed to read is caught there.
+          for (const row of result.transactions as Array<{ amount?: unknown; amountNote?: unknown }>) {
+            if (row && row.amount === null && (typeof row.amountNote !== "string" || row.amountNote.trim() === "")) {
+              row.amountNote = BLANK_AMOUNT_NOTE;
+            }
+          }
           rows = assertParsedRows(result.transactions, path.basename(unit.path));
         } catch (err) {
           if (err instanceof ParsedRowsInvalidError) {
