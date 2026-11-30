@@ -71,6 +71,11 @@ function main() {
       pr = openAutoPr(JSON.parse(run("gh", ["pr", "list", "--state", "open", "--limit", "100", "--json", "number,url,headRefName,isCrossRepository"]).out));
     }
     base = process.env.SAME_DAY_BASE || "origin/main";
+    // Checking out a main without this job would delete the job.
+    if (run("git", ["cat-file", "-e", `${base}:scripts/same-day-ingest.mjs`], { allowFail: true }).status !== 0) {
+      console.log(`${base} does not have this job yet; waiting for its pull request to be merged`);
+      return 0;
+    }
     git("checkout", "--quiet", "--force", "--detach", pr ? `origin/${pr.headRefName}` : base);
     if (pr) git("merge", "--quiet", "--no-edit", base);
     run("pnpm", ["install", "--frozen-lockfile", "--silent"]);
