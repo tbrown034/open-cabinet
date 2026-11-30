@@ -549,7 +549,7 @@
       "sourcePage": 3
     }
   ],
-  "summary": "Hegseth reported 29 sales estimated at $428K between February 7, 2025 and April 1, 2025, with no purchases on record. Assets sold included WMT, TMO, PEP, PNC and MSFT. None of the transactions were flagged as filed late.",
+  "summary": "Hegseth reported 29 transactions on 278-T periodic transaction reports, dated from Feb. 7, 2025 to April 1, 2025: 29 sales (estimated $428K). None were flagged as filed late. Another 17 were read from annual reports: 17 purchases (estimated $2.3M). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-01-24",
   "party": "R",
   "sourceFilings": [
@@ -566,5 +566,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-10-29"
+  "summarySource": "template",
+  "summaryFactSha256": "9c5392823d3c8dfd8b13f832ce99d0171737bd78336c908fd4f53a6965275791"
 }

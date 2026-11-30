@@ -1944,7 +1944,7 @@
       "sourcePage": 3
     }
   ],
-  "summary": "Phelan reported 97 sales (estimated at $176.8M) and 79 purchases (estimated at $35.1M) across 176 transactions between March 24, 2025 and April 20, 2026, an estimated $211.9M in total volume. 20 of the 176 transactions, or 11 percent, were flagged as filed late.",
+  "summary": "Phelan reported 176 transactions on 278-T periodic transaction reports, dated from March 24, 2025 to April 20, 2026: 97 sales (estimated $176.8M) and 79 purchases (estimated $35.1M). 20 of the 176 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-03-24",
   "departedDate": "2026-04-22",
   "party": "R",
@@ -2016,5 +2016,7 @@
     }
   ],
   "lastIngestedDate": "2026-06-09",
-  "lastIngestedNewCount": 105
+  "lastIngestedNewCount": 105,
+  "summarySource": "template",
+  "summaryFactSha256": "4e367ce36a1d26e3c517758927df905dd91d26f7eb8b567945a0aa4b713749ce"
 }

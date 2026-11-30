@@ -1171,7 +1171,7 @@
       "sourcePage": 3
     }
   ],
-  "summary": "53 sales and 59 purchases across 112 transactions. None of the transactions were flagged as filed late.",
+  "summary": "Dixon reported 111 transactions on 278-T periodic transaction reports, dated from April 16, 2021 to Jan. 27, 2025: 52 sales (estimated $508K) and 59 purchases (estimated $644K). None were flagged as filed late. The most recent 278-T filing, posted by OGE March 25, 2025, accounts for 47 of these, dated from Jan. 2, 2024 to Jan. 27, 2025: 6 sales and 41 purchases. Another 4 were read from a termination report: 2 sales (estimated $16K) and 2 purchases (estimated $16K). Estimates use the midpoint of each reported range.",
   "party": "D",
   "departedDate": "2025-01-25",
   "tookOfficeDate": "2021-08-01",
@@ -1205,5 +1205,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-09-13"
+  "summarySource": "template",
+  "summaryFactSha256": "0e08a575701e705b799ba137f3f2a0ce3d1c652fba3fa0c515f4af15c1492c45"
 }

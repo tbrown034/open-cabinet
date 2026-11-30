@@ -410141,7 +410141,7 @@
       "accountLabel": "Investment Account #7"
     }
   ],
-  "summary": "Trump reported 3,884 sales and 6,212 purchases across 10,096 transactions on periodic transaction reports between January 2025 and July 31, 2026, disclosed in large batches. 7,398 of those transactions, or 73 percent, were flagged as filed late, meaning the filings certify the trades were reported more than 30 days after notification of them was received. The most recent filing, signed September 8 and posted by OGE on September 22, 2026, added 1,156 trades dated July 1 to July 31, 2026: 716 sales and 440 purchases, with 260 flagged as filed late. The filings concentrate in March 2026, which accounts for 2,349 transactions; the two busiest single days are May 15 and May 18, 2026, with 374 and 362 trades. A separate 21,115 rows come from the 2026 annual report and are labeled as such on this page.",
+  "summary": "Trump reported 11,364 transactions on 278-T periodic transaction reports, dated from Jan. 21, 2025 to Sept. 24, 2026: 4,369 sales (estimated $715.1M) and 6,995 purchases (estimated $1.6B). 7,923 of the 11,364 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. The most recent 278-T filing, posted by OGE Nov. 19, 2026, accounts for 751 of these, dated from Sept. 1, 2026 to Sept. 24, 2026: 257 sales and 494 purchases, 400 flagged late. Another 21,115 were read from annual reports: 5,754 sales (estimated $283.9M) and 15,361 purchases (estimated $926.0M). Of those, 20,879 were not found on any posted 278-T. Estimates use the midpoint of each reported range.",
   "tookOfficeDate": "2025-01-20",
   "party": "R",
   "sourceFilings": [
@@ -420801,5 +420801,6 @@
       }
     }
   ],
-  "summaryStaleSince": "2026-09-06"
+  "summarySource": "template",
+  "summaryFactSha256": "0680202b87b11ea6cb29e464a6d43dabac468a3f6cf9551c71fadb0ab457c28a"
 }

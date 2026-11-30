@@ -337,7 +337,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Bessent reported 26 sales estimated at $3.3M between January 28, 2025 and November 27, 2025, with no purchases on record. None of the transactions were flagged as filed late.",
+  "summary": "Bessent reported 26 transactions on 278-T periodic transaction reports, dated from Jan. 28, 2025 to Nov. 27, 2025: 26 sales (estimated $3.3M). None were flagged as filed late. The most recent 278-T filing, posted by OGE Dec. 31, 2025, accounts for 2 of these, dated from Sept. 23, 2025 to Nov. 27, 2025: 2 sales. Another 3 were read from annual reports: 3 sales (estimated $558K). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-01-27",
   "party": "R",
   "sourceFilings": [
@@ -359,5 +359,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-10-29"
+  "summarySource": "template",
+  "summaryFactSha256": "f4f4009978cfade38f4fb31aefe3e7bfa854e9f7981d5f088fe355a27ca9a002"
 }

@@ -16,11 +16,11 @@
  * SAME_DAY_BASE / SAME_DAY_NO_PR are for rehearsals only.
  */
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync, mkdirSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync, mkdirSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { filingsToRun, openAutoPr, recordAttempts, shouldReportCheckFailure } from "../lib/same-day.mjs";
+import { attemptsAfterRun, filingsToRun, largerLedger, openAutoPr, recordAttempts, shouldReportCheckFailure } from "../lib/same-day.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 process.chdir(root);
@@ -28,6 +28,19 @@ process.env.PATH = `${path.dirname(process.execPath)}:/opt/homebrew/bin:/usr/bin
 const OWNER = "tbrown034";
 const STATE = ".git/same-day-state.json";
 const LOCK = ".git/same-day-lock";
+const LEDGER = "data/meta/spend-ledger.json";
+const LEDGER_KEPT = ".git/same-day-ledger.json";
+const readJson = (file) => JSON.parse(readFileSync(file, "utf8"));
+function writeJson(file, value) {
+  writeFileSync(`${file}.part`, JSON.stringify(value, null, 2) + "\n");
+  renameSync(`${file}.part`, file);
+}
+function keepLedger() {
+  if (!existsSync(LEDGER)) return;
+  const merged = existsSync(LEDGER_KEPT) ? largerLedger(readJson(LEDGER), readJson(LEDGER_KEPT)) : readJson(LEDGER);
+  writeJson(LEDGER_KEPT, merged);
+  return merged;
+}
 const tmp = mkdtempSync(path.join(os.tmpdir(), "open-cabinet-same-day-"));
 
 // This job resets its checkout, so it refuses to run in a person's.
@@ -51,8 +64,8 @@ function run(cmd, args, { allowFail = false, inherit = false, env } = {}) {
 const git = (...args) => run("git", args).out;
 const tsx = (...args) => run("pnpm", ["exec", "tsx", ...args]);
 
-const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, "utf8")) : { attempts: {}, checkFailures: 0 };
-const save = () => writeFileSync(STATE, JSON.stringify(state, null, 2));
+let state = { attempts: {}, checkFailures: 0 };
+const save = () => writeJson(STATE, state);
 function email(kind, title, summary) {
   const headline = process.env.SAME_DAY_NO_PR ? `REHEARSAL, ignore: ${title}` : title;
   const r = run("pnpm", ["exec", "tsx", "scripts/send-notice.ts", kind, headline, summary], { allowFail: true });
@@ -62,13 +75,15 @@ function email(kind, title, summary) {
 function main() {
   console.log(`\n=== ${new Date().toISOString()} same-day check`);
   let base, pr, found;
+  if (existsSync(STATE)) state = readJson(STATE);
+  keepLedger(); // before the checkout below can discard it
   try {
     run("git", ["fetch", "--quiet", "--prune", "origin"]);
     const noPr = Boolean(process.env.SAME_DAY_NO_PR);
     if (!noPr) {
       const login = run("gh", ["api", "user", "-q", ".login"]).out;
       if (login !== OWNER) throw new Error(`gh is signed in as ${login}, not ${OWNER}`);
-      pr = openAutoPr(JSON.parse(run("gh", ["pr", "list", "--state", "open", "--limit", "100", "--json", "number,url,headRefName,isCrossRepository"]).out));
+      pr = openAutoPr(JSON.parse(run("gh", ["pr", "list", "--state", "open", "--limit", "100", "--json", "number,url,headRefName,isCrossRepository,title,body"]).out));
     }
     base = process.env.SAME_DAY_BASE || "origin/main";
     // Checking out a main without this job would delete the job.
@@ -77,7 +92,12 @@ function main() {
       return 0;
     }
     git("checkout", "--quiet", "--force", "--detach", pr ? `origin/${pr.headRefName}` : base);
-    if (pr) git("merge", "--quiet", "--no-edit", base);
+    // A crashed run can leave a new official's file or a log entry, which
+    // would read as already imported. Paid read caches are kept.
+    git("clean", "-fdq", "--", "data/officials", "data/filings-log", "public");
+    if (pr && run("git", ["merge", "--quiet", "--no-edit", base], { allowFail: true }).status !== 0) {
+      throw new Error(`the open pull request ${pr.url} conflicts with main. Merge or close it, and checks resume`);
+    }
     run("pnpm", ["install", "--frozen-lockfile", "--silent"]);
     const list = path.join(tmp, "found.json");
     tsx("scripts/find-new-filings.ts", list);
@@ -89,7 +109,7 @@ function main() {
     save();
     console.log(`check failed (${state.checkFailures} in a row): ${err.message}`);
     if (shouldReportCheckFailure(state.checkFailures)) {
-      email("problem", "Same-day ingest cannot check OGE", `Three checks in a row failed. Latest: ${err.message}`);
+      email("problem", "Same-day ingest is stopped", `${state.checkFailures} checks in a row failed. Latest: ${err.message}`);
     }
     return 1;
   }
@@ -108,16 +128,35 @@ function main() {
   save();
 
   const stamp = new Date().toLocaleString("sv-SE").replace(/[-: ]/g, "").slice(0, 12);
-  const branch = pr ? pr.headRefName : `auto/ingest-${stamp}`;
+  let branch = pr ? pr.headRefName : `auto/ingest-${stamp}`;
+  const only = path.join(tmp, "only.json");
+  writeJson(only, todo);
+  if (existsSync(LEDGER_KEPT)) writeJson(LEDGER, keepLedger());
+  // The ledger is committed by the run; weekly-run.sh needs a clean tree.
+  if (run("git", ["status", "--porcelain", "-uno"]).out) git("commit", "--quiet", "-m", "Carry forward model spend", "--", LEDGER);
   try {
     run("bash", ["scripts/weekly-run.sh"], {
       allowFail: true,
       inherit: true,
-      env: { RUN_BRANCH: "detached", RESULT_DIR: tmp, OPEN_CABINET_AUTOPILOT: "on" },
+      env: { RUN_BRANCH: "detached", RESULT_DIR: tmp, ONLY_FILE: only, OPEN_CABINET_AUTOPILOT: "on" },
     });
+    keepLedger();
+    const outcomeFile = path.join(tmp, "outcome.json");
+    const outcome = existsSync(outcomeFile) ? readJson(outcomeFile) : null;
     if (!existsSync(path.join(tmp, "title"))) throw new Error("the run ended without a commit; see the log");
-    const title = readFileSync(path.join(tmp, "title"), "utf8").trim();
+    let title = readFileSync(path.join(tmp, "title"), "utf8").trim();
     const bodyFile = path.join(tmp, "body");
+    // Merged or closed while this ran: start a new one instead of pushing
+    // to a branch nobody will look at again.
+    if (pr && run("gh", ["pr", "view", String(pr.number), "--json", "state", "-q", ".state"]).out !== "OPEN") {
+      pr = null;
+      branch = `auto/ingest-${stamp}`;
+    }
+    if (pr) {
+      // Stacked: keep the earlier run's report, and its HOLD.
+      if (pr.title.startsWith("HOLD") && !title.startsWith("HOLD")) title = `HOLD: ${title} (an earlier run here failed a check)`;
+      writeFileSync(bodyFile, `${readFileSync(bodyFile, "utf8")}\n---\n\nEarlier run on this pull request: ${pr.title}\n\n${pr.body}`.slice(0, 60_000));
+    }
     // A named, non-force push to the auto branch. Main is never a target.
     git("push", "--quiet", "origin", `HEAD:refs/heads/${branch}`);
     let url = pr?.url ?? "(rehearsal, no pull request)";
@@ -130,10 +169,11 @@ function main() {
         url = run("gh", ["pr", "create", "--base", "main", "--head", branch, "--title", title, "--body-file", bodyFile, ...(held ? ["--draft"] : [])]).out;
       }
     }
-    if (!existsSync(path.join(tmp, "ingest-failed"))) state.attempts = recordAttempts(state.attempts, todo, true, false);
+    state.attempts = attemptsAfterRun(state.attempts, todo, outcome);
     save();
-    email(held ? "problem" : "ready", held ? `Filing needs you: ${names}` : `Ready to merge: ${names}`,
-      `${held ? "A check failed, so this is a draft. Do not merge it yet." : "Merging this publishes it."}\n\n${url}\n\n${readFileSync(bodyFile, "utf8")}`);
+    const needsYou = held || (outcome?.held.length ?? 0) > 0;
+    email(needsYou ? "problem" : "ready", needsYou ? `Filing needs you: ${names}` : `Ready to merge: ${names}`,
+      `${held ? "A check failed or nothing could be added, so this is a draft. Do not merge it yet." : needsYou ? "Part of this is held for a ruling. The rest passed and can be merged." : "Merging this publishes it."}\n\n${url}\n\n${readFileSync(bodyFile, "utf8")}`);
     return 0;
   } catch (err) {
     console.log(`run failed: ${err.message}`);
@@ -155,6 +195,9 @@ try {
 let code = 1;
 try {
   code = main();
+} catch (err) {
+  console.log(`stopped: ${err.stack}`);
+  email("problem", "Same-day ingest stopped", `${err.message}\n\nNothing was published. Log: ~/Library/Logs/open-cabinet-same-day.log`);
 } finally {
   rmSync(LOCK, { recursive: true, force: true });
   rmSync(tmp, { recursive: true, force: true });

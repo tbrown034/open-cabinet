@@ -252,7 +252,7 @@ export default async function CompanyPage({
                   </span>
                 </td>
                 <td className="py-2.5 text-right tabular-nums font-[family-name:var(--font-dm-mono)] text-neutral-600 whitespace-nowrap">
-                  {t.amount ? amountRangeLabel(t.amount) : "Not ascertainable"}
+                  {t.amount ? amountRangeLabel(t.amount) : "No range stated"}
                 </td>
                 <td className="py-2.5 pl-4"><VerificationMarker verification={t.verification} /></td>
               </tr>

@@ -41,7 +41,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Lawrence reported 3 sales estimated at $98K between April 22, 2025 and May 8, 2025. The sales covered Dominion Energy (D), a Fidelity software fund (FSCSX) and a T. Rowe Price health sciences fund (THISX). None of the transactions were flagged as filed late.",
+  "summary": "Lawrence reported 3 transactions on 278-T periodic transaction reports, dated from April 22, 2025 to May 8, 2025: 3 sales (estimated $98K). None were flagged as filed late. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-03-27",
   "party": "R",
   "sourceFilings": [
@@ -57,5 +57,7 @@
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B8B5CEB2359CA1D85258CC4002C8A8E/$FILE/Paul-R-Lawrence-06.11.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summarySource": "template",
+  "summaryFactSha256": "d6ef8762d16dcaa2003ce53a0ac4d2d14089edf772388e3a296e2c18b0c3472e"
 }

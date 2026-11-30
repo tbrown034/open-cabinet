@@ -32,7 +32,7 @@
  * A month's running total is a separate brake; see lib/spend-ledger.ts.
  */
 import { readFile, writeFile, readdir } from "fs/promises";
-import { existsSync } from "fs";
+import { existsSync, writeFileSync } from "fs";
 import path from "path";
 import dotenv from "dotenv";
 import {
@@ -43,12 +43,15 @@ import {
   writeLastCheckState,
 } from "../lib/oge-filings";
 import { loadImportedFilingUrls } from "../lib/oge-filings";
+import { buildDeterministic } from "../lib/summary-facts";
 import { reconcileSummaryAfterIngest } from "../lib/summary-review";
 import {
   checkFiling,
   FilingHeldError,
   fetchFiling,
   mergeRows,
+  pdfFilenameFromUrl,
+  SpendCeilingError,
   readFiling,
   sleep,
   stageOptions,
@@ -57,7 +60,8 @@ import {
   type ParsedTransaction,
   type SourceFiling,
 } from "../lib/ingest-stages";
-import { describeMonth, ingestCeilingUsd, readSpendLedger } from "../lib/spend-ledger";
+import { ParsedRowsInvalidError } from "../lib/validation/parsed-rows";
+import { describeMonth, ingestCeilingUsd, MonthlyBudgetError, readSpendLedger } from "../lib/spend-ledger";
 
 dotenv.config({ path: ".env.local" });
 
@@ -66,6 +70,25 @@ const PARSE_ONLY = process.argv.includes("--parse-only");
 stageOptions.ceilingUsd = ingestCeilingUsd(process.argv.slice(2), process.env.OPEN_CABINET_AUTOPILOT);
 /** Filings the publication gate held for a person this run. Reported at the end. */
 const heldForAPerson: string[] = [];
+/** Lines the person merging should see that stop nothing. */
+const notices: string[] = [];
+/** Filings not processed because something broke. `brake` is a spend limit:
+ *  the job does not retry it, because a retry would spend past the limit. */
+const failedFilings: Array<{ pdfUrl: string; reason: string; brake: boolean }> = [];
+function noteFailure(filing: { pdfUrl: string }, err: unknown) {
+  if (failedFilings.some((f) => f.pdfUrl === filing.pdfUrl)) return;
+  const brake = err instanceof SpendCeilingError || err instanceof MonthlyBudgetError;
+  failedFilings.push({ pdfUrl: filing.pdfUrl, reason: (err as Error).message.slice(0, 300), brake });
+}
+/** What happened, for weekly-run.sh and the same-day job. Its absence means
+ *  the process died: exit code 0 alone is not proof that it finished. */
+function writeOutcome(added: number) {
+  if (!process.env.RESULT_DIR) return;
+  writeFileSync(
+    path.join(process.env.RESULT_DIR, "outcome.json"),
+    JSON.stringify({ added, held: heldForAPerson, notices, failed: failedFilings }, null, 2)
+  );
+}
 
 interface NewFilingsLoadResult {
   filingsBySlug: Record<string, FilingForIngest[]>;
@@ -131,7 +154,14 @@ async function findNewFilings(): Promise<NewFilingsLoadResult> {
   });
   const targetFilings = getTargetFilings(records);
   const knownUrls = await loadImportedFilingUrls();
-  const newFilings = diffNewFilings(targetFilings, knownUrls);
+  // --only: the same-day job passes the filings it decided to run, so one a
+  // person is holding, or whose pull request was closed, is not read again
+  // because something else posted.
+  const onlyIndex = args.indexOf("--only");
+  const only = onlyIndex >= 0
+    ? new Set((JSON.parse(await readFile(args[onlyIndex + 1], "utf-8")) as Array<{ pdfUrl: string }>).map((f) => f.pdfUrl))
+    : null;
+  const newFilings = diffNewFilings(targetFilings, knownUrls).filter((f) => !only || only.has(f.pdfUrl));
   const slugMap = await loadOfficialSlugMap();
 
   const grouped: Record<string, FilingForIngest[]> = {};
@@ -142,25 +172,6 @@ async function findNewFilings(): Promise<NewFilingsLoadResult> {
   }
 
   return { filingsBySlug: grouped, targetFilings };
-}
-
-function summarizeTransactions(name: string, txs: ParsedTransaction[]): string {
-  const lastName = name.split(",")[0] || name;
-  const sales = txs.filter((tx) => tx.type.startsWith("Sale")).length;
-  const purchases = txs.filter((tx) => tx.type === "Purchase").length;
-  const exchanges = txs.filter((tx) => tx.type === "Exchange").length;
-  const late = txs.filter((tx) => tx.lateFilingFlag).length;
-  const parts: string[] = [];
-  if (sales) parts.push(`${sales.toLocaleString()} sale${sales === 1 ? "" : "s"}`);
-  if (purchases) parts.push(`${purchases.toLocaleString()} purchase${purchases === 1 ? "" : "s"}`);
-  if (exchanges) parts.push(`${exchanges.toLocaleString()} exchange${exchanges === 1 ? "" : "s"}`);
-  const actionSummary = parts.length ? parts.join(" and ") : "no reportable transactions";
-  const lateSentence = late
-    ? ` ${late.toLocaleString()} transaction${late === 1 ? "" : "s"} were marked as filed late.`
-    : "";
-  // These totals span every tracked filing, not just the newest one — saying
-  // "the latest filing" here once shipped a wrong claim to Trump's page.
-  return `${lastName} reported ${actionSummary} across ${txs.length.toLocaleString()} transactions in 278-T filings tracked by Open Cabinet.${lateSentence}`;
 }
 
 // OGE's raw Executive Schedule levels mapped to the site's editorial
@@ -220,17 +231,17 @@ async function writeOfficial(
     lastIngestedTrades: [...addedTxs].sort(byDateDesc),
   };
 
-  // An existing summary is never overwritten. A missing one gets the
-  // deterministic template, labeled as such. A published summary whose
-  // facts just changed is marked stale so a person regenerates it.
+  // A template summary (or a missing one) is rewritten from the merged
+  // rows. Prose is never overwritten; prose whose facts just changed is
+  // marked stale.
   const reconciled = reconcileSummaryAfterIngest(
     updated as Parameters<typeof reconcileSummaryAfterIngest>[0],
-    summarizeTransactions(official.name, merged),
+    buildDeterministic(updated as Parameters<typeof buildDeterministic>[0]),
     { rowsAdded: addedTxs.length }
   ) as OfficialFile;
   if (reconciled.summaryStaleSince && !official.summaryStaleSince) {
     console.warn(
-      `  [${slug}] summary is now STALE (facts changed): run refresh-summaries.ts --candidate ${slug}`
+      `  [${slug}] summary is now STALE (facts changed): run refresh-summaries.ts --deterministic ${slug}`
     );
   }
 
@@ -283,9 +294,11 @@ async function ingestForOfficial(
   const mergedFilings: typeof newPdfs = [];
   const heldFilings = heldForAPerson;
   for (const filing of newPdfs) {
-    const { pdfPath, sha256 } = await fetchFiling(slug, filing);
+    let pdfPath = "";
+    let sha256 = "";
     let rows;
     try {
+      ({ pdfPath, sha256 } = await fetchFiling(slug, filing));
       rows = await readFiling(pdfPath, sha256, filing.pdfUrl);
     } catch (err) {
       // A read the validator rejects (Nov. 27, 2026: Burgum's second
@@ -294,6 +307,18 @@ async function ingestForOfficial(
       // filing's problem: hold that filing for a person and go on. It is
       // not merged or recorded as a source, so the next run reads it again.
       const reason = (err as Error).message.replace(/\s+/g, " ").slice(0, 300);
+      if (err instanceof FilingHeldError) {
+        console.warn(`  [${slug}] ${reason}`);
+        heldFilings.push(`${slug}: ${err.pdfFile} (${err.reason})`);
+        continue;
+      }
+      // Only a read the validator rejected is a person's problem. An outage,
+      // a spend brake or a bad download is a failure, reported as one.
+      if (!(err instanceof ParsedRowsInvalidError)) {
+        console.error(`  [${slug}] FAILED: ${pdfFilenameFromUrl(filing.pdfUrl)}: ${reason}`);
+        noteFailure(filing, err);
+        continue;
+      }
       console.warn(`  [${slug}] read rejected, held for a person: ${reason}`);
       heldFilings.push(`${slug}: ${path.basename(pdfPath)} (read rejected: ${reason})`);
       continue;
@@ -309,7 +334,9 @@ async function ingestForOfficial(
         heldFilings.push(`${slug}: ${err.pdfFile} (${err.reason})`);
         continue;
       }
-      throw err;
+      console.error(`  [${slug}] FAILED: ${path.basename(pdfPath)}: ${(err as Error).message}`);
+      noteFailure(filing, err);
+      continue;
     }
     console.log(`  [${slug}] publication gate: ${gate.verdict}${gate.verdict === "two_lane" ? ` (${gate.lane})` : gate.verdict === "person_decided" ? ` (${gate.reviewId})` : ""}`);
     if (PARSE_ONLY) {
@@ -328,7 +355,16 @@ async function ingestForOfficial(
   }
 
   if (PARSE_ONLY) return { added: 0, total: official.transactions.length };
+  if (mergedFilings.length === 0) return { added: 0, total: official.transactions.length };
   const addedTxs = mergeRows(official, perFilingParses, mergedFilings);
+  const read = perFilingParses.flat().length;
+  if (read > addedTxs.length) {
+    // Usually a restatement. It can also be a real trade identical to one
+    // in another report, so the person merging is told.
+    const line = `${slug}: ${read - addedTxs.length} of ${read} rows read were already on the site and were not added again`;
+    console.log(`  [notice] ${line}`);
+    notices.push(line);
+  }
   return writeOfficial(slug, filePath, official, addedTxs, newSourceEntries);
 }
 
@@ -385,6 +421,7 @@ async function main() {
   const slugs = Object.keys(newFilings);
   if (slugs.length === 0) {
     console.log("No new filings found.");
+    writeOutcome(0);
     return;
   }
 
@@ -395,16 +432,19 @@ async function main() {
       results[slug] = await ingestForOfficial(slug, pdfs);
     } catch (err: any) {
       console.error(`  [${slug}] FAILED: ${err.message}`);
+      for (const filing of pdfs) noteFailure(filing, err);
       results[slug] = null;
     }
   }
 
   console.log("\n=== Summary ===");
-  let failures = 0;
+  let failures = failedFilings.length;
+  writeOutcome(Object.values(results).reduce((n, r) => n + (r?.added ?? 0), 0));
   for (const [slug, r] of Object.entries(results)) {
     if (!r) {
       console.log(`  ${slug}: SKIPPED or FAILED`);
       failures += 1;
+      // A new official OGE gave no title for is held, not retried.
     } else {
       console.log(`  ${slug}: +${r.added} txns (total ${r.total})`);
     }

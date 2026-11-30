@@ -174,7 +174,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Whitaker reported 15 sales estimated at $457K between November 7, 2023 and December 18, 2024, with no purchases on record. Assets sold included AVGO, AAPL and ANRA Technologies. None of the transactions were flagged as filed late.",
+  "summary": "Whitaker reported 15 transactions on 278-T periodic transaction reports, dated from Nov. 7, 2023 to Dec. 18, 2024: 15 sales (estimated $457K). None were flagged as filed late. The most recent 278-T filing, posted by OGE Feb. 19, 2025, accounts for 1 of these, dated Dec. 18, 2024: 1 sale. Estimates use the midpoint of each reported range.",
   "party": "D",
   "departedDate": "2025-01-20",
   "sourceFilings": [
@@ -215,5 +215,7 @@
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/9AA54EBCD9524B2785258AA2003493CD/$FILE/Michael-Whitaker-12.05.2023-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summarySource": "template",
+  "summaryFactSha256": "e8cbf133878a4041921fa0208c1350c582bfb2bc60a9046ac65600b69c28121d"
 }

@@ -715,7 +715,7 @@
       "sourcePage": 4
     }
   ],
-  "summary": "Edgar reported 63 sales estimated at $745K, all dated March 25, 2025. Assets sold included ACN, LIN, ABT, ABBV and IBM. All 63 transactions were flagged as filed late, meaning Edgar certified that each trade was reported more than 30 days after he learned of it.",
+  "summary": "Edgar reported 63 transactions on 278-T periodic transaction reports, dated March 25, 2025: 63 sales (estimated $745K). All 63 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. Another 1 was read from annual reports: 1 sale (estimated $8K). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-03-06",
   "party": "R",
   "sourceFilings": [
@@ -732,5 +732,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-10-29"
+  "summarySource": "template",
+  "summaryFactSha256": "45da12e1a28a77d48fe6710ccd88392e5c07df2f0f5e394b032f5136f4d78c98"
 }

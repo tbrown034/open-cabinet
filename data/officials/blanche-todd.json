@@ -1,9 +1,9 @@
 {
   "name": "Blanche, Todd",
   "slug": "blanche-todd",
-  "title": "Acting Attorney General",
+  "title": "Attorney General",
   "agency": "Department of Justice",
-  "level": "Sub-Cabinet",
+  "level": "Cabinet",
   "filingType": "278-T Periodic Transaction Report",
   "mostRecentFilingDate": "2025-07-12",
   "transactions": [
@@ -173,7 +173,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Blanche reported 15 sales estimated at $361K between March 5, 2025 and June 2, 2025. Assets sold included XLF, XLV, TSLA, COIN and DAL. One of the 15 transactions was flagged as filed late.",
+  "summary": "Blanche reported 15 transactions on 278-T periodic transaction reports, dated from March 5, 2025 to June 2, 2025: 15 sales (estimated $361K). 1 of the 15 was flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-03-05",
   "party": "R",
   "sourceFilings": [
@@ -189,5 +189,7 @@
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/9E22E6BED062C62D85258CC5002C7DEA/$FILE/Todd-Blanche-06.03.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summarySource": "template",
+  "summaryFactSha256": "1eed63401d579cfdc76926c9a901afa3b41e9ff276d4c496b5943cc9778f382a"
 }

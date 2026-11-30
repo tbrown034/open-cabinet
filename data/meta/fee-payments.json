@@ -14,6 +14,18 @@
       "outcome": "paid"
     },
     {
+      "officialSlug": "phelan-john",
+      "officialName": "Phelan, John",
+      "pdfFile": "John-Phelan-03.12.2026-278T(1).pdf",
+      "filingLabel": "John-Phelan-03.12.2026-278T(1)",
+      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E3BE4EA1BA0AC06885258E0D002DCD71/$FILE/John-Phelan-03.12.2026-278T(1).pdf",
+      "annotationRaw": "(05/21/2026, Bartek-Santiago, Alice): Late filing fee was waived due to filer's accidental error in omitting this transaction from a previous timely filed report.",
+      "annotationCleaned": "Reviewer Alice Bartek-Santiago noted on 5/21/2026 that a late filing fee was WAIVED for this transaction, not paid.",
+      "reviewerDate": "2026-05-21",
+      "note": "This is a fee annotation but explicitly states the fee was waived, not paid or assessed. Excluded from the payments array per the task's payment/assessed-only criterion; included here for visibility since it is a real reviewer fee annotation.",
+      "outcome": "waived"
+    },
+    {
       "officialSlug": "trump-donald-j",
       "officialName": "Trump, Donald J.",
       "pdfFile": "Trump, Donald J.-05.08.2026-278T.pdf",
@@ -26,16 +38,40 @@
       "extractionNote": "Internal: OCR read the section header 'Comments of Reviewing Officials' as 'Rovlcwln Officials'; the fee sentence extracted cleanly. Not rendered."
     },
     {
-      "officialSlug": "phelan-john",
-      "officialName": "Phelan, John",
-      "pdfFile": "John-Phelan-03.12.2026-278T(1).pdf",
-      "filingLabel": "John-Phelan-03.12.2026-278T(1)",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E3BE4EA1BA0AC06885258E0D002DCD71/$FILE/John-Phelan-03.12.2026-278T(1).pdf",
-      "annotationRaw": "(05/21/2026, Bartek-Santiago, Alice): Late filing fee was waived due to filer's accidental error in omitting this transaction from a previous timely filed report.",
-      "annotationCleaned": "Reviewer Alice Bartek-Santiago noted on 5/21/2026 that a late filing fee was WAIVED for this transaction, not paid.",
-      "reviewerDate": "2026-05-21",
-      "note": "This is a fee annotation but explicitly states the fee was waived, not paid or assessed. Excluded from the payments array per the task's payment/assessed-only criterion; included here for visibility since it is a real reviewer fee annotation.",
-      "outcome": "waived"
+      "officialSlug": "trump-donald-j",
+      "officialName": "Trump, Donald J.",
+      "pdfFile": "Trump, Donald J.-05.08.2026-278T(2).pdf",
+      "filingLabel": "Trump 2026-05-08 278T part 2",
+      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/405E4EC4E27BE8D185258DF7002DD1C0/$FILE/Trump%2C%20Donald%20J.-05.08.2026-278T(2).pdf",
+      "annotationRaw": "Filer paid late fees - HAJ (5/13/26)",
+      "annotationCleaned": "Filer paid late fees. Reviewer initials HAJ, dated 5/13/2026.",
+      "reviewerDate": "2026-05-13",
+      "outcome": "paid",
+      "extractionNote": "Added Nov. 30, 2026: read from the certification page image (page 1)."
+    },
+    {
+      "officialSlug": "trump-donald-j",
+      "officialName": "Trump, Donald J.",
+      "pdfFile": "Donald J. Trump 2.26.2026 278-T (1).pdf",
+      "filingLabel": "278-T (1)",
+      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/174165F6E1E120B185258DB000347F54/$FILE/Donald%20J.%20Trump%202.26.2026%20278-T%20(1).pdf",
+      "annotationRaw": "Filer paid late fees - DJB 3/3/26",
+      "annotationCleaned": "Filer paid late fees. Reviewer initials DJB, dated 3/3/2026.",
+      "reviewerDate": "2026-03-03",
+      "outcome": "paid",
+      "extractionNote": "Added Nov. 30, 2026: read from the certification page image (page 1)."
+    },
+    {
+      "officialSlug": "trump-donald-j",
+      "officialName": "Trump, Donald J.",
+      "pdfFile": "Donald-J-Trump-08.12.2025-278T.pdf",
+      "filingLabel": "278-T",
+      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E9C024E25C9E4B2085258CEB006E7E23/$FILE/Donald-J-Trump-08.12.2025-278T.pdf",
+      "annotationRaw": "Filer paid late fees - HAJ 8/19/25",
+      "annotationCleaned": "Filer paid late fees. Reviewer initials HAJ, dated 8/19/2025.",
+      "reviewerDate": "2025-08-19",
+      "outcome": "paid",
+      "extractionNote": "Added Nov. 30, 2026: read from the certification page image (page 1)."
     }
   ],
   "uncertain": [],

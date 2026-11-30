@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { isAmountRange } from "../lib/amounts";
-import { computeStats, buildDeterministic } from "../lib/summary-facts";
+import { buildDeterministic } from "../lib/summary-facts";
 import { reconcileSummaryAfterIngest } from "../lib/summary-review";
 import type { OfficialData, SourceFiling, Transaction } from "../lib/types";
 
@@ -59,7 +59,7 @@ for (const report of manifest.filings) {
 // Validate all inputs and prepare every output before writing any official file.
 for (const [slug, update] of updates) {
   update.after.transactions.sort((a, b) => (b.date ?? "").localeCompare(a.date ?? "") || a.description.localeCompare(b.description));
-  const template = buildDeterministic(computeStats(update.after as Parameters<typeof computeStats>[0]));
+  const template = buildDeterministic(update.after as Parameters<typeof buildDeterministic>[0]);
   update.after = reconcileSummaryAfterIngest(update.after as unknown as Parameters<typeof reconcileSummaryAfterIngest>[0], template, { rowsAdded: update.added }) as unknown as OfficialData;
   if (update.after.transactions.length !== update.before.transactions.length + update.added) throw new Error(`Count changed unexpectedly: ${slug}`);
 }

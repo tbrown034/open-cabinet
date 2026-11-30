@@ -1625,7 +1625,7 @@
       "sourcePage": 10
     }
   ],
-  "summary": "Isaacman reported 126 sales and 21 purchases across 147 transactions across the tracked 278-T filings. 128 of the 147 transactions were flagged as filed late.",
+  "summary": "Isaacman reported 147 transactions on 278-T periodic transaction reports, dated from Jan. 8, 2026 to May 12, 2026: 126 sales (estimated $136.9M) and 21 purchases (estimated $151.3M). 128 of the 147 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. The most recent 278-T filing, posted by OGE June 18, 2026, accounts for 2 of these, dated from May 11, 2026 to May 12, 2026: 2 purchases. Estimates use the midpoint of each reported range.",
   "party": "R",
   "sourceFilings": [
     {
@@ -1641,5 +1641,7 @@
   ],
   "lastIngestedDate": "2026-06-18",
   "lastIngestedNewCount": 2,
-  "confirmedDate": "2025-12-17"
+  "confirmedDate": "2025-12-17",
+  "summarySource": "template",
+  "summaryFactSha256": "c1ad6d1b58269d44ea87953bdfa95d103b773c09c2c6e3694a4d4c412fab7eb1"
 }

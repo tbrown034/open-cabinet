@@ -1,6 +1,6 @@
 # Open Cabinet
 
-> Open Cabinet tracks the stock and securities transactions that U.S. executive branch officials report on OGE Form 278-T periodic transaction reports: cabinet secretaries, agency heads and senior appointees. Every row comes from a filing published by the U.S. Office of Government Ethics, and every row links to that filing.
+> Open Cabinet tracks the stock and securities transactions that U.S. executive branch officials report on OGE Form 278-T periodic transaction reports, and in the transactions section of annual and termination reports: cabinet secretaries, agency heads and senior appointees. Every row comes from a filing published by the U.S. Office of Government Ethics, and every row links to that filing.
 
 Built and maintained by Trevor Brown, a journalist and developer (https://trevorthewebdeveloper.com).
 
@@ -8,18 +8,18 @@ Built and maintained by Trevor Brown, a journalist and developer (https://trevor
 
 - Transactions from OGE Form 278-T periodic transaction reports, plus the transactions section (Part 7) of every posted annual and termination 278e for tracked officials, added as a labeled lane (source_kind, periodic_status). Not asset holdings, not income. Fund and ETF trades, real-property sales and pre-service trades are exempt from 278-Ts, and a trade an official did not report on a 278-T appears only in an annual or termination report. Late-filing counts and rates describe 278-T rows only.
 - Per transaction: the description as filed, a ticker where the filing prints one, transaction type (purchase, sale, exchange, or unstated when the filing states none), transaction date, the dollar range the filing reports (or "not readily ascertainable" when the filing says so), and the filing's own late flag: the filer certified that notification of the trade was received more than 30 days before the report was filed. Open Cabinet does not compute deadlines.
-- A verification state per row: checked (an independent program or a second company's model agreed on type, date, amount and late flag, and a page audit confirmed the row), checked by a person, not yet independently checked, or under review. Company names and tickers are not part of the automated comparison. The methodology page explains each.
+- A verification state per row: checked (an independent program or a second company's model agreed on type, date, amount and late flag, and no check that ran disagrees), checked by a person, not yet independently checked, or under review. Company names and tickers are not part of the automated comparison. The methodology page explains each.
 - Which filing disclosed each row, with a link to the PDF.
 
 ## How rows are checked
 
-Each 278-T filing is read by a vision model. Where a PDF parser can read the PDF's own text, that program, which never saw the model's output, reads the same table and the two are compared row for row. Scans are read again by OCR and compared the same way. Where no program can read the page, a second company's model reads it. A third company's model then audits the rows against the page images. A new filing is published only when the reads agree on every row; anything else is held for a person. Rows already on the site that a check later disputes stay up marked under review until a person decides. Rows from the Part 7 tables of annual and termination reports were read by a PDF parser, agreed with an AI page read of every report (and a second company's model on most pages of the largest), and were found on their PDF page by a row-by-row check; the download carries the per-row state. Details: /methodology.
+Each 278-T filing is read by a vision model. Where a PDF parser can read the PDF's own text, that program, which never saw the model's output, reads the same table and the two are compared row for row. Scans are read again by OCR and compared the same way. Where no program can read the page, a second company's model reads it. A page-image check by a third company's model ran on filings through September 2026 and has been retired. A new filing is published only when the reads agree on every row; anything else is held for a person. Rows already on the site that a check later disputes stay up marked under review until a person decides. Rows from the Part 7 tables of annual and termination reports were read by a PDF parser, agreed with an AI page read of every report (and a second company's model on most pages of the largest), and were found on their PDF page by a row-by-row check; the download carries the per-row state. Details: /methodology.
 
 ## Primary pages
 
 - /: overview and directory of tracked officials
 - /officials/[slug]: one official's transactions, with the filings that disclosed them
-- /all: every tracked 278-T transaction
+- /all: every tracked transaction, 278-T and annual or termination rows labeled
 - /companies and /companies/[ticker]: transactions by symbol, with what the SEC calls the registrant and what the filings called it
 - /dashboard: aggregate trade flow and disclosure activity
 - /late-filings: transactions whose filings carried the late-notification flag

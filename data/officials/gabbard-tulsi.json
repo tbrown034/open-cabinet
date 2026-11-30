@@ -151,8 +151,9 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Gabbard reported 9 sales (est. $480K) and 4 purchases (est. $400K). Traded assets included AAPL, NVDA, RMBL, TSLA, VOO, among others.",
+  "summary": "Gabbard reported 13 transactions on 278-T periodic transaction reports, dated from May 13, 2025 to May 14, 2025: 9 sales (estimated $480K) and 4 purchases (estimated $400K). None were flagged as filed late. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-02-12",
+  "departedDate": "2026-06-19",
   "party": "R",
   "sourceFilings": [
     {
@@ -160,5 +161,7 @@
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B4CE0F89A53C856485258C9E002C8AF2/$FILE/Tulsi-Gabbard-05.21.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summarySource": "template",
+  "summaryFactSha256": "a34a6ff92579973b866cd4cd2381de6d8e49ad3223c06c425ea3cc5684182063"
 }

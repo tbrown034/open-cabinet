@@ -238,7 +238,7 @@ export default async function MethodologyPage() {
                 Unascertainable values stay unknown.
               </strong>{" "}
               When a filing reports a transaction value as &ldquo;not readily
-              ascertainable,&rdquo; Open Cabinet records no range for it. The
+              ascertainable,&rdquo; or prints no amount, Open Cabinet records no range for it. The
               row appears in the table with the filing&rsquo;s wording and is
               left out of every dollar total.
               {totals.unknownCount > 0
@@ -460,14 +460,15 @@ export default async function MethodologyPage() {
               </div>
               <p className="text-neutral-500 mt-0.5">
                 The plain-English summary on each official{"'"}s page is
-                either a fixed template built from the counts, or prose a
-                model wrote from a block of facts computed in code. The model
+                either a fixed template computed from the rows, with no model
+                involved and rewritten each time filings are added, or prose a
+                model or person wrote from a block of facts computed in code. The model
                 never sees the transactions, only the computed facts. Since
                 September 2026, model-written prose is published only after a
                 person reads and approves it, and only if every number in it
                 appears in the facts it was given. Summaries published before
                 that gate existed were not individually approved. When new
-                filings change an official&rsquo;s facts, the existing summary
+                filings change the facts behind written prose, the prose
                 is kept and marked as behind the data until a new one is
                 approved. The prompt prohibits editorial judgments and
                 compliance conclusions; review remains necessary because a
@@ -576,6 +577,19 @@ export default async function MethodologyPage() {
           <h2 className="font-[family-name:var(--font-source-serif)] text-2xl text-neutral-900 mb-4">
             Corrections
           </h2>
+          <p className="text-sm text-neutral-600 leading-relaxed mb-4">
+            <strong className="text-neutral-900">Nov. 30, 2026</strong> &mdash;
+            Added three reviewer notes of paid late fees on President
+            Trump&rsquo;s reports that an earlier search of scanned pages
+            missed, and removed a statement that the fee list was complete.
+            Corrected the count of his reports containing late-flagged trades.
+            Replaced official summaries whose counts were behind the data.
+            Updated the offices of Todd Blanche, Keith Sonderling and Tulsi
+            Gabbard, and the date of Markwayne Mullin&rsquo;s confirmation.
+            The Nov. 27 filing log now counts 30 Burgum trades, not 28.
+            Wording that a filing was &ldquo;received more than 30 days
+            late&rdquo; now says what the form certifies.
+          </p>
           <p className="text-sm text-neutral-600 leading-relaxed">
             <strong className="text-neutral-900">July 25, 2026</strong> &mdash;
             Corrected the statutory citation for the $200 late-filing fee from

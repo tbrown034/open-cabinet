@@ -9,7 +9,7 @@ import {
   reconcileSummaryAfterIngest,
   rejectCandidate,
 } from "./summary-review";
-import { buildFactBlock, computeStats, unwitnessedNumbers } from "./summary-facts";
+import { buildDeterministic, buildFactBlock, computeStats, unwitnessedNumbers } from "./summary-facts";
 
 function official(overrides: Record<string, unknown> = {}) {
   return {
@@ -127,5 +127,58 @@ describe("ingest reconciliation", () => {
     const stale = reconcileSummaryAfterIngest(legacy, "T.", { rowsAdded: 3, today: "2026-09-05" });
     expect(stale.summary).toBe("Old prose from before hashes.");
     expect(stale.summaryStaleSince).toBe("2026-09-05");
+  });
+});
+
+describe("template summaries", () => {
+  const rows = (o: ReturnType<typeof official>) => o.transactions!;
+  const tagged = () => {
+    const o = official({ sourceFilings: [{ date: "2025-04-02", url: "a" }, { date: "2025-05-06T04:20:00", url: "b" }] });
+    rows(o)[0].sourceUrl = "a";
+    rows(o)[1].sourceUrl = "b";
+    return o;
+  };
+
+  it("a template is rewritten by the next ingest and is never stale", () => {
+    const o = { ...official(), summary: "Old template.", summarySource: "template" as const, summaryStaleSince: "2026-09-06" };
+    const next = reconcileSummaryAfterIngest(o, "Template for the new rows.", { rowsAdded: 1 });
+    expect(next.summary).toBe("Template for the new rows.");
+    expect(next.summaryStaleSince).toBeUndefined();
+  });
+
+  it("describes 278-T rows, lateness and the newest filing", () => {
+    expect(buildDeterministic(tagged())).toBe(
+      "Official reported 2 transactions on 278-T periodic transaction reports, dated from March 4, 2025 to April 1, 2025: " +
+        "1 sale (estimated $75K) and 1 purchase (estimated $8K). " +
+        "1 of the 2 was flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. " +
+        "The most recent 278-T filing, posted by OGE May 6, 2025, accounts for 1 of these, dated April 1, 2025: 1 purchase, 1 flagged late. " +
+        "Estimates use the midpoint of each reported range."
+    );
+  });
+
+  it("keeps annual rows out of the 278-T counts and the late share", () => {
+    const o = tagged();
+    Object.assign(rows(o)[1], { sourceKind: "annual-278e", periodicStatus: "not-on-posted-278t" });
+    const text = buildDeterministic(o);
+    expect(text).toContain("reported 1 transaction on 278-T");
+    expect(text).toContain("It was not flagged as filed late.");
+    expect(text).toContain("Another 1 was read from annual reports: 1 purchase (estimated $8K). None were found on any posted 278-T.");
+  });
+
+  it("drops the newest-filing sentence when one of that day's reports has no rows", () => {
+    const o = tagged();
+    o.sourceFilings!.push({ date: "2025-05-06", url: "c" });
+    expect(buildDeterministic(o)).not.toContain("most recent");
+  });
+
+  it("says so when a row has no dollar range or no type, and leaves history out", () => {
+    const o = tagged();
+    rows(o)[0].amount = null;
+    rows(o)[1].type = "Unstated";
+    rows(o).push({ ...rows(o)[0], historical: true });
+    const text = buildDeterministic(o);
+    expect(text).toContain("1 sale and 1 row with no transaction type stated (estimated $8K)");
+    expect(text).toContain("1 row states no dollar range and is not in the estimates.");
+    expect(text).toContain("1 row from earlier reports is kept as history");
   });
 });

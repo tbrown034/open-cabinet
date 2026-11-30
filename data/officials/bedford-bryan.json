@@ -1046,7 +1046,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Bedford reported 78 sales (est. $37.5M) and 13 purchases (est. $21.2M). Traded assets included MDT, REGN, ELF, ALK, AMZN, among others. 2 of 92 transactions were flagged as filed late.",
+  "summary": "Bedford reported 92 transactions on 278-T periodic transaction reports, dated from July 11, 2025 to Feb. 20, 2026: 78 sales (estimated $37.5M), 11 purchases (estimated $21.2M), 1 exchange (estimated $15.0M) and 2 rows with no transaction type stated. 2 of the 92 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. 2 rows state no dollar range and are not in the estimates. The most recent 278-T filing, posted by OGE April 9, 2026, accounts for 10 of these, dated from Oct. 21, 2025 to Feb. 20, 2026: 9 sales and 1 exchange, 2 flagged late. Another 2 were read from annual reports: 2 sales (estimated $350K). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-07-09",
   "party": "R",
   "sourceFilings": [
@@ -1078,5 +1078,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-09-06"
+  "summarySource": "template",
+  "summaryFactSha256": "e4edab966e5a75bc169f108b5b2ae863237b2f4c4614c260667ddb5667f7366d"
 }

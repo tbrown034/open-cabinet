@@ -31,12 +31,12 @@ export default function PipelineFlow() {
       <h3 id="pipeline-title" className="sr-only">How a filing gets added to the site</h3>
       <div className="mx-auto max-w-xl">
         <Step kind="program" title="1. Check OGE">
-          <p>A daily cron job emails the owner when it finds a possible new filing. It does not ingest anything.</p>
+          <p>Scheduled checks run every day and email the owner when OGE posts a new filing.</p>
         </Step>
         <Arrow label="Email alert" />
 
-        <Step kind="human" title="2. Owner starts ingest">
-          <p>The owner confirms the filing is new and relevant, then manually starts ingest.</p>
+        <Step kind="program" title="2. Ingest starts">
+          <p>A second scheduled job reads the new filing the same day and prepares a proposed update. Nothing it reads is published until a person merges that update.</p>
         </Step>
         <Arrow />
 

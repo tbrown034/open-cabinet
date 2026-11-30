@@ -1,9 +1,9 @@
 {
   "name": "Sonderling, Keith E",
   "slug": "sonderling-keith",
-  "title": "Acting Secretary of Labor",
+  "title": "Secretary of Labor",
   "agency": "Department of Labor",
-  "level": "Sub-Cabinet",
+  "level": "Cabinet",
   "filingType": "278-T Periodic Transaction Report",
   "mostRecentFilingDate": "2025-05-14",
   "transactions": [
@@ -475,7 +475,7 @@
       "sourceRow": 41
     }
   ],
-  "summary": "Sonderling reported 33 sales estimated at $264K, all dated March 28, 2025. Assets sold included AAPL, ABT, ABBV, AMZN and AMGN. None of the transactions were flagged as filed late.",
+  "summary": "Sonderling reported 33 transactions on 278-T periodic transaction reports, dated March 28, 2025: 33 sales (estimated $264K). None were flagged as filed late. Another 8 were read from annual reports: 8 purchases (estimated $64K). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-03-12",
   "party": "R",
   "sourceFilings": [
@@ -492,5 +492,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-09-13"
+  "summarySource": "template",
+  "summaryFactSha256": "8e06351a2d58124a1622ee3d6bb3a342d1109f14b376c7e0a62cdb7dc45b0320"
 }

@@ -104,7 +104,10 @@ export default async function LateFilingsPage() {
   // the flat-fee math concrete against thousands of late-flagged trades.
   const trump = officials.find((o) => o.slug === "trump-donald-j");
   // The fee is per 278-T report; an annual report is not one of them.
-  const trumpReports = periodicFilings(trump?.sourceFilings ?? []).length;
+  const trumpFeeNotes = feePayments.filter((f) => f.officialSlug === "trump-donald-j" && f.outcome === "paid").length;
+  const trumpReports = periodicFilings(trump?.sourceFilings ?? []).filter((f) =>
+    (trump?.transactions ?? []).some((t) => t.sourceUrl === f.url && t.lateFilingFlag)
+  ).length;
   const trumpLate = trump ? lateStats(trump.transactions).late : 0;
 
   return (
@@ -255,7 +258,8 @@ export default async function LateFilingsPage() {
             <p className="text-amber-800">
               {allLate.map((o) => displayName(o.name)).join(", ")}{" "}
               {allLate.length === 1 ? "disclosed" : "each disclosed"} every
-              single transaction late, by their own certification.{" "}
+              278-T transaction late, by their own certification. A filing
+              extension can make a flagged report timely.{" "}
               {allLate.map((o) => `${displayName(o.name)}: ${o.late} of ${o.total}`).join("; ")}
               .
             </p>
@@ -289,8 +293,7 @@ export default async function LateFilingsPage() {
               trades arrived in {trumpReports}{" "}reports &mdash; a maximum
               possible exposure of ${(trumpReports * 200).toLocaleString()},
               before any waivers or extensions. He did pay: OGE reviewer notes
-              on his May and June 2026 filings read {"\""}Filer paid late
-              fee.{"\""} The total amount is not disclosed.
+              on {trumpFeeNotes} of his reports say he paid late fees. The total amount is not disclosed.
             </p>
           </div>
         )}
@@ -414,10 +417,9 @@ export default async function LateFilingsPage() {
               </div>
               <p>
                 The only public traces of enforcement are notes on individual
-                filings. OGE reviewer annotations on President Trump{"'"}s May
-                and June 2026 reports read {"\""}Filer paid late fee{"\""}{" "}
-                &mdash; confirmation the fee was assessed, with no dollar
-                amount attached &mdash; and a note on one of Navy Secretary
+                filings. OGE reviewer annotations on {trumpFeeNotes} of President
+                Trump{"'"}s periodic reports say the filer paid late fees, with
+                no dollar amount attached, and a note on one of Navy Secretary
                 John Phelan{"'"}s reports records the fee being waived for an
                 accidental omission. Beyond notations like these, no data
                 exists on how often the fee is assessed, collected or waived.
@@ -430,13 +432,13 @@ export default async function LateFilingsPage() {
           {feePayments.length > 0 && (
             <div className="mt-8">
               <h3 className="font-medium text-neutral-900 text-sm mb-3">
-                Every recorded fee outcome
+                Fee outcomes found so far
               </h3>
               <p className="text-xs text-neutral-500 mb-3 max-w-2xl">
                 Each row is an OGE reviewer annotation found on a filing in
                 Open Cabinet{"'"}s archive &mdash; payments and waivers alike.
-                This is the complete public record we are aware of; no agency
-                publishes fee statistics.
+                The list may be incomplete, because notes on scanned pages can
+                be missed. No agency publishes fee statistics.
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-sm">
@@ -493,7 +495,7 @@ export default async function LateFilingsPage() {
                           )}
                         </td>
                         <td className="py-2 pr-3 text-neutral-600">
-                          {"\""}{p.annotationCleaned}{"\""}
+                          {p.annotationCleaned}
                         </td>
                         <td className="py-2 text-neutral-500 whitespace-nowrap">
                           {p.reviewerDate ? formatDate(p.reviewerDate) : "—"}

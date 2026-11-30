@@ -22,7 +22,9 @@ export default async function FilingsIndexPage() {
       <p className="text-neutral-500 leading-relaxed max-w-xl">
         Every batch of new 278-T periodic transaction reports Open Cabinet
         picks up from the Office of Government Ethics is logged here in full,
-        and goes out to subscribers by email. Annual reports are not tracked.
+        and goes out to subscribers by email. Annual and
+        termination reports are read too, and their rows are labeled on each
+        official&rsquo;s page, but they are not announced here.
       </p>
 
       {updates.length === 0 ? (

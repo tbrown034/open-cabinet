@@ -1494,12 +1494,9 @@
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D4003325FAE6858085258E6E002DF6AB/$FILE/Eric-M-Ueland-08.06.2026-278T.pdf"
     }
   ],
-  "summary": "Ueland disclosed 37 transactions, all dated July 15, 2026, split between 19 purchases (estimated $275K) and 18 sales (estimated $242K), for an estimated cumulative total of $517K. Every row was a mutual fund or ETF, and none of the 37 transactions were filed late. Nine rows fell in the filing’s larger reported range, $15,001 to $50,000; the other 28 were reported at $1,001 to $15,000. The most-traded assets were SCHO, VUG, VBR and VTV, each appearing three times.",
-  "summarySource": "model",
-  "summaryFactSha256": "9cef58f24e6baa750f4eb94415fc4e7df2b004e30afe0e43e10eaeb8994ef62f",
+  "summary": "Ueland reported 37 transactions on 278-T periodic transaction reports, dated July 15, 2026: 18 sales (estimated $242K) and 19 purchases (estimated $275K). None were flagged as filed late. Another 56 were read from annual reports: 28 sales (estimated $1.5M) and 28 purchases (estimated $872K). Estimates use the midpoint of each reported range.",
+  "summarySource": "template",
+  "summaryFactSha256": "6bb6e00caf76f95e2fedf781789be39255cf8bcc54f1b09a038ba563e994f82f",
   "confirmedDate": "2025-05-14",
-  "party": "R",
-  "summaryModel": "claude-opus-4-8",
-  "summaryPublishedAt": "2026-09-11T15:05:18.535Z",
-  "summaryStaleSince": "2026-09-13"
+  "party": "R"
 }

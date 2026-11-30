@@ -1018,7 +1018,7 @@
       "sourcePage": 5
     }
   ],
-  "summary": "Miran reported 70 sales (est. $6.3M) and 7 purchases (est. $1.7M).",
+  "summary": "Miran reported 77 transactions on 278-T periodic transaction reports, dated from March 5, 2025 to March 2, 2026: 70 sales (estimated $6.3M) and 7 purchases (estimated $1.7M). None were flagged as filed late. The most recent 278-T filing, posted by OGE April 25, 2026, accounts for 7 of these, dated from Jan. 20, 2026 to March 2, 2026: 6 sales and 1 purchase. Another 12 were read from a termination report: 6 sales (estimated $1.8M) and 6 purchases (estimated $195K). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-09-15",
   "departedDate": "2026-05-22",
   "party": "R",
@@ -1048,5 +1048,6 @@
   ],
   "lastIngestedDate": "2026-05-14",
   "lastIngestedNewCount": 7,
-  "summaryStaleSince": "2026-09-06"
+  "summarySource": "template",
+  "summaryFactSha256": "eebd315af4a3c1f278719addf1c70cc3c2848ea47c0ad9c55f2b72ace5bb4677"
 }

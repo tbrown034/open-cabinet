@@ -3203,7 +3203,7 @@
       "dateNote": "No date printed on the filing for this row. The rows around it are dated 2026-01-30. Published without a date, matching the treatment of printed row 48 on Trevor Brown's decision, Sep 6, 2026."
     }
   ],
-  "summary": "Mody reported 283 sales (estimated at $2.7M) and 23 purchases (estimated at $1.7M) across 306 transactions between January 23, 2026 and February 3, 2026, an estimated $4.4M in total volume. Vanguard index-fund ETFs, Amazon (AMZN) and Alphabet (GOOG) were among the most-traded assets. None of the transactions were flagged as filed late.",
+  "summary": "Mody reported 359 transactions on 278-T periodic transaction reports, dated from Jan. 23, 2026 to Aug. 28, 2026: 308 sales (estimated $2.9M), 50 purchases (estimated $1.9M) and 1 row with no transaction type stated (estimated $8K). 17 of the 359 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. The most recent 278-T filings, posted by OGE Nov. 11, 2026, account for 53 of these, dated from Feb. 3, 2026 to Aug. 28, 2026: 26 sales and 27 purchases, 17 flagged late. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-12-18",
   "party": "R",
   "sourceFilings": [
@@ -3969,5 +3969,6 @@
       }
     }
   ],
-  "summaryStaleSince": "2026-11-13"
+  "summarySource": "template",
+  "summaryFactSha256": "97d74a37e8ed2677c513e935ff3bfc6e8094d7bdfa234c31e6c7e06ca029febe"
 }

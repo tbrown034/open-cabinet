@@ -118,7 +118,7 @@ async function loadOfficial(slug: string) {
 async function writeDeterministic(slug: string, dryRun: boolean) {
   const { p, d } = await loadOfficial(slug);
   const s = computeStats(d);
-  const text = buildDeterministic(s);
+  const text = buildDeterministic(d);
   console.log(`\n[${slug}]\n  was: ${d.summary || ""}\n  now: ${text}`);
   if (dryRun) return;
   const block = buildFactBlock(s, d);
@@ -126,6 +126,8 @@ async function writeDeterministic(slug: string, dryRun: boolean) {
   d.summarySource = "template";
   d.summaryFactSha256 = factHash(block);
   delete d.summaryStaleSince;
+  delete d.summaryModel;
+  delete d.summaryPublishedAt;
   await writeFile(p, JSON.stringify(d, null, 2) + "\n");
 }
 

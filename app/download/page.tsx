@@ -53,7 +53,7 @@ export default async function DownloadPage() {
       file: "/data/full-dataset.json",
       format: "JSON",
       description:
-        "Complete structured dataset with every 278-T transaction on the site. transactionCount excludes score-0 rows; underReviewCount reports them separately, per official and for the dataset.",
+        "Complete structured dataset with every transaction on the site, from 278-Ts and from annual and termination reports. transactionCount excludes score-0 rows; underReviewCount reports them separately, per official and for the dataset.",
       rows: `${officialCount} officials, ${fmt(txCount)} transactions`,
     },
   ];
@@ -65,7 +65,7 @@ export default async function DownloadPage() {
     "@context": "https://schema.org",
     "@type": "Dataset",
     name: "Open Cabinet: executive branch stock transactions",
-    description: `${txCount.toLocaleString("en-US")} securities transactions disclosed by ${officialCount} U.S. executive branch officials on OGE Form 278-T periodic transaction reports, with each row's source filing, verification state, instrument type and, where confirmed, ticker symbol.`,
+    description: `${txCount.toLocaleString("en-US")} securities transactions disclosed by ${officialCount} U.S. executive branch officials on OGE Form 278-T periodic transaction reports and in the transactions section of annual and termination reports, with each row's source filing, verification state, instrument type and, where confirmed, ticker symbol.`,
     url: "https://open-cabinet.org/download",
     license: "https://github.com/tbrown034/open-cabinet/blob/main/LICENSE",
     isAccessibleForFree: true,

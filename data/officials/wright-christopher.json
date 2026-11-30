@@ -3319,7 +3319,7 @@
       "sourcePage": 10
     }
   ],
-  "summary": "Wright reported 66 sales (est. $84.2M) and 236 purchases (est. $94.4M). Traded assets included GAJPX, GGLPX, SPY, SPMD, DODFX, among others. 11 of 302 transactions were flagged as filed late.",
+  "summary": "Wright reported 301 transactions on 278-T periodic transaction reports, dated from Feb. 4, 2025 to Jan. 2, 2026: 66 sales (estimated $84.2M) and 235 purchases (estimated $91.3M). 11 of the 301 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. The most recent 278-T filing, posted by OGE April 1, 2026, accounts for 2 of these, dated from Dec. 1, 2025 to Jan. 2, 2026: 2 purchases, 1 flagged late. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-02-03",
   "party": "R",
   "sourceFilings": [
@@ -3344,5 +3344,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-09-06"
+  "summarySource": "template",
+  "summaryFactSha256": "0f81f33c1a8b862da3c9a34ab365401d912770bbe7e683ced831aa82150dd96e"
 }

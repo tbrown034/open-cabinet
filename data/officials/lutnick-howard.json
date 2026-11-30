@@ -228,7 +228,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Lutnick reported 20 sales estimated at $401.4M between March 7, 2025 and October 6, 2025, with no purchases on record. Assets sold included BGC, NMRK and NDAQ, along with several privately held partnerships. None of the transactions were flagged as filed late.",
+  "summary": "Lutnick reported 20 transactions on 278-T periodic transaction reports, dated from March 7, 2025 to Oct. 6, 2025: 20 sales (estimated $401.4M). None were flagged as filed late. The most recent 278-T filing, posted by OGE Dec. 10, 2025, accounts for 10 of these, dated Oct. 6, 2025: 10 sales. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-02-18",
   "party": "R",
   "sourceFilings": [
@@ -242,5 +242,7 @@
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/66A69EB879848CF885258CC9002C8582/$FILE/Howard-Lutnick-06.17.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summarySource": "template",
+  "summaryFactSha256": "f8dc69f74b4267c6e95e28c7e7e5599a7c43b508661343c0b800d2324d17405a"
 }

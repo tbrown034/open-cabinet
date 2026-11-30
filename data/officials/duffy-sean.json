@@ -450,7 +450,7 @@
       "sourceRow": 1
     }
   ],
-  "summary": "Duffy disclosed 39 transactions dated Feb. 3, 2025 to March 31, 2025, consisting of 38 sales (estimated $703K) and one purchase (estimated $8K), for an estimated cumulative total of $711K across all tracked filings. The largest single transaction was a sale of KKR Private Equity Conglomerate LLC (K-PEC), reported in a range with an estimated midpoint in the $100,001 to $250,000 bracket. Microsoft (MSFT) was the most-traded asset, appearing in two transactions. One of the 39 transactions, or 3 percent, was filed late, meaning OGE was notified more than 30 days after Duffy was notified of the trade.",
+  "summary": "Duffy reported 39 transactions on 278-T periodic transaction reports, dated from Feb. 3, 2025 to March 31, 2025: 38 sales (estimated $703K) and 1 purchase (estimated $8K). 1 of the 39 was flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. The most recent 278-T filing, posted by OGE Aug. 8, 2026, accounts for 1 of these, dated Feb. 3, 2025: 1 sale, 1 flagged late. Another 1 was read from annual reports: 1 sale (estimated $33K). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-01-28",
   "party": "R",
   "sourceFilings": [
@@ -484,5 +484,6 @@
       "lateFilingFlag": true
     }
   ],
-  "summaryStaleSince": "2026-09-13"
+  "summarySource": "template",
+  "summaryFactSha256": "f1ad6b5d827b5b4418f81e28e93a17480bf134640e3d7b8517402eb2d6d500eb"
 }

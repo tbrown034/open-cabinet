@@ -987,7 +987,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Landau reported 89 sales estimated at $7.8M between March 26, 2025 and May 1, 2025, with no purchases on record. Assets sold included WFC, DANOY, UL and NSRGY, alongside U.S. Treasury bills. None of the transactions were flagged as filed late.",
+  "summary": "Landau reported 89 transactions on 278-T periodic transaction reports, dated from March 26, 2025 to May 1, 2025: 89 sales (estimated $7.8M). None were flagged as filed late. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-03-24",
   "party": "R",
   "sourceFilings": [
@@ -997,5 +997,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-09-07"
+  "summarySource": "template",
+  "summaryFactSha256": "75c6280be59bbf95b40deb9b37a097bda7accd037d0ac65385f8f116ea9670b8"
 }

@@ -1908,7 +1908,7 @@
       "sourceRow": 128
     }
   ],
-  "summary": "Bisignano disclosed 118 transactions between May 16, 2025, and June 16, 2026, consisting of 80 purchases (estimated $535.9 million) and 38 sales (estimated $434.4 million), for a cumulative estimated total of $970.4 million across all tracked filings. The largest single transaction was a trade in Franklin NJ Tax Free Income A (FNJQX), with an estimated value between $25,000,001 and $50,000,000. The most-traded asset was Fiserv, appearing in 20 transactions, followed by several Vanguard exchange-traded funds. One of the 118 transactions, or 1 percent, was filed late.",
+  "summary": "Bisignano reported 129 transactions on 278-T periodic transaction reports, dated from May 16, 2025 to June 16, 2026: 38 sales (estimated $434.4M) and 91 purchases (estimated $608.7M). 1 of the 129 was flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. The most recent 278-T filing, posted by OGE Aug. 8, 2026, accounts for 2 of these, dated June 16, 2026: 2 purchases. Another 37 were read from annual reports: 4 sales (estimated $4.5M) and 33 purchases (estimated $80.6M). Of those, 32 were not found on any posted 278-T. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-05-06",
   "party": "R",
   "sourceFilings": [
@@ -1970,5 +1970,6 @@
       "lateFilingFlag": false
     }
   ],
-  "summaryStaleSince": "2026-09-06"
+  "summarySource": "template",
+  "summaryFactSha256": "9cd298c17287bc2fb851105908546528b60b0a5483d54f3c7c96fb8cc4e52f25"
 }

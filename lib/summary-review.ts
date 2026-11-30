@@ -9,9 +9,10 @@
  * candidate was written, because then the prose describes a dataset that
  * no longer exists.
  *
- * The ingest never overwrites a summary. When new rows change the facts,
- * it records the new fact hash and a stale marker so the page and the
- * operator both know the prose is behind the data.
+ * The ingest rewrites a template summary from the rows every time, so it
+ * cannot fall behind. It never overwrites prose. When new rows change the
+ * facts under prose, it records a stale marker so the page and the operator
+ * both know the prose is behind the data.
  */
 import { existsSync, readFileSync, writeFileSync } from "fs";
 import path from "path";
@@ -160,8 +161,8 @@ export function rejectCandidate(candidateId: string, decidedBy: string, file = C
 }
 
 /**
- * Called by the ingest after a merge. Keeps whatever summary exists. If
- * there is none, writes the deterministic template and says so. If the
+ * Called by the ingest after a merge. Keeps prose. A missing summary, or
+ * one the template wrote, gets the template for the rows as merged. If the
  * facts moved out from under a published summary, marks it stale with the
  * date, so the operator knows to generate a candidate.
  */
@@ -173,8 +174,12 @@ export function reconcileSummaryAfterIngest(
   const today = options.today ?? new Date().toISOString().slice(0, 10);
   const rowsAdded = options.rowsAdded ?? 0;
   const { sha256 } = currentFacts(official);
-  if (!official.summary) {
-    return { ...official, summary: template, summarySource: "template", summaryFactSha256: sha256 };
+  if (!official.summary || official.summarySource === "template") {
+    const fresh: OfficialFileForSummary = { ...official, summary: template, summarySource: "template", summaryFactSha256: sha256 };
+    delete fresh.summaryStaleSince;
+    delete fresh.summaryModel;
+    delete fresh.summaryPublishedAt;
+    return fresh;
   }
   if (official.summaryStaleSince) return official;
   // A summary written before fact hashes existed has no hash to compare.

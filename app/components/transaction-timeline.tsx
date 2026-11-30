@@ -468,7 +468,7 @@ function Tooltip({
           >
             {tooltip.tx.type}
           </span>{" "}
-          · {tooltip.tx.amount ? amountRangeLabel(tooltip.tx.amount) : "Not ascertainable"}
+          · {tooltip.tx.amount ? amountRangeLabel(tooltip.tx.amount) : "No range stated"}
         </div>
         {tooltip.tx.ticker && <div>Ticker: {tooltip.tx.ticker}</div>}
         {tooltip.tx.lateFilingFlag && (

@@ -1,6 +1,6 @@
 # Open Cabinet
 
-An interactive stock trade tracker for the executive branch, built from OGE Form 278-T periodic transaction reports.
+An interactive stock trade tracker for the executive branch, built from OGE Form 278-T periodic transaction reports and the transactions section of annual and termination reports.
 
 Congress has well-known stock trackers like Capitol Trades and Quiver Quantitative. Executive branch officials file under the same STOCK Act rules — 30 to 45 days per trade — but their filings get far less scrutiny. Open Cabinet turns those filings into searchable timelines, late-filing flags as self-certified on the 278-T, and company-level lookups.
 
@@ -31,7 +31,7 @@ Transaction counts, estimated value and late-filing totals exclude score-0 rows 
 
 Current-roster views exclude former-administration profiles and rows explicitly marked `historical`. MacGregor's three 2020 transactions remain on her profile as history. Older trade dates in second-term reports remain included and labeled. Full downloads retain historical profiles, identified by `formerOfficial` in JSON and `former_official` in CSV.
 
-The daily OGE monitor compares published URLs with the full index and emails the owner when it finds a new filing or newly missing listing. It does not ingest filings. The manually started workflow runs `pnpm check-sources`, tests saved transaction-report URLs and prepares `data/meta/source-availability.json` for review.
+The daily OGE monitor compares published URLs with the full index and emails the owner when it finds a new filing or newly missing listing. It does not ingest filings. A separate twice-daily job (`scripts/same-day-ingest.mjs`) reads a new filing and opens a pull request; a person merges it. The manually started workflow runs `pnpm check-sources`, tests saved transaction-report URLs and prepares `data/meta/source-availability.json` for review.
 
 Every number in this table is checked against `public/data/full-dataset.json` by an automated test (`lib/readme-stats.test.ts`). CI fails if the table drifts from the published dataset.
 
@@ -49,7 +49,7 @@ Rows by verification state: 35,137 checked; 213 human_verified; 0 deterministic_
 | Official Detail | `/officials/[slug]` | Transaction timeline, trade table, news coverage |
 | Company Detail | `/companies/[ticker]` | Who in government trades this stock |
 | About | `/about` | Coverage, legal basis, feedback form (methodology and AI transparency live at `/methodology`) |
-| Download | `/download` | CSV and JSON exports of the full 278-T dataset |
+| Download | `/download` | CSV and JSON exports of the full dataset |
 | Admin | `/admin` | Email management, filing monitor history, source checks and Ask activity (auth-gated) |
 
 ## Data source

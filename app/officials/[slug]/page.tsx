@@ -1085,7 +1085,7 @@ export default async function OfficialPage({
                   <NoteMark numbers={marksFor(notes, "type")} />
                 </td>
                 <td className="py-2.5 pr-4 text-right tabular-nums font-[family-name:var(--font-dm-mono)] text-neutral-600 whitespace-nowrap">
-                  {tx.amount ? amountRangeLabel(tx.amount) : "Not ascertainable"}
+                  {tx.amount ? amountRangeLabel(tx.amount) : "No range stated"}
                   <NoteMark numbers={marksFor(notes, "amount")} />
                 </td>
                 <td className="py-2.5 pr-4 text-xs hidden md:table-cell">

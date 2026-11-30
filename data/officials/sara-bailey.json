@@ -70,7 +70,9 @@
       "label": "Sara-Bailey-04.01.2026-278T"
     }
   ],
-  "summary": "Bailey reported 1 sale and 4 purchases across 5 transactions in the latest tracked 278-T filing.",
+  "summary": "Bailey reported 5 transactions on 278-T periodic transaction reports, dated from Feb. 1, 2026 to March 1, 2026: 1 sale (estimated $8K) and 4 purchases (estimated $32K). None were flagged as filed late. Estimates use the midpoint of each reported range.",
   "lastIngestedDate": "2026-06-18",
-  "lastIngestedNewCount": 5
+  "lastIngestedNewCount": 5,
+  "summarySource": "template",
+  "summaryFactSha256": "c4c29d508a37653e50dccd7439fab178ff1eeb3155973b4d7bb5d3aa279373e0"
 }

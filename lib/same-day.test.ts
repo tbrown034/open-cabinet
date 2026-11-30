@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { filingsToRun, openAutoPr, recordAttempts, shouldReportCheckFailure } from "./same-day.mjs";
+import { attemptsAfterRun, filingsToRun, largerLedger, openAutoPr, recordAttempts, shouldReportCheckFailure } from "./same-day.mjs";
 
 const a = { pdfUrl: "a" };
 const b = { pdfUrl: "b" };
@@ -22,8 +22,20 @@ describe("same-day ingest decisions", () => {
     const attempts = recordAttempts(recordAttempts({}, [a], false, true), [a], true, false);
     expect(attempts.a).toEqual({ tries: 1, done: true });
   });
-  it("reports a failing check once per streak", () => {
-    expect([1, 2, 3, 4].filter(shouldReportCheckFailure)).toEqual([3]);
+  it("reports a failing check on the third, then weekly", () => {
+    expect([1, 2, 3, 4, 16, 17, 18, 31].filter(shouldReportCheckFailure)).toEqual([3, 17, 31]);
+  });
+  it("retries only what broke, and never past a spend limit", () => {
+    const c = { pdfUrl: "c" };
+    const started = recordAttempts({}, [a, b, c], false, true);
+    const outcome = { failed: [{ pdfUrl: "b", brake: false }, { pdfUrl: "c", brake: true }] };
+    expect(filingsToRun([a, b, c], attemptsAfterRun(started, [a, b, c], outcome))).toEqual([b]);
+    expect(filingsToRun([a, b, c], attemptsAfterRun(started, [a, b, c], null))).toEqual([a, b, c]);
+  });
+  it("keeps spend from a run whose commit was lost", () => {
+    const lost = { version: 1, months: { "2026-12": { anthropic: 4, openai: 1 } } };
+    const main = { version: 1, months: { "2026-11": { openai: 3 }, "2026-12": { anthropic: 2 } } };
+    expect(largerLedger(main, lost).months).toEqual({ "2026-11": { openai: 3 }, "2026-12": { anthropic: 4, openai: 1 } });
   });
   it("stacks only on its own pull requests", () => {
     const own = { headRefName: "auto/ingest-x", isCrossRepository: false };

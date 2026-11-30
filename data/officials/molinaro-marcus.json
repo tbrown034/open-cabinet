@@ -47,7 +47,7 @@
       "sourceRow": 2
     }
   ],
-  "summary": "Molinaro reported 3 transactions extracted from his 278-TERM termination report (not a standard 278-T periodic transaction report). 2 purchases and 1 sale.",
+  "summary": "Molinaro has 3 transactions on this site, read from a termination report: 1 sale (estimated $33K) and 2 purchases (estimated $108K). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-08-02",
   "departedDate": "2026-02-20",
   "party": "R",
@@ -59,5 +59,7 @@
       "pageCount": 10,
       "kind": "termination-278e"
     }
-  ]
+  ],
+  "summarySource": "template",
+  "summaryFactSha256": "6098d80b80a630846df770745f64bc70dd1896e20f1c27ef1a98be37d17bdc64"
 }

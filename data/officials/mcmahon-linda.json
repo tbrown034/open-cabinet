@@ -1802,7 +1802,7 @@
       "sourcePage": 10
     }
   ],
-  "summary": "144 sales and 12 purchases across 156 transactions. 153 of the 156 transactions were flagged as filed late.",
+  "summary": "McMahon reported 156 transactions on 278-T periodic transaction reports, dated from Dec. 19, 2024 to June 12, 2025: 144 sales (estimated $246.2M) and 12 purchases (estimated $24.8M). 153 of the 156 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. The most recent 278-T filing, posted by OGE April 1, 2026, accounts for 1 of these, dated June 12, 2025: 1 sale. Another 6 were read from annual reports: 4 sales (estimated $31.1M) and 2 purchases (estimated $15.4M). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-03-03",
   "party": "R",
   "sourceFilings": [
@@ -1824,5 +1824,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-09-06"
+  "summarySource": "template",
+  "summaryFactSha256": "4d5f1eeb7e7fb91b1a6d9a551c6bc87242e89071f94ad6736a7e4d9a09b6adcf"
 }

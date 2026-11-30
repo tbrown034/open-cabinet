@@ -187,7 +187,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Turner reported 7 sales (est. $178K) and 1 purchase (est. $32K). Traded assets included BMNR, GOOGL, Z, BRKB, MSFT, among others.",
+  "summary": "Turner reported 8 transactions on 278-T periodic transaction reports, dated from Feb. 11, 2025 to Nov. 19, 2025: 7 sales (estimated $179K) and 1 purchase (estimated $33K). None were flagged as filed late. The most recent 278-T filing, posted by OGE April 1, 2026, accounts for 1 of these, dated Nov. 19, 2025: 1 purchase. Another 7 were read from annual reports: 1 sale (estimated $33K) and 6 purchases (estimated $164K). Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-02-05",
   "party": "R",
   "sourceFilings": [
@@ -209,5 +209,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-09-13"
+  "summarySource": "template",
+  "summaryFactSha256": "adf909aef50a0dd29d90151d08e800aa26646de12943ce956a5af87cb86ffbae"
 }

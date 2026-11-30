@@ -273,7 +273,7 @@ export default function AboutPage() {
             here constitutes investment advice. Asset values and transaction
             amounts are reported in ranges as required by federal law. This
             database may not include all executive branch filers, and covers
-            only trades reported on 278-T periodic transaction reports. Data sourced
+            only trades listed on 278-T periodic transaction reports and in the transactions section of annual and termination reports. Data sourced
             from the U.S. Office of Government Ethics under the Ethics in
             Government Act (5 U.S.C. Section 13107). Federal government
             documents carry no copyright (17 U.S.C. Section 105).

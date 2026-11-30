@@ -889,7 +889,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "39 sales and 41 purchases across 80 transactions. None of the transactions were flagged as filed late.",
+  "summary": "Criswell reported 80 transactions on 278-T periodic transaction reports, dated from June 8, 2021 to Nov. 21, 2024: 39 sales (estimated $655K) and 41 purchases (estimated $640K). None were flagged as filed late. The most recent 278-T filing, posted by OGE Jan. 25, 2025, accounts for 10 of these, dated from Nov. 20, 2024 to Nov. 21, 2024: 9 sales and 1 purchase. Estimates use the midpoint of each reported range.",
   "party": "D",
   "departedDate": "2025-01-20",
   "sourceFilings": [
@@ -986,5 +986,6 @@
       "label": "278-T"
     }
   ],
-  "summaryStaleSince": "2026-09-06"
+  "summarySource": "template",
+  "summaryFactSha256": "67583c77e2aef199a944966db9295be354f48aba628cc141a22c6f16537a900c"
 }

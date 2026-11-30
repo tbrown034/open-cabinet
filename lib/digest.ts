@@ -243,7 +243,12 @@ export function selectDigestItems(
 
     // Hoisted above the display guard so the (formerly unreachable) trade-count
     // fallbacks are gone: newCount is resolved exactly once here.
-    const newCount = o.lastIngestedNewCount ?? 0;
+    // Rows carry the filing that disclosed them, so the count is of the
+    // filings listed. lastIngestedNewCount covers only the latest run: on
+    // Nov. 27, 2026 it said 28 beside two Burgum filings holding 30 rows.
+    const announced = new Set<string | null | undefined>(urls);
+    const ownRows = periodicRows(o.transactions).filter((t) => announced.has(t.sourceUrl));
+    const newCount = ownRows.length || (o.lastIngestedNewCount ?? 0);
     if (newCount <= 0) continue; // ledger-only; no card (see JSDoc)
 
     // Prefer the exact rows the ingest added; fall back to the newest-date
@@ -255,7 +260,9 @@ export function selectDigestItems(
     // annual-report lane) is never a "new trade" here even when it is the
     // newest-dated row on file.
     const trades = periodicRows(
-      o.lastIngestedTrades ??
+      ownRows.length > 0
+        ? [...ownRows].sort((a, b) => ((a.date ?? "") < (b.date ?? "") ? 1 : -1))
+        : o.lastIngestedTrades ??
         [...o.transactions].sort((a, b) => ((a.date ?? "") < (b.date ?? "") ? 1 : -1))
     )
       .slice(0, MAX_TRADES_SHOWN)

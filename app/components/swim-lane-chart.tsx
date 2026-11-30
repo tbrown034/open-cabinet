@@ -791,7 +791,7 @@ export default function SwimLaneChart({
             >
               {tooltip.tx.type}
             </span>{" "}
-            · {tooltip.tx.amount ? amountRangeLabel(tooltip.tx.amount) : "Not ascertainable"}
+            · {tooltip.tx.amount ? amountRangeLabel(tooltip.tx.amount) : "No range stated"}
             {tooltip.tx.ticker && ` · ${tooltip.tx.ticker}`}
           </div>
           {tooltip.tx.lateFilingFlag && (

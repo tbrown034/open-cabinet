@@ -829,7 +829,7 @@
       "label": "Kevin-Warsh-06.25.2026-278T"
     }
   ],
-  "summary": "Warsh disclosed 65 transactions between May 27, 2026, and Aug. 3, 2026, consisting of 64 sales (estimated $47.3 million) and one purchase (estimated $175,000). Fifty-five of the 65 rows were sales of numbered series of THSDFS LLC; the rest were sales of Bessemer Venture Associates funds, Lansing Management Onshore LP, DCM Investments, Goat Growth Fund II LP and stakes in the startups Aven, Hebbia and Arcana Analytics. The single purchase was an exercise of vested Aven stock options, paired with a same-day sale of the resulting stock. Eleven sales, including the Aug. 3, 2026, sale of Arcana Analytics, fell in the filings’ largest reported range, $1,000,001 to $5,000,000. None of the 65 transactions were late-filed.",
+  "summary": "Warsh reported 71 transactions on 278-T periodic transaction reports, dated from May 27, 2026 to Sept. 18, 2026: 64 sales (estimated $47.3M) and 7 purchases (estimated $825K). None were flagged as filed late. The most recent 278-T filings, posted by OGE Nov. 11, 2026, account for 6 of these, dated from Aug. 11, 2026 to Sept. 18, 2026: 6 purchases. Estimates use the midpoint of each reported range.",
   "lastIngestedDate": "2026-11-13",
   "lastIngestedNewCount": 6,
   "lastIngestedTrades": [
@@ -921,9 +921,6 @@
   "confirmedDate": "2026-05-13",
   "tookOfficeDate": "2026-05-22",
   "party": "R",
-  "summarySource": "model",
-  "summaryModel": "claude-opus-4-8",
-  "summaryFactSha256": "364ccd454af6486aee01072b2ff853f29667f9c0c22a0676c724610a2ef99e87",
-  "summaryPublishedAt": "2026-09-11T15:05:17.948Z",
-  "summaryStaleSince": "2026-11-13"
+  "summarySource": "template",
+  "summaryFactSha256": "93be6501ec8480165e04fd79da3ef1c64cfd57942f80352410c21420fa4f9664"
 }

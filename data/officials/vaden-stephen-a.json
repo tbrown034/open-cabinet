@@ -318,7 +318,7 @@
       "notes": "Part7 endnote page16: transaction predates entry as USDA Deputy Secretary July2025; voluntarily over-reported for transparency."
     }
   ],
-  "summary": "Vaden reported 6 sales (est. $48K).",
+  "summary": "Vaden reported 6 transactions on 278-T periodic transaction reports, dated Feb. 10, 2026: 6 sales (estimated $48K). None were flagged as filed late. Another 18 were read from annual reports: 6 sales (estimated $73K) and 12 purchases (estimated $121K). Estimates use the midpoint of each reported range.",
   "party": "R",
   "sourceFilings": [
     {
@@ -337,5 +337,6 @@
   "lastIngestedDate": "2026-05-14",
   "lastIngestedNewCount": 6,
   "confirmedDate": "2025-06-10",
-  "summaryStaleSince": "2026-10-29"
+  "summarySource": "template",
+  "summaryFactSha256": "12c12c877826593bda0f0db6da089c393e4b11939f3ae18512a7747d77480922"
 }

@@ -33,7 +33,7 @@ const LAW_STEPS = [
     id: "late-filings",
     label: "Late filings",
     title: "Missing the deadline is common",
-    body: "A \"late filing\" means the official certified they knew about a trade for more than 30 days before reporting it. The penalty is a $200 fee (5 U.S.C. \u00A713106(d)) that attaches only when a report runs more than 30 days past due \u2014 flat, once per report, and waivable by the filer's agency. Business Insider's Conflicted Congress investigation identified at least 72 members of Congress violating the same deadline by 2022 and found the fee routinely waived there. In the executive branch, assessments surface only as reviewer notes on individual filings — President Trump's 2026 reports carry the annotation \"Filer paid late fee.\" Aggregate data is not published.",
+    body: "A \"late filing\" means the official certified they knew about a trade for more than 30 days before reporting it. The penalty is a $200 fee (5 U.S.C. \u00A713106(d)) that attaches only when a report runs more than 30 days past due \u2014 flat, once per report, and waivable by the filer's agency. Business Insider's Conflicted Congress investigation identified at least 72 members of Congress violating the same deadline by 2022 and found the fee routinely waived there. In the executive branch, assessments surface only as reviewer notes on individual filings — several of President Trump's reports carry a note that the filer paid late fees. Aggregate data is not published.",
   },
   {
     id: "consequences",
@@ -85,8 +85,8 @@ const BUILD_STEPS = [
   {
     id: "monitor",
     label: "Monitor",
-    title: "Daily monitoring, manual ingest",
-    body: "Every morning, a Vercel Cron job checks OGE and emails the owner when it finds a new filing. It does not import anything. The owner reviews the filing and starts the GitHub Actions import only if it belongs on the site.",
+    title: "Daily monitoring, human merge",
+    body: "Scheduled jobs check OGE every day. When a new filing posts, a job reads it, runs the checks and prepares a proposed update. A person reviews and merges that update before anything appears on the site.",
   },
   {
     id: "ai-role",

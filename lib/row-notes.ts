@@ -28,7 +28,7 @@ export function notesOf(tx: Pick<Transaction, "dateNote" | "typeNote" | "amountN
   else if (tx.date === null) out.push({ field: "date", text: "The filing prints no date for this row." });
   if (tx.typeNote) out.push({ field: "type", text: `The filing's type column reads "${tx.typeNote}".` });
   else if (tx.type === "Unstated") out.push({ field: "type", text: "The filing states no transaction type for this row." });
-  if (tx.amount === null) out.push({ field: "amount", text: tx.amountNote ? `The filing says: ${tx.amountNote}.` : "The filing states no value for this row." });
+  if (tx.amount === null) out.push({ field: "amount", text: tx.amountNote === "no amount printed" ? "The filing prints no amount for this row." : tx.amountNote ? `The filing says: ${tx.amountNote}.` : "The filing states no value for this row." });
   if (tx.notes) out.push({ field: "row", text: tx.notes });
   return out;
 }

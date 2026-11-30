@@ -25,8 +25,12 @@ export interface SummaryInput {
     /** Absent means "278-T" (lib/source-lane.ts). */
     sourceKind?: string;
     periodicStatus?: string;
+    sourceUrl?: string | null;
   }>;
+  sourceFilings?: Array<{ date: string; url: string; kind?: string }>;
 }
+
+type SummaryRow = NonNullable<SummaryInput["transactions"]>[number];
 import { createHash } from "crypto";
 
 // AP-style month names (Jan., Feb., March, April, May, June, July, Aug.,
@@ -135,34 +139,103 @@ export function computeStats(d: SummaryInput): Stats {
 }
 
 // ── DETERMINISTIC MODE ──
-export function buildDeterministic(s: Stats): string {
-  const parts: string[] = [];
-  const segments: string[] = [];
-  if (s.sales)
-    segments.push(
-      `${withCommas(s.sales)} sale${s.sales === 1 ? "" : "s"} (est. ${s.estSales})`
+/** "257 sales (estimated $19.1M) and 494 purchases (estimated $74.1M)" */
+function splitPhrase(rows: SummaryRow[], withEstimates: boolean): string {
+  const part = (label: string, plural: string, match: SummaryRow[]) => {
+    if (match.length === 0) return null;
+    const { estimate } = sumAmountEstimates(match);
+    const money = withEstimates && estimate > 0 ? ` (estimated ${fmtMoney(estimate)})` : "";
+    return `${withCommas(match.length)} ${match.length === 1 ? label : plural}${money}`;
+  };
+  const parts = [
+    part("sale", "sales", rows.filter((t) => t.type?.startsWith("Sale"))),
+    part("purchase", "purchases", rows.filter((t) => t.type === "Purchase")),
+    part("exchange", "exchanges", rows.filter((t) => t.type === "Exchange")),
+    part(
+      "row with no transaction type stated",
+      "rows with no transaction type stated",
+      rows.filter((t) => !t.type?.startsWith("Sale") && t.type !== "Purchase" && t.type !== "Exchange")
+    ),
+  ].filter((x): x is string => x !== null);
+  if (parts.length <= 1) return parts.join("");
+  return `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}`;
+}
+
+function dateSpan(rows: SummaryRow[]): string {
+  const dates = rows.map((t) => t.date).filter(Boolean).sort();
+  if (dates.length === 0) return "";
+  const [first, last] = [dates[0], dates[dates.length - 1]];
+  return first === last ? `dated ${apDate(first)}` : `dated from ${apDate(first)} to ${apDate(last)}`;
+}
+
+/**
+ * The summary computed from the rows: no model, so no approval and nothing
+ * to go stale. An ingest rewrites it every time (reconcileSummaryAfterIngest).
+ * 278-T rows and annual or termination rows are described apart, because
+ * only the first kind has a late column.
+ */
+export function buildDeterministic(d: SummaryInput): string {
+  const last = d.name.split(",")[0].trim();
+  const rows = (d.transactions ?? []).filter((t) => !t.historical);
+  const periodic = rows.filter((t) => (t.sourceKind ?? "278-T") === "278-T");
+  const out: string[] = [];
+  const n = (count: number, one: string, many: string) => `${withCommas(count)} ${count === 1 ? one : many}`;
+
+  if (periodic.length > 0) {
+    out.push(
+      `${last} reported ${n(periodic.length, "transaction", "transactions")} on 278-T periodic transaction reports, ` +
+        `${dateSpan(periodic)}: ${splitPhrase(periodic, true)}.`
     );
-  if (s.purchases)
-    segments.push(
-      `${withCommas(s.purchases)} purchase${s.purchases === 1 ? "" : "s"} (est. ${s.estPurchases})`
+    const late = periodic.filter((t) => t.lateFilingFlag).length;
+    out.push(
+      late === 0
+        ? periodic.length === 1
+          ? "It was not flagged as filed late."
+          : "None were flagged as filed late."
+        : `${periodic.length === 1 ? "It was" : late === periodic.length ? `All ${withCommas(late)} were` : `${withCommas(late)} of the ${withCommas(periodic.length)} ${late === 1 ? "was" : "were"}`} ` +
+            "flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report."
     );
-  if (s.exchanges)
-    segments.push(`${withCommas(s.exchanges)} exchange${s.exchanges === 1 ? "" : "s"}`);
-  parts.push(`${s.last} reported ${segments.join(" and ")}.`);
-  if (s.late > 0) {
-    parts.push(
-      `${withCommas(s.late)} of ${withCommas(s.periodic)} transactions on periodic reports were filed late.`
+    const noAmount = periodic.filter((t) => t.amount === null).length;
+    if (noAmount > 0) {
+      out.push(`${n(noAmount, "row states", "rows state")} no dollar range and ${noAmount === 1 ? "is" : "are"} not in the estimates.`);
+    }
+
+    // Newest posting date. Skipped when it is the only one (the sentence
+    // would repeat the first) or when a report posted that day has no row
+    // of its own, since the count would then describe only part of it.
+    const reports = (d.sourceFilings ?? []).filter((f) => (f.kind ?? "278-T") === "278-T" && f.date);
+    const day = (f: { date: string }) => f.date.slice(0, 10);
+    const newest = reports.map(day).sort().pop();
+    const latest = reports.filter((f) => day(f) === newest);
+    const rowsOf = (url: string) => periodic.filter((t) => t.sourceUrl === url);
+    const latestRows = latest.flatMap((f) => rowsOf(f.url));
+    if (newest && latestRows.length < periodic.length && latest.every((f) => rowsOf(f.url).length > 0)) {
+      const lateNew = latestRows.filter((t) => t.lateFilingFlag).length;
+      out.push(
+        `The most recent 278-T filing${latest.length === 1 ? "" : "s"}, posted by OGE ${apDate(newest)}, ` +
+          `account${latest.length === 1 ? "s" : ""} for ${withCommas(latestRows.length)} of these, ${dateSpan(latestRows)}: ${splitPhrase(latestRows, false)}` +
+          `${lateNew > 0 ? `, ${withCommas(lateNew)} flagged late` : ""}.`
+      );
+    }
+  }
+
+  const annual = rows.filter((t) => (t.sourceKind ?? "278-T") !== "278-T");
+  if (annual.length > 0) {
+    const kinds = new Set(annual.map((t) => t.sourceKind));
+    const noun = kinds.size > 1 ? "annual and termination reports" : kinds.has("termination-278e") ? "a termination report" : "annual reports";
+    const absent = annual.filter((t) => t.periodicStatus === "not-on-posted-278t").length;
+    out.push(
+      (periodic.length > 0 ? `Another ${withCommas(annual.length)} ${annual.length === 1 ? "was" : "were"}` : `${last} has ${n(annual.length, "transaction", "transactions")} on this site,`) +
+        ` read from ${noun}: ${splitPhrase(annual, true)}.` +
+        (absent === 0 ? "" : ` ${absent === annual.length ? "None" : `Of those, ${withCommas(absent)}`} ${absent === annual.length ? "were found" : absent === 1 ? "was not found" : "were not found"} on any posted 278-T.`)
     );
   }
-  if (s.annualLane > 0) {
-    parts.push(
-      `${withCommas(s.annualLane)} of the ${withCommas(s.total)} transactions were read from an annual or termination report` +
-        (s.annualNotOnPosted278t > 0
-          ? `, ${withCommas(s.annualNotOnPosted278t)} of them on no 278-T OGE had posted.`
-          : ".")
-    );
+  const history = (d.transactions ?? []).filter((t) => t.historical).length;
+  if (history > 0) {
+    out.push(`${n(history, "row", "rows")} from earlier reports ${history === 1 ? "is" : "are"} kept as history and left out of these totals.`);
   }
-  return parts.join(" ");
+  if (rows.some((t) => t.amount !== null)) out.push("Estimates use the midpoint of each reported range.");
+  return out.join(" ");
 }
 
 export function buildFactBlock(s: Stats, d: SummaryInput, extra?: string): string {

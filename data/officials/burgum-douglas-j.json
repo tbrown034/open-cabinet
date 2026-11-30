@@ -2112,7 +2112,7 @@
       "sourcePage": 8
     }
   ],
-  "summary": "Burgum reported 71 sales and 77 purchases and 5 exchanges across 153 transactions in 278-T filings tracked by Open Cabinet. 106 transactions were marked as filed late.",
+  "summary": "Burgum reported 183 transactions on 278-T periodic transaction reports, dated from Jan. 15, 2025 to July 24, 2026: 99 sales (estimated $22.5M), 79 purchases (estimated $2.9M) and 5 exchanges (estimated $641K). 108 of the 183 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. 1 row states no dollar range and is not in the estimates. The most recent 278-T filings, posted by OGE Nov. 26, 2026, account for 30 of these, dated from April 18, 2025 to July 24, 2026: 28 sales and 2 purchases, 2 flagged late. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-01-30",
   "party": "R",
   "sourceFilings": [
@@ -2554,5 +2554,6 @@
       }
     }
   ],
-  "summaryStaleSince": "2026-11-27"
+  "summarySource": "template",
+  "summaryFactSha256": "e1faca8c566d2d03b42b72c534b4be070caa1073929a03b61f16978705e94d0b"
 }

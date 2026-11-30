@@ -846,7 +846,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Kratsios disclosed 66 transactions dated Feb. 24, 2025 to July 1, 2026, comprising 39 purchases (estimated $3.8 million) and 27 sales (estimated $18.7 million), for an estimated cumulative total of $22.5 million. His largest single transaction was Scale AI vested stock options, valued in a reported range of $5,000,001 to $25,000,000. The most-traded assets were VTEB (12 transactions), MUB (11) and VIG (11). None of the 66 transactions were late-filed (0 percent).",
+  "summary": "Kratsios reported 74 transactions on 278-T periodic transaction reports, dated from Feb. 24, 2025 to Sept. 10, 2026: 31 sales (estimated $18.8M) and 43 purchases (estimated $3.9M). None were flagged as filed late. The most recent 278-T filing, posted by OGE Oct. 24, 2026, accounts for 8 of these, dated Sept. 10, 2026: 4 sales and 4 purchases. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-03-25",
   "party": "R",
   "sourceFilings": [
@@ -1039,5 +1039,6 @@
       }
     }
   ],
-  "summaryStaleSince": "2026-10-29"
+  "summarySource": "template",
+  "summaryFactSha256": "75a1d348d98bf87611a7752922d52f32d13aa764c83c5405e28fc83b9647ee4c"
 }

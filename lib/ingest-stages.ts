@@ -6,10 +6,10 @@
  * callers, so a fix in a stage reaches both.
  */
 import { readFile, writeFile, mkdir } from "fs/promises";
-import { createWriteStream, existsSync, statSync } from "fs";
+import { existsSync, renameSync, rmSync, statSync, writeFileSync } from "fs";
+import { tmpdir } from "os";
 import { execFileSync } from "node:child_process";
 import path from "path";
-import https from "https";
 import { splitPdfIfNeeded, type ParseUnit } from "./pdf/chunks";
 import {
   parsePdf,
@@ -153,33 +153,17 @@ export function sleep(ms: number) {
   return new Promise((r) => setTimeout(r, ms));
 }
 
-function downloadFile(url: string, dest: string): Promise<void> {
-  return new Promise((resolve, reject) => {
-    const file = createWriteStream(dest);
-    https
-      .get(url, { headers: { "User-Agent": "OpenCabinet/1.0" } }, (res) => {
-        if (res.statusCode === 301 || res.statusCode === 302) {
-          file.close();
-          if (res.headers.location) {
-            downloadFile(res.headers.location, dest).then(resolve, reject);
-          } else {
-            reject(new Error("Redirect with no location"));
-          }
-          return;
-        }
-        if (res.statusCode !== 200) {
-          file.close();
-          reject(new Error(`HTTP ${res.statusCode}`));
-          return;
-        }
-        res.pipe(file);
-        file.on("finish", () => {
-          file.close();
-          resolve();
-        });
-      })
-      .on("error", reject);
-  });
+/** A complete PDF or an error, never a partial file: OGE has served HTML
+ * with status 200, and a connection cut mid-download used to end the
+ * process quietly with exit 0 (red team, Nov. 30, 2026). */
+export async function downloadPdf(url: string, dest: string, timeoutMs = 180_000): Promise<void> {
+  const res = await fetch(url, { headers: { "User-Agent": "OpenCabinet/1.0" }, signal: AbortSignal.timeout(timeoutMs) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const bytes = Buffer.from(await res.arrayBuffer());
+  const looksWhole = bytes.subarray(0, 1024).includes("%PDF-") && bytes.subarray(-4096).includes("%%EOF");
+  if (!looksWhole) throw new Error(`download is not a complete PDF (${bytes.length} bytes, ${res.headers.get("content-type") ?? "no type"})`);
+  writeFileSync(`${dest}.part`, bytes);
+  renameSync(`${dest}.part`, dest);
 }
 
 export function pdfFilenameFromUrl(url: string): string {
@@ -195,7 +179,7 @@ export async function ensurePdf(url: string): Promise<string> {
   const dest = path.join(PDF_DIR, filename);
   if (existsSync(dest) && statSync(dest).size > 5000) return dest;
   console.log(`    Downloading ${filename}...`);
-  await downloadFile(url, dest);
+  await downloadPdf(url, dest);
   return dest;
 }
 
@@ -428,6 +412,18 @@ export async function fetchFiling(
   filing: FilingForIngest
 ): Promise<{ pdfPath: string; sha256: string }> {
   const pdfPath = await ensurePdf(filing.pdfUrl);
+  // PDFs are stored by file name. A report OGE reposts under a new address
+  // with the same name must be compared with what is on disk, or the old
+  // rows would be read as the new report.
+  const fresh = path.join(tmpdir(), `open-cabinet-${process.pid}.pdf`);
+  try {
+    await downloadPdf(filing.pdfUrl, fresh);
+    if (sha256File(fresh) !== sha256File(pdfPath)) {
+      throw new FilingHeldError(path.basename(pdfPath), "OGE's file has the same name as one already saved but different contents; it may be a corrected repost");
+    }
+  } finally {
+    rmSync(fresh, { force: true });
+  }
   await scanPdfForFeeAnnotation(pdfPath, filing.pdfUrl, slug);
   const sizeKb = (statSync(pdfPath).size / 1024).toFixed(0);
   console.log(`  [${slug}] parsing ${path.basename(pdfPath)} (${sizeKb} KB)`);
@@ -734,6 +730,19 @@ export function mergeRows(
     return c;
   };
   const current = countKeys(official.transactions as ParsedTransaction[]);
+  // A new 278-T row equal to an annual-report row is not "already here": the
+  // annual row says it was found on no posted 278-T and has no late flag.
+  // Replacing it is a person's call, so it never merges silently.
+  const annualKeys = new Set(
+    (official.transactions as Array<ParsedTransaction & { sourceKind?: string }>)
+      .filter((tx) => (tx.sourceKind ?? "278-T") !== "278-T")
+      .map(txKey)
+  );
+  for (const tx of perFilingParses.flat()) {
+    if (annualKeys.has(txKey(tx))) {
+      throw new Error(`${tx.description} ${tx.date} on a new 278-T matches a row read from an annual or termination report; a person decides which row stays`);
+    }
+  }
   const target = new Map(current);
   for (const filingTxs of perFilingParses) {
     for (const [key, n] of countKeys(filingTxs)) {

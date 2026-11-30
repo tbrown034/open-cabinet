@@ -56,7 +56,7 @@ import { registryDisplayName } from "../lib/asset-registry";
 import { loadAssetReference } from "../lib/asset-reference";
 import { sharesAssetWord } from "../lib/reverify-diff";
 import { periodicStatusFor } from "../lib/source-lane";
-import { buildDeterministic, computeStats } from "../lib/summary-facts";
+import { buildDeterministic } from "../lib/summary-facts";
 import { reconcileSummaryAfterIngest } from "../lib/summary-review";
 import type { OfficialData, PeriodicStatus, SourceFiling, SourceKind, Transaction, TransactionType } from "../lib/types";
 
@@ -399,10 +399,9 @@ function main() {
     );
 
     const updated: OfficialData = { ...official, transactions: merged, sourceFilings };
-    // The deterministic template is used only when the official has no
-    // summary at all; an existing summary is never overwritten, and one
-    // whose facts moved is marked stale for a person to refresh.
-    const template = buildDeterministic(computeStats(updated as Parameters<typeof computeStats>[0]));
+    // A template summary is rewritten from the merged rows. Prose is never
+    // overwritten; prose whose facts moved is marked stale.
+    const template = buildDeterministic(updated as Parameters<typeof buildDeterministic>[0]);
     const reconciled = reconcileSummaryAfterIngest(
       updated as unknown as Parameters<typeof reconcileSummaryAfterIngest>[0],
       template,

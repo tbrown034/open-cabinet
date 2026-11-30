@@ -30,7 +30,7 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Bondi reported 2 sales of Trump Media & Technology Group (DJT) holdings, both dated April 2, 2025 and estimated at $3.4M combined. Neither transaction was flagged as filed late.",
+  "summary": "Bondi reported 2 transactions on 278-T periodic transaction reports, dated April 2, 2025: 2 sales (estimated $3.4M). None were flagged as filed late. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-02-04",
   "party": "R",
   "departedDate": "2026-04-02",
@@ -47,5 +47,7 @@
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/102E39A4A731A68785258C8A002C7208/$FILE/Pam-Bondi-05.05.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summarySource": "template",
+  "summaryFactSha256": "65c12c1bc64f0a5b6ba6914e8d8fd4c9b2fc1b21aa736333c17d01c07ee628d3"
 }

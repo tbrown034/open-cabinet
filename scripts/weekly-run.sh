@@ -47,9 +47,14 @@ run() { # run <label> <command...>: record a failure and keep going
   if ! "$@" >>"$LOG" 2>&1; then FAILED+=("$label"); echo "   FAILED" | tee -a "$LOG"; fi
 }
 
-run "ingest" pnpm ingest-filings --ceiling "$CEILING"
+ONLY=()
+[ -n "${ONLY_FILE:-}" ] && ONLY=(--only "$ONLY_FILE")
+# The outcome file is the proof the ingest reached its end.
+export RESULT_DIR="${RESULT_DIR:-$(mktemp -d -t open-cabinet-result)}"
+run "ingest" pnpm ingest-filings --ceiling "$CEILING" ${ONLY[@]+"${ONLY[@]}"}
+if [ ${#FAILED[@]} -eq 0 ] && [ ! -f "$RESULT_DIR/outcome.json" ]; then FAILED+=("ingest did not finish"); fi
+outcome() { [ -f "$RESULT_DIR/outcome.json" ] && node -e 'const o=JSON.parse(require("fs").readFileSync(process.argv[1]));const v=process.argv[2];console.log(v==="added"?o.added:v==="heldCount"?o.held.length:(o[v]||[]).map(x=>"- "+(x.reason?x.pdfUrl+": "+x.reason:x)).join("\n"))' "$RESULT_DIR/outcome.json" "$1"; }
 
-if [ ${#FAILED[@]} -gt 0 ] && [ -n "${RESULT_DIR:-}" ]; then touch "$RESULT_DIR/ingest-failed"; fi
 
 # A failed ingest is never "nothing new", and a hold lives in data/meta.
 if [ ${#FAILED[@]} -eq 0 ] && [ -z "$(git status --porcelain data)" ]; then
@@ -70,11 +75,16 @@ run "validate"           pnpm validate
 run "tests"              pnpm test
 run "typecheck"          pnpm typecheck
 run "lint"               pnpm lint
+run "build"              pnpm build
 
 # What a person reads before merging.
+git add -N data/officials
 ADDED="$(git diff --numstat -- data/officials | awk '{printf "- %s: +%s -%s lines\n", $3, $1, $2}')"
 BASELINE="$(git diff -U0 -- data/meta/regression-baseline.json | grep '^[+-] ' || true)"
-HELD="$(grep -iE 'held for a person|HELD' "$LOG" | head -20 || true)"
+HELD="$(outcome held)"
+HELD_COUNT="$(outcome heldCount)"
+NOTICES="$(outcome notices)"
+PROBLEMS="$(outcome failed)"
 SPEND_AFTER="$(cat data/meta/spend-ledger.json)"
 
 BODY="$(cat <<EOF
@@ -91,24 +101,32 @@ $BASELINE
 **Held for a person**
 ${HELD:-Nothing held.}
 
+**Read but not added**
+${NOTICES:-Every row read was new.}
+
+**Not processed**
+${PROBLEMS:-Every filing was processed.}
+
 **Checks**
 ${FAILED[*]:+FAILED: ${FAILED[*]}}
-$([ ${#FAILED[@]} -eq 0 ] && echo "All passed: validate, row-count baseline (growth only), tests, typecheck, lint.")
+$([ ${#FAILED[@]} -eq 0 ] && echo "All passed: ingest, validate, row-count baseline (growth only), tests, typecheck, lint, build.")
 
 **Model spend ledger after this run**
 \`\`\`
 $SPEND_AFTER
 \`\`\`
 
-Summaries are not rewritten by this run; the stale-summary banner covers them.
+Summaries written by the template are current. Any written as prose is marked behind if its facts moved.
 The subscriber digest is not sent by this run; send it from /admin.
 EOF
 )"
 
 TITLE="OGE ingest $TODAY"
+[ "${HELD_COUNT:-0}" -gt 0 ] && TITLE="$TITLE ($HELD_COUNT held for you)"
+[ "$(outcome added)" = "0" ] && FAILED+=("nothing added")
 [ ${#FAILED[@]} -gt 0 ] && TITLE="HOLD: $TITLE (${FAILED[*]} failed)"
 
-if [ -n "${RESULT_DIR:-}" ]; then
+if [ "$BRANCH" = "(detached)" ]; then
   printf '%s\n' "$BODY" > "$RESULT_DIR/body"
 fi
 git add -A data public README.md

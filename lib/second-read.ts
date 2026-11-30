@@ -284,11 +284,13 @@ export async function secondReadFiling(input: {
       }
       if (!result) throw new Error("no result");
       cost += result.tokenUsage.estimatedCostUsd;
-      if (input.onSpend) await input.onSpend(result.tokenUsage.estimatedCostUsd);
       transactions = result.transactions;
       // Preserve the response, including invalid rows, for diagnosis and
       // free replay. Validation below runs on both fresh and cached reads.
       writeParseCache(unit.path, keyInput, result);
+      // After the write: a spend brake throws, and must not discard a read
+      // that was paid for.
+      if (input.onSpend) await input.onSpend(result.tokenUsage.estimatedCostUsd);
       input.onProgress?.();
     }
     rowsSecond += transactions.length;

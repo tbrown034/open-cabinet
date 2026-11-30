@@ -89,7 +89,7 @@
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B410FFBD2E16727285258C8D002C7DC5/$FILE/Robert-F-Kennedy-Jr-05.09.2025-278T.pdf"
     }
   ],
-  "summary": "Kennedy reported 7 sales (est. $80K) and 2 purchases (est. $16K). Traded assets included ASML, AMZN, AAPL, UBER, ZS, among others. 7 of 9 transactions were flagged as filed late.",
+  "summary": "Kennedy reported 9 transactions on 278-T periodic transaction reports, dated from Jan. 4, 2025 to April 4, 2025: 7 sales (estimated $81K) and 2 purchases (estimated $16K). 7 of the 9 were flagged as filed late, meaning the filing says notification of the trade was received more than 30 days before the report. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-02-13",
   "party": "R",
   "sourceFilings": [
@@ -98,5 +98,7 @@
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B410FFBD2E16727285258C8D002C7DC5/$FILE/Robert-F-Kennedy-Jr-05.09.2025-278T.pdf",
       "label": "278-T"
     }
-  ]
+  ],
+  "summarySource": "template",
+  "summaryFactSha256": "0ec7129f0409b284094896b8dfd0e4c8140a369d918d712e920f570b4ff1abf6"
 }
