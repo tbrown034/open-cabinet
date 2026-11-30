@@ -22,13 +22,23 @@ TODAY="$(date +%F)"
 BRANCH="auto/ingest-$TODAY"
 LOG="$(mktemp -t open-cabinet-weekly)"
 
-if [ -n "$(git status --porcelain)" ]; then
+# The same-day clone may hold untracked caches from a run that broke after
+# paying for a read; they are kept so the retry does not pay again.
+UNTRACKED="-unormal"
+[ "${RUN_BRANCH:-}" = "detached" ] && UNTRACKED="-uno"
+if [ -n "$(git status --porcelain $UNTRACKED)" ]; then
   echo "Working tree has uncommitted changes. Commit or stash them first." >&2
   exit 1
 fi
 
+# RUN_BRANCH=detached: scripts/same-day-ingest.mjs already checked out the
+# commit to build on, and pushes and opens the pull request itself.
+if [ "${RUN_BRANCH:-}" = "detached" ]; then
+  BRANCH="(detached)"
+else
 git fetch --quiet origin
 git switch --quiet -c "$BRANCH" origin/main || { echo "Branch $BRANCH already exists." >&2; exit 1; }
+fi
 
 FAILED=()
 run() { # run <label> <command...>: record a failure and keep going
@@ -37,12 +47,14 @@ run() { # run <label> <command...>: record a failure and keep going
   if ! "$@" >>"$LOG" 2>&1; then FAILED+=("$label"); echo "   FAILED" | tee -a "$LOG"; fi
 }
 
-SPEND_BEFORE="$(cat data/meta/spend-ledger.json)"
 run "ingest" pnpm ingest-filings --ceiling "$CEILING"
 
-if [ -z "$(git status --porcelain data/officials data/review)" ]; then
+if [ ${#FAILED[@]} -gt 0 ] && [ -n "${RESULT_DIR:-}" ]; then touch "$RESULT_DIR/ingest-failed"; fi
+
+# A failed ingest is never "nothing new", and a hold lives in data/meta.
+if [ ${#FAILED[@]} -eq 0 ] && [ -z "$(git status --porcelain data)" ]; then
   echo "Nothing new to publish and nothing held."
-  git switch --quiet - && git branch --quiet -D "$BRANCH"
+  [ "$BRANCH" = "(detached)" ] || { git switch --quiet - && git branch --quiet -D "$BRANCH"; }
   exit 0
 fi
 
@@ -57,6 +69,7 @@ run "row-count baseline" pnpm test:data --rebaseline
 run "validate"           pnpm validate
 run "tests"              pnpm test
 run "typecheck"          pnpm typecheck
+run "lint"               pnpm lint
 
 # What a person reads before merging.
 ADDED="$(git diff --numstat -- data/officials | awk '{printf "- %s: +%s -%s lines\n", $3, $1, $2}')"
@@ -65,7 +78,7 @@ HELD="$(grep -iE 'held for a person|HELD' "$LOG" | head -20 || true)"
 SPEND_AFTER="$(cat data/meta/spend-ledger.json)"
 
 BODY="$(cat <<EOF
-Weekly OGE ingest, $TODAY. Merging this deploys it.
+OGE ingest, $TODAY. Merging this deploys it.
 
 **Official files changed**
 $ADDED
@@ -80,7 +93,7 @@ ${HELD:-Nothing held.}
 
 **Checks**
 ${FAILED[*]:+FAILED: ${FAILED[*]}}
-$([ ${#FAILED[@]} -eq 0 ] && echo "All passed: validate, row-count baseline (growth only), tests, typecheck.")
+$([ ${#FAILED[@]} -eq 0 ] && echo "All passed: validate, row-count baseline (growth only), tests, typecheck, lint.")
 
 **Model spend ledger after this run**
 \`\`\`
@@ -92,11 +105,16 @@ The subscriber digest is not sent by this run; send it from /admin.
 EOF
 )"
 
-TITLE="Weekly OGE ingest $TODAY"
+TITLE="OGE ingest $TODAY"
 [ ${#FAILED[@]} -gt 0 ] && TITLE="HOLD: $TITLE (${FAILED[*]} failed)"
 
+if [ -n "${RESULT_DIR:-}" ]; then
+  printf '%s\n' "$BODY" > "$RESULT_DIR/body"
+fi
 git add -A data public README.md
-git commit --quiet -m "$TITLE" -m "$BODY"
+git commit --quiet --allow-empty -m "$TITLE" -m "$BODY" || exit 1
+# Written last: its presence tells the caller the commit exists.
+[ -n "${RESULT_DIR:-}" ] && printf '%s\n' "$TITLE" > "$RESULT_DIR/title"
 echo "$BODY"
 echo
 echo "Committed on $BRANCH. Full log: $LOG"
@@ -109,5 +127,5 @@ if [ "$PUSH" -eq 1 ]; then
     gh pr create --title "$TITLE" --body "$BODY"
   fi
 fi
-git switch --quiet -
+[ "$BRANCH" = "(detached)" ] || git switch --quiet -
 [ ${#FAILED[@]} -eq 0 ]
