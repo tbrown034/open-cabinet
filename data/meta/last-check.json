@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-11-27T17:02:03.394Z",
+  "lastChecked": "2026-12-03T14:33:37.001Z",
   "knownFilingUrls": [
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/024D876AAE518C5085258CEB006E7E2E/$FILE/Donald-J-Trump-08.12.2025-278T(2)%20AMENDED.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/026D1034BC6C312785258E9A002DB7CB/$FILE/Scott-A-Kupor-09.21.2026-278T.pdf",
@@ -38,6 +38,7 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2DA8F217908CB8BC85258CDB002C8F7D/$FILE/Michael-J-Kratsios-07.25.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2DC3DD386173222E85258E4D002D8CD0/$FILE/Frank-J-Bisignano-07.07.2026-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/322B8A28DB21CC9285258CFD002C0D0B/$FILE/Donald%20J.%20Trump%209.3.25%20278-T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/369A503ADD28202C85258C8C002C7CE7/$FILE/Michael-J-Kratsios-05.11.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3A9FB168C78ABC2885258DCC002DDC8D/$FILE/Eric-Scott-Turner-01.16.2026-278T.pdf",
@@ -141,6 +142,7 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FED6F4F51D33882F85258C8A002C760E/$FILE/Sean-Duffy-04.23.2025-278T.pdf"
   ],
   "knownFilingsByOfficial": {
+    "Clayton, Walter J": 1,
     "Burgum, Douglas J": 8,
     "Zeldin, Lee": 3,
     "Trump, Donald J.": 21,
@@ -182,21 +184,12 @@
   },
   "newFilings": [
     {
-      "name": "Burgum, Douglas J",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
-      "docDate": "2026-11-26T04:18:03",
-      "agency": "Department of The Interior",
-      "title": "Secretary",
+      "name": "Clayton, Walter J",
+      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "docDate": "2026-12-03T04:18:08",
+      "agency": "Office of Director of National Intelligence",
+      "title": "Director",
       "level": "Level I",
-      "status": "imported"
-    },
-    {
-      "name": "Trump, Donald J.",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
-      "docDate": "2026-11-19T04:19:55",
-      "agency": "White House Office",
-      "title": "President",
-      "level": "n/a",
       "status": "imported"
     }
   ],

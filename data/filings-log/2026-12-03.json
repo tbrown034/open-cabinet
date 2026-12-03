@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "slug": "clayton-walter-j",
+      "name": "Clayton, Walter J",
+      "title": "Director",
+      "agency": "Office of Director of National Intelligence",
+      "newCount": 115,
+      "primaryFilingUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "postedDate": "2026-12-03",
+      "filingUrls": [
+        "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf"
+      ],
+      "trades": [
+        {
+          "description": "Wells Fargo",
+          "ticker": null,
+          "type": "Sale",
+          "amount": "$15,001-$50,000",
+          "date": "2026-10-21",
+          "lateFilingFlag": false
+        },
+        {
+          "description": "Visa Inc.",
+          "ticker": null,
+          "type": "Sale",
+          "amount": "$15,001-$50,000",
+          "date": "2026-10-21",
+          "lateFilingFlag": false
+        },
+        {
+          "description": "Verizon Communications",
+          "ticker": null,
+          "type": "Sale",
+          "amount": "$1,001-$15,000",
+          "date": "2026-10-21",
+          "lateFilingFlag": false
+        },
+        {
+          "description": "Verisign, Inc.",
+          "ticker": null,
+          "type": "Sale",
+          "amount": "$1,001-$15,000",
+          "date": "2026-10-21",
+          "lateFilingFlag": false
+        },
+        {
+          "description": "Valero Energy Corp",
+          "ticker": null,
+          "type": "Sale",
+          "amount": "$1,001-$15,000",
+          "date": "2026-10-21",
+          "lateFilingFlag": false
+        },
+        {
+          "description": "Transdigm Group Incorporated",
+          "ticker": null,
+          "type": "Sale",
+          "amount": "$1,001-$15,000",
+          "date": "2026-10-21",
+          "lateFilingFlag": false
+        }
+      ],
+      "newOfficial": true
+    }
+  ],
+  "alsoNew": [
+    {
+      "name": "Burgum, Douglas J",
+      "slug": "burgum-douglas-j",
+      "title": "Secretary",
+      "agency": "Department of the Interior",
+      "newTradeCount": 28,
+      "postedDate": "2026-11-26"
+    },
+    {
+      "name": "Zeldin, Lee",
+      "slug": "zeldin-lee",
+      "title": "Administrator",
+      "agency": "Environmental Protection Agency",
+      "newTradeCount": 1,
+      "postedDate": "2026-11-21"
+    },
+    {
+      "name": "Trump, Donald J.",
+      "slug": "trump-donald-j",
+      "title": "President of the United States",
+      "agency": "Executive Office of the President",
+      "newTradeCount": 751,
+      "postedDate": "2026-11-19"
+    }
+  ],
+  "trackedOfficialCount": 38
+}

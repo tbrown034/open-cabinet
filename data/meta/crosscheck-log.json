@@ -1,7 +1,7 @@
 {
   "version": 1,
   "checkerVersion": "2026-09-06.1",
-  "generatedAt": "2026-11-27T17:02:25.352Z",
+  "generatedAt": "2026-12-03T14:33:34.342Z",
   "entries": [
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/EC797C6A3CC5ABA085258DD4002D9D81/$FILE/Bryan-Bedford-02.27.2026-278T.pdf",
@@ -549,6 +549,29 @@
         "printed rows with no model row of the same type, date, amount and late flag: 98, 99, 100"
       ],
       "parseRecord": "current"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "slug": "clayton-walter-j",
+      "filingDate": "2026-12-03",
+      "pdfFile": "Walter-J-Clayton-11.01.2026-278T.pdf",
+      "pdfSha256": "3bbb8879fe08a585a1d2e2c858d66f4b764c267359ec66d49199a036bb45a894",
+      "candidateSha256": "fcfa9e8a3218c3179f3c8eb0e0b20deb12346a68c4518de1c252e34b6a3fd601",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 115,
+      "publishedRows": 115,
+      "parseRecord": "current",
+      "checkedAt": "2026-12-03T14:33:34.342Z"
     },
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7D4E0C157D5EAD7085258C1D00320572/$FILE/Deanne-Criswell-12.19.2024-278T.pdf",
