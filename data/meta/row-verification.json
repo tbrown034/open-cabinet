@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T20:51:41.024Z",
+  "generatedAt": "2026-12-05T14:33:26.355Z",
   "generatedBy": "scripts/build-row-verification.ts",
   "checkerVersion": "2026-09-06.1",
   "annualLane": {
@@ -8,9 +8,9 @@
     "rows": 21298
   },
   "summary": {
-    "rows": 35386,
+    "rows": 35513,
     "byState": {
-      "checked": 35137,
+      "checked": 35264,
       "human_verified": 213,
       "deterministic_agree": 0,
       "two_models_agree": 36,
@@ -23,7 +23,7 @@
       "0": 0,
       "1": 0,
       "2": 36,
-      "3": 35350
+      "3": 35477
     }
   },
   "rows": {
@@ -12151,6 +12151,2306 @@
         "name": "agree"
       }
     },
+    "adb66cf7418b1af671087e28": {
+      "id": "adb66cf7418b1af671087e28",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "314c155ed8128e0df7d9c037": {
+      "id": "314c155ed8128e0df7d9c037",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "e01ee777c806a8704473d63e": {
+      "id": "e01ee777c806a8704473d63e",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d4231994b6b4fb02b068263f": {
+      "id": "d4231994b6b4fb02b068263f",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "6c30d6e487d8221fd7356bee": {
+      "id": "6c30d6e487d8221fd7356bee",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "51e21de6afa1fb776b57f253": {
+      "id": "51e21de6afa1fb776b57f253",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "b16bb7490529b019d7fa7aba": {
+      "id": "b16bb7490529b019d7fa7aba",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "1220cddbd9d249b379d5f1e1": {
+      "id": "1220cddbd9d249b379d5f1e1",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "4719180d2fb4bf15f4ed4d3a": {
+      "id": "4719180d2fb4bf15f4ed4d3a",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "2db0e2de94325fef1b9560d9": {
+      "id": "2db0e2de94325fef1b9560d9",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "a38038a4ace5c5c51b607913": {
+      "id": "a38038a4ace5c5c51b607913",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "57d374f9922b4451ad3dc16b": {
+      "id": "57d374f9922b4451ad3dc16b",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "54c9d53e311df4730daa669d": {
+      "id": "54c9d53e311df4730daa669d",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "57784c5cb7231bb0e2f1906e": {
+      "id": "57784c5cb7231bb0e2f1906e",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d02a3734058054bda1290a7c": {
+      "id": "d02a3734058054bda1290a7c",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "038340d257aed4a4b5b6ee74": {
+      "id": "038340d257aed4a4b5b6ee74",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "622e73ae1dd0c31a87a8398b": {
+      "id": "622e73ae1dd0c31a87a8398b",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "9c84cdc82674945957bc61d9": {
+      "id": "9c84cdc82674945957bc61d9",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "689f3503f268bc46a19165cf": {
+      "id": "689f3503f268bc46a19165cf",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "7c8b99588604b22e06ac0d13": {
+      "id": "7c8b99588604b22e06ac0d13",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "c587a5a3bc8f53ada9bf97d1": {
+      "id": "c587a5a3bc8f53ada9bf97d1",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "72df23394e5d72d5d5aac766": {
+      "id": "72df23394e5d72d5d5aac766",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "e098f9b959f554652d678f6f": {
+      "id": "e098f9b959f554652d678f6f",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "012b6c6393d1148732768ef9": {
+      "id": "012b6c6393d1148732768ef9",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "5936e91cd36126cb7adcc98c": {
+      "id": "5936e91cd36126cb7adcc98c",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "a4754fadcfc51089663faffe": {
+      "id": "a4754fadcfc51089663faffe",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "bfba38fa3cd00f2cc09dada7": {
+      "id": "bfba38fa3cd00f2cc09dada7",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "e3183dfb67d772dbbceb827a": {
+      "id": "e3183dfb67d772dbbceb827a",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "ae88f69cab04b99907eeb1eb": {
+      "id": "ae88f69cab04b99907eeb1eb",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "db915b36895a994d11ae1d86": {
+      "id": "db915b36895a994d11ae1d86",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "3e16f7fccc01cfba1cfdf343": {
+      "id": "3e16f7fccc01cfba1cfdf343",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "522060ef2776b3b54cfaf461": {
+      "id": "522060ef2776b3b54cfaf461",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "58273e53a39a95d6b60ad149": {
+      "id": "58273e53a39a95d6b60ad149",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "0a42807f2535be03f56c06a8": {
+      "id": "0a42807f2535be03f56c06a8",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "390085391895a0942571807a": {
+      "id": "390085391895a0942571807a",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "cacc1cad84133d8fbf7b2328": {
+      "id": "cacc1cad84133d8fbf7b2328",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "f19482d1231fe282a80f1ddb": {
+      "id": "f19482d1231fe282a80f1ddb",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "eb548a22445cc5fb5a25782f": {
+      "id": "eb548a22445cc5fb5a25782f",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "f58ed41edfa347916ec5252d": {
+      "id": "f58ed41edfa347916ec5252d",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "a42455862459e9fb4fc5e890": {
+      "id": "a42455862459e9fb4fc5e890",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "71f142e47bc84e585a4f7758": {
+      "id": "71f142e47bc84e585a4f7758",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "0c5d8ec27495da2ebae39a34": {
+      "id": "0c5d8ec27495da2ebae39a34",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d6e1ebfc8a3ae321ae21cc1f": {
+      "id": "d6e1ebfc8a3ae321ae21cc1f",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "7334fc6ddd2bb8480164eba1": {
+      "id": "7334fc6ddd2bb8480164eba1",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "f76d8f48a6f74000051e89d3": {
+      "id": "f76d8f48a6f74000051e89d3",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "fcce54646cfd6ea83a03b9e7": {
+      "id": "fcce54646cfd6ea83a03b9e7",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "eb5cf68c7d04db2f388f2eeb": {
+      "id": "eb5cf68c7d04db2f388f2eeb",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "cf87148fd47afab3e5bb9ea6": {
+      "id": "cf87148fd47afab3e5bb9ea6",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "e9373071b63434d9d0f4270e": {
+      "id": "e9373071b63434d9d0f4270e",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "11edd924635099f484a1d3fc": {
+      "id": "11edd924635099f484a1d3fc",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "cf5e17133623c2c5da3b86e2": {
+      "id": "cf5e17133623c2c5da3b86e2",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "1169203043258694ebadf350": {
+      "id": "1169203043258694ebadf350",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "baebde3770c24a3277124c2d": {
+      "id": "baebde3770c24a3277124c2d",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "3d0b4da955ec92ee2e04a6c7": {
+      "id": "3d0b4da955ec92ee2e04a6c7",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "e0d2625017e11b7e0b1e88e5": {
+      "id": "e0d2625017e11b7e0b1e88e5",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "732bf3f36c06a388a7c9cd01": {
+      "id": "732bf3f36c06a388a7c9cd01",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "59a5c658c8e1e56590407670": {
+      "id": "59a5c658c8e1e56590407670",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d1c4ca3eded55f7a87ba8cfc": {
+      "id": "d1c4ca3eded55f7a87ba8cfc",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "757a2bc4ef9d507f1a02b900": {
+      "id": "757a2bc4ef9d507f1a02b900",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "fd69ea1fc842ab2020e444a8": {
+      "id": "fd69ea1fc842ab2020e444a8",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "84e5a45d2cdc441f08f26702": {
+      "id": "84e5a45d2cdc441f08f26702",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "7cc773b71d7ed486054502c0": {
+      "id": "7cc773b71d7ed486054502c0",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "4c8a53c9934ff42a934a7633": {
+      "id": "4c8a53c9934ff42a934a7633",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "b5a50abd00e95171e2554bf9": {
+      "id": "b5a50abd00e95171e2554bf9",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "4c5691181e970c8ce4e82a06": {
+      "id": "4c5691181e970c8ce4e82a06",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "0a2b5006b62a2076455b70c8": {
+      "id": "0a2b5006b62a2076455b70c8",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "50f1a1c461a9b4b697f61981": {
+      "id": "50f1a1c461a9b4b697f61981",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "12b050af272c5a88df1bfa91": {
+      "id": "12b050af272c5a88df1bfa91",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "5ad57ec0a811537482f466eb": {
+      "id": "5ad57ec0a811537482f466eb",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "f66c2fda5d565286710410e7": {
+      "id": "f66c2fda5d565286710410e7",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "a2d21c4227078051174e9d01": {
+      "id": "a2d21c4227078051174e9d01",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "829f27cd22162d58315ec487": {
+      "id": "829f27cd22162d58315ec487",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "b2b1e5f2621ffd074e71e45a": {
+      "id": "b2b1e5f2621ffd074e71e45a",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d75fe5c1b1a85b801c006855": {
+      "id": "d75fe5c1b1a85b801c006855",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "08bf3f9bfabec44da59cdfc3": {
+      "id": "08bf3f9bfabec44da59cdfc3",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "77850a96eb00fc661665bdb6": {
+      "id": "77850a96eb00fc661665bdb6",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "c74abf3f809503a03c41e7e0": {
+      "id": "c74abf3f809503a03c41e7e0",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "2f7576ab6f2c23b7ad388d49": {
+      "id": "2f7576ab6f2c23b7ad388d49",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "cbb7e21c7b5021023db8e17b": {
+      "id": "cbb7e21c7b5021023db8e17b",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "4c6012aa8a6122f7a8c76af6": {
+      "id": "4c6012aa8a6122f7a8c76af6",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "15bb29b12a63c88e4a07a09e": {
+      "id": "15bb29b12a63c88e4a07a09e",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d13b314c2f0d3b2df6060292": {
+      "id": "d13b314c2f0d3b2df6060292",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "fe541910c9ab9d63a6832bc2": {
+      "id": "fe541910c9ab9d63a6832bc2",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "f2cbc240269d91ebd1f5fbc9": {
+      "id": "f2cbc240269d91ebd1f5fbc9",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "e361f88267c53b82ae5302f9": {
+      "id": "e361f88267c53b82ae5302f9",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "754852d4e7080ae565c8e5e7": {
+      "id": "754852d4e7080ae565c8e5e7",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "76d58b110bd261f3da41a275": {
+      "id": "76d58b110bd261f3da41a275",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "6f886673c34d8c10a3214c2a": {
+      "id": "6f886673c34d8c10a3214c2a",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "39292fcd6479405e83e0de17": {
+      "id": "39292fcd6479405e83e0de17",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "dc6c7a9b709a7a01eb882245": {
+      "id": "dc6c7a9b709a7a01eb882245",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "c8c5a51f227b33c88636bd38": {
+      "id": "c8c5a51f227b33c88636bd38",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "306f7bdf6479d3b2ade3d2ac": {
+      "id": "306f7bdf6479d3b2ade3d2ac",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "5e5800accd5593d29c53c5a0": {
+      "id": "5e5800accd5593d29c53c5a0",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "5ec304363eafefe012ee28e1": {
+      "id": "5ec304363eafefe012ee28e1",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "839f124a8a92411b33d9cdcb": {
+      "id": "839f124a8a92411b33d9cdcb",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "22e3abbf8075f67b84e4a44f": {
+      "id": "22e3abbf8075f67b84e4a44f",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "4f342660bc45320ec1cddd64": {
+      "id": "4f342660bc45320ec1cddd64",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "229340b6f15edbc2bac80613": {
+      "id": "229340b6f15edbc2bac80613",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "cdeb891d59aaeb295d444e2d": {
+      "id": "cdeb891d59aaeb295d444e2d",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "e4e087fefb8582f27a6754d3": {
+      "id": "e4e087fefb8582f27a6754d3",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "aba3976c621ea8eeb177e31e": {
+      "id": "aba3976c621ea8eeb177e31e",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "3865a518cd2bf401bbf9f108": {
+      "id": "3865a518cd2bf401bbf9f108",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "bf7133f683aba7424e4a7edc": {
+      "id": "bf7133f683aba7424e4a7edc",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "155d77cbed52d08136b2cc2b": {
+      "id": "155d77cbed52d08136b2cc2b",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "77650b0aa51da00eae3edbef": {
+      "id": "77650b0aa51da00eae3edbef",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "3fe0082ad3fa29bc104ebde3": {
+      "id": "3fe0082ad3fa29bc104ebde3",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "9a02ced17cb4d1532a0646e9": {
+      "id": "9a02ced17cb4d1532a0646e9",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "ea4e6b0e09f7fa5b09ff4b2c": {
+      "id": "ea4e6b0e09f7fa5b09ff4b2c",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "c16d8201036a30ae456548c1": {
+      "id": "c16d8201036a30ae456548c1",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "78d80f681507720c28708188": {
+      "id": "78d80f681507720c28708188",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "bdb9d7d20dea2f648dc694d4": {
+      "id": "bdb9d7d20dea2f648dc694d4",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "3183a7c19791bb85be144c31": {
+      "id": "3183a7c19791bb85be144c31",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "a3fdda54cdc3c58823d224a0": {
+      "id": "a3fdda54cdc3c58823d224a0",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "80f503be61510f2e31d626f0": {
+      "id": "80f503be61510f2e31d626f0",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "12ecfe81c3da0dba19629607": {
+      "id": "12ecfe81c3da0dba19629607",
+      "slug": "clayton-walter-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
     "31b6c58a924f0cccc6cc49f0": {
       "id": "31b6c58a924f0cccc6cc49f0",
       "slug": "criswell-deanne",
@@ -22597,6 +24897,106 @@
         "name": "agree"
       }
     },
+    "79c4e0d7cddf8f7c7f9d9a9b": {
+      "id": "79c4e0d7cddf8f7c7f9d9a9b",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "78ba775378a4864a99dfad0b": {
+      "id": "78ba775378a4864a99dfad0b",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "cac123876cb4fd206f58ba25": {
+      "id": "cac123876cb4fd206f58ba25",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "aabdb03d955b86fdb4301ab9": {
+      "id": "aabdb03d955b86fdb4301ab9",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "56a12cba84e47e9d56718b35": {
+      "id": "56a12cba84e47e9d56718b35",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
     "faba9bb2af0a3f8ddc0e8b24": {
       "id": "faba9bb2af0a3f8ddc0e8b24",
       "slug": "kratsios-michael-j",
@@ -24072,6 +26472,66 @@
         "model2": "none",
         "session": "none",
         "audit": "confirm",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d1c3a25aac6312bf1b0784a6": {
+      "id": "d1c3a25aac6312bf1b0784a6",
+      "slug": "kupor-scott-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "337a35afa36c08ff4ac17fdc": {
+      "id": "337a35afa36c08ff4ac17fdc",
+      "slug": "kupor-scott-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.97,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "1a4ff2811d3cb5498f11352d": {
+      "id": "1a4ff2811d3cb5498f11352d",
+      "slug": "kupor-scott-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.97,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
         "human": null,
         "implausible": [],
         "name": "agree"
@@ -43758,6 +46218,86 @@
         "model2": "none",
         "session": "none",
         "audit": "confirm",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "f01a7369f62ea0f06901c047": {
+      "id": "f01a7369f62ea0f06901c047",
+      "slug": "phelan-christopher",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d389ab18fba226f7d1d1eb95": {
+      "id": "d389ab18fba226f7d1d1eb95",
+      "slug": "phelan-christopher",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "ef0d18654ff121c788b8fd1f": {
+      "id": "ef0d18654ff121c788b8fd1f",
+      "slug": "phelan-christopher",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "18e3131242a8fcd56c12e513": {
+      "id": "18e3131242a8fcd56c12e513",
+      "slug": "phelan-christopher",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
         "human": null,
         "implausible": [],
         "name": "agree"

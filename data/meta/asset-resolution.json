@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T20:51:42.318Z",
+  "generatedAt": "2026-12-05T14:33:27.456Z",
   "generatedBy": "scripts/build-asset-resolution.ts",
   "sources": {
     "nasdaqlisted.txt": {
@@ -17,12 +17,12 @@
     }
   },
   "summary": {
-    "rows": 35386,
+    "rows": 35513,
     "byType": {
-      "common_stock": 31201,
+      "common_stock": 31322,
       "mutual_fund": 440,
-      "etf": 878,
-      "private": 400,
+      "etf": 883,
+      "private": 401,
       "municipal_bond": 1865,
       "crypto": 10,
       "option": 15,
@@ -31,32 +31,32 @@
       "treasury": 14
     },
     "byTier": {
-      "T1": 27613,
-      "n/a": 3307,
-      "none": 3528,
-      "T2": 938
+      "T1": 27727,
+      "n/a": 3308,
+      "none": 3538,
+      "T2": 940
     },
     "byRule": {
-      "R1 filed ticker, corroborated": 1124,
+      "R1 filed ticker, corroborated": 1132,
       "typed mutual_fund: no stock ticker": 440,
-      "no exact match": 3225,
-      "R1 filed ETF symbol, every distinctive word in the listing": 147,
+      "no exact match": 3234,
+      "R1 filed ETF symbol, every distinctive word in the listing": 149,
       "R6 filed ticker, uncorroborated": 277,
-      "typed private: no stock ticker": 400,
+      "typed private: no stock ticker": 401,
       "typed municipal_bond: no stock ticker": 1865,
-      "R3 exact name, both lists agree": 23370,
+      "R3 exact name, both lists agree": 23474,
       "typed crypto: no stock ticker": 10,
       "R2 dictionary": 2785,
       "typed option: no stock ticker": 15,
       "R3 exact name + printed share class": 187,
-      "ambiguous: name maps to several symbols": 294,
-      "R4 exact name, one list only": 242,
+      "ambiguous: name maps to several symbols": 295,
+      "R4 exact name, one list only": 243,
+      "R5 truncated name is a unique prefix": 416,
       "typed corporate_note: no stock ticker": 320,
       "R2 dictionary, class differs": 4,
       "typed preferred: no stock ticker": 243,
       "R1 refused: symbol names a non-stock listing": 1,
       "typed treasury: no stock ticker": 14,
-      "R5 truncated name is a unique prefix": 415,
       "R0 exception": 8
     }
   },
@@ -8981,6 +8981,1804 @@
       ],
       "slug": "chavez-deremer-lori"
     },
+    "adb66cf7418b1af671087e28": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ACCENTURE",
+      "resolvedTicker": "ACN",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"ACCENTURE\" = \"Accenture plc Class A Ordinary Shares (Ireland)\" (N)",
+        "SEC: \"Accenture plc\" CIK 1467373"
+      ],
+      "candidates": [
+        "ACN"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "314c155ed8128e0df7d9c037": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ADVANCED MICRO DEVICES",
+      "resolvedTicker": "AMD",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"ADVANCED MICRO DEVICES\" = \"Advanced Micro Devices, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"ADVANCED MICRO DEVICES INC\" CIK 2488"
+      ],
+      "candidates": [
+        "AMD"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "e01ee777c806a8704473d63e": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ALPHABET",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "ambiguous: name maps to several symbols",
+      "evidence": [
+        "Nasdaq: GOOG, GOOGL; SEC: GOOGL, GOOG"
+      ],
+      "candidates": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "d4231994b6b4fb02b068263f": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "AMAZON",
+      "resolvedTicker": "AMZN",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"AMAZON\" = \"Amazon.com, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"AMAZON COM INC\" CIK 1018724"
+      ],
+      "candidates": [
+        "AMZN"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "6c30d6e487d8221fd7356bee": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "AMER EXPRESS",
+      "resolvedTicker": "AXP",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"AMERICAN EXPRESS\" = \"American Express Company Common Stock\" (N)",
+        "SEC: \"AMERICAN EXPRESS CO\" CIK 4962"
+      ],
+      "candidates": [
+        "AXP"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "51e21de6afa1fb776b57f253": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "AMPHENOL",
+      "resolvedTicker": "APH",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"AMPHENOL CORP\" = \"Amphenol Corporation Common Stock\" (N)",
+        "SEC: \"AMPHENOL CORP /DE/\" CIK 820313"
+      ],
+      "candidates": [
+        "APH"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "b16bb7490529b019d7fa7aba": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ANALOG DEVICES",
+      "resolvedTicker": "ADI",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"ANALOG DEVICES INC\" = \"Analog Devices, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"ANALOG DEVICES INC\" CIK 6281"
+      ],
+      "candidates": [
+        "ADI"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "1220cddbd9d249b379d5f1e1": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "APA",
+      "resolvedTicker": "APA",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"APA CORP\" = \"APA Corporation - Common Stock\" (Nasdaq)",
+        "SEC: \"APA Corp\" CIK 1841666"
+      ],
+      "candidates": [
+        "APA"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "4719180d2fb4bf15f4ed4d3a": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "APPLE",
+      "resolvedTicker": "AAPL",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"APPLE INC\" = \"Apple Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"Apple Inc.\" CIK 320193"
+      ],
+      "candidates": [
+        "AAPL"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "2db0e2de94325fef1b9560d9": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "APPLIED MATERIALS",
+      "resolvedTicker": "AMAT",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"APPLIED MATERIALS INC\" = \"Applied Materials, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"APPLIED MATERIALS INC /DE\" CIK 6951"
+      ],
+      "candidates": [
+        "AMAT"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "a38038a4ace5c5c51b607913": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ARISTA NETWORKS",
+      "resolvedTicker": "ANET",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"ARISTA NETWORKS INC\" = \"Arista Networks, Inc. Common Stock\" (N)",
+        "SEC: \"Arista Networks, Inc.\" CIK 1596532"
+      ],
+      "candidates": [
+        "ANET"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "57d374f9922b4451ad3dc16b": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "AT T",
+      "resolvedTicker": "T",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"AT AND T\" = \"AT&T Inc.\" (N)",
+        "SEC: \"AT&T INC.\" CIK 732717"
+      ],
+      "candidates": [
+        "T"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "54c9d53e311df4730daa669d": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "AUTODESK",
+      "resolvedTicker": "ADSK",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"AUTODESK INC\" = \"Autodesk, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"Autodesk, Inc.\" CIK 769397"
+      ],
+      "candidates": [
+        "ADSK"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "57784c5cb7231bb0e2f1906e": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "AXON ENTERPRISE",
+      "resolvedTicker": "AXON",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"AXON ENTERPRISE INC\" = \"Axon Enterprise, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"AXON ENTERPRISE, INC.\" CIK 1069183"
+      ],
+      "candidates": [
+        "AXON"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "d02a3734058054bda1290a7c": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "BAKER HUGHES",
+      "resolvedTicker": "BKR",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"BAKER HUGHES CO\" = \"Baker Hughes Company - Common Stock\" (Nasdaq)",
+        "SEC: \"Baker Hughes Co\" CIK 1701605"
+      ],
+      "candidates": [
+        "BKR"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "038340d257aed4a4b5b6ee74": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "BANK OF AMERICA",
+      "resolvedTicker": "BAC",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"BANK OF AMERICA\" = \"Bank of America Corporation Common Stock\" (N)",
+        "SEC: \"BANK OF AMERICA CORP /DE/\" CIK 70858"
+      ],
+      "candidates": [
+        "BAC"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "622e73ae1dd0c31a87a8398b": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "BLACKROCK FUNDING",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "clayton-walter-j"
+    },
+    "9c84cdc82674945957bc61d9": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "BLACKSTONE",
+      "resolvedTicker": "BX",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"BLACKSTONE GROUP INC\" = \"Blackstone Inc. Common Stock\" (N)",
+        "SEC: \"Blackstone Inc.\" CIK 1393818"
+      ],
+      "candidates": [
+        "BX"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "689f3503f268bc46a19165cf": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "BOEING",
+      "resolvedTicker": "BA",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"BOEING CO\" = \"Boeing Company (The) Common Stock\" (N)",
+        "SEC: \"BOEING CO\" CIK 12927"
+      ],
+      "candidates": [
+        "BA"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "7c8b99588604b22e06ac0d13": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "BROADCOM",
+      "resolvedTicker": "AVGO",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"BROADCOM INC\" = \"Broadcom Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"Broadcom Inc.\" CIK 1730168"
+      ],
+      "candidates": [
+        "AVGO"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "c587a5a3bc8f53ada9bf97d1": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CADENCE DESIGN SYSTEMS",
+      "resolvedTicker": "CDNS",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CADENCE DESIGN SYSTEMS INC\" = \"Cadence Design Systems, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"CADENCE DESIGN SYSTEMS INC\" CIK 813672"
+      ],
+      "candidates": [
+        "CDNS"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "72df23394e5d72d5d5aac766": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CAPITAL ONE",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "clayton-walter-j"
+    },
+    "e098f9b959f554652d678f6f": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CHARLES SCHWAB",
+      "resolvedTicker": null,
+      "tier": "T2",
+      "rule": "R4 exact name, one list only",
+      "evidence": [
+        "Nasdaq \"Charles Schwab Corporation (The) Common Stock\" -> SCHW; the other list has no exact match"
+      ],
+      "candidates": [
+        "SCHW"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "012b6c6393d1148732768ef9": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CHARTER COMM",
+      "resolvedTicker": "CHTR",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CHARTER COMMUNICATIONS INC\" = \"Charter Communications, Inc. - Class A Common Stock\" (Nasdaq)",
+        "SEC: \"CHARTER COMMUNICATIONS, INC. /MO/\" CIK 1091667"
+      ],
+      "candidates": [
+        "CHTR"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "5936e91cd36126cb7adcc98c": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CHEVRON",
+      "resolvedTicker": "CVX",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CHEVRON CORP\" = \"Chevron Corporation Common Stock\" (N)",
+        "SEC: \"CHEVRON CORP\" CIK 93410"
+      ],
+      "candidates": [
+        "CVX"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "a4754fadcfc51089663faffe": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CINTAS",
+      "resolvedTicker": "CTAS",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CINTAS CORPORATION\" = \"Cintas Corporation - Common Stock\" (Nasdaq)",
+        "SEC: \"CINTAS CORP\" CIK 723254"
+      ],
+      "candidates": [
+        "CTAS"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "bfba38fa3cd00f2cc09dada7": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CISCO SYSTEMS",
+      "resolvedTicker": "CSCO",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CISCO SYSTEMS\" = \"Cisco Systems, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"CISCO SYSTEMS, INC.\" CIK 858877"
+      ],
+      "candidates": [
+        "CSCO"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "e3183dfb67d772dbbceb827a": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CITIGROUP",
+      "resolvedTicker": "C",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CITIGROUP\" = \"Citigroup, Inc. Common Stock\" (N)",
+        "SEC: \"CITIGROUP INC\" CIK 831001"
+      ],
+      "candidates": [
+        "C"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "ae88f69cab04b99907eeb1eb": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CME INVESTMENT",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "clayton-walter-j"
+    },
+    "db915b36895a994d11ae1d86": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "COGNIZANT TECHNOLOGY SOLUTIONS",
+      "resolvedTicker": "CTSH",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"COGNIZANT TECHNOLOGY SOLUTIONS CORP\" = \"Cognizant Technology Solutions Corporation - Class A Common Stock\" (Nasdaq)",
+        "SEC: \"COGNIZANT TECHNOLOGY SOLUTIONS CORP\" CIK 1058290"
+      ],
+      "candidates": [
+        "CTSH"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "3e16f7fccc01cfba1cfdf343": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "COMCAST VOTING",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "clayton-walter-j"
+    },
+    "522060ef2776b3b54cfaf461": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CONOCOPHILLIPS",
+      "resolvedTicker": "COP",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CONOCOPHILLIPS\" = \"ConocoPhillips Common Stock\" (N)",
+        "SEC: \"CONOCOPHILLIPS\" CIK 1163165"
+      ],
+      "candidates": [
+        "COP"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "58273e53a39a95d6b60ad149": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CORNING",
+      "resolvedTicker": "GLW",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CORNING INCORPORATED\" = \"Corning Incorporated Common Stock\" (N)",
+        "SEC: \"CORNING INC /NY\" CIK 24741"
+      ],
+      "candidates": [
+        "GLW"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "0a42807f2535be03f56c06a8": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CORPAY",
+      "resolvedTicker": "CPAY",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CORPAY\" = \"Corpay, Inc. Common Stock\" (N)",
+        "SEC: \"CORPAY, INC.\" CIK 1175454"
+      ],
+      "candidates": [
+        "CPAY"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "390085391895a0942571807a": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "CROWDSTRIKE",
+      "resolvedTicker": "CRWD",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"CROWDSTRIKE HOLDINGS INC\" = \"CrowdStrike Holdings, Inc. - Class A Common Stock\" (Nasdaq)",
+        "SEC: \"CrowdStrike Holdings, Inc.\" CIK 1535527"
+      ],
+      "candidates": [
+        "CRWD"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "cacc1cad84133d8fbf7b2328": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "DEVON ENERGY",
+      "resolvedTicker": "DVN",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"DEVON ENERGY CORPORATION\" = \"Devon Energy Corporation Common Stock\" (N)",
+        "SEC: \"DEVON ENERGY CORP/DE\" CIK 1090012"
+      ],
+      "candidates": [
+        "DVN"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "f19482d1231fe282a80f1ddb": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "EATON",
+      "resolvedTicker": "ETN",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"EATON CORP PLC\" = \"Eaton Corporation, PLC Ordinary Shares\" (N)",
+        "SEC: \"Eaton Corp plc\" CIK 1551182"
+      ],
+      "candidates": [
+        "ETN"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "eb548a22445cc5fb5a25782f": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "EMERSON ELECTRIC",
+      "resolvedTicker": "EMR",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"EMERSON ELECTRIC CO\" = \"Emerson Electric Company Common Stock\" (N)",
+        "SEC: \"EMERSON ELECTRIC CO\" CIK 32604"
+      ],
+      "candidates": [
+        "EMR"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "f58ed41edfa347916ec5252d": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "EOG RESOURCES",
+      "resolvedTicker": "EOG",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"EOG RESOURCES INC\" = \"EOG Resources, Inc. Common Stock\" (N)",
+        "SEC: \"EOG RESOURCES INC\" CIK 821189"
+      ],
+      "candidates": [
+        "EOG"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "a42455862459e9fb4fc5e890": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "EPAM SYSTEMS",
+      "resolvedTicker": "EPAM",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"EPAM SYSTEMS INC\" = \"EPAM Systems, Inc. Common Stock\" (N)",
+        "SEC: \"EPAM Systems, Inc.\" CIK 1352010"
+      ],
+      "candidates": [
+        "EPAM"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "71f142e47bc84e585a4f7758": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "EQT",
+      "resolvedTicker": "EQT",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"EQT CORPORATION\" = \"EQT Corporation Common Stock\" (N)",
+        "SEC: \"EQT Corp\" CIK 33213"
+      ],
+      "candidates": [
+        "EQT"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "0c5d8ec27495da2ebae39a34": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "EXXON MOBIL",
+      "resolvedTicker": "XOM",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"EXXON MOBIL CORP\" = \"ExxonMobil Holdings Corporation Common Stock\" (N)",
+        "SEC: \"ExxonMobil Holdings Corp\" CIK 2115436"
+      ],
+      "candidates": [
+        "XOM"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "d6e1ebfc8a3ae321ae21cc1f": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "F5",
+      "resolvedTicker": "FFIV",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"F5 INC\" = \"F5, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"F5, INC.\" CIK 1048695"
+      ],
+      "candidates": [
+        "FFIV"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "7334fc6ddd2bb8480164eba1": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "FISERV",
+      "resolvedTicker": "FISV",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"FISERV\" = \"Fiserv, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"FISERV INC\" CIK 798354"
+      ],
+      "candidates": [
+        "FISV"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "f76d8f48a6f74000051e89d3": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "FORTINET",
+      "resolvedTicker": "FTNT",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"FORTINET INC\" = \"Fortinet, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"Fortinet, Inc.\" CIK 1262039"
+      ],
+      "candidates": [
+        "FTNT"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "fcce54646cfd6ea83a03b9e7": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "FORTIVE",
+      "resolvedTicker": "FTV",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"FORTIVE CORPORATION\" = \"Fortive Corporation Common Stock\" (N)",
+        "SEC: \"Fortive Corp\" CIK 1659166"
+      ],
+      "candidates": [
+        "FTV"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "eb5cf68c7d04db2f388f2eeb": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "FREEPORT MCMORAN",
+      "resolvedTicker": "FCX",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"FREEPORT MCMORAN INC\" = \"Freeport-McMoRan, Inc. Common Stock\" (N)",
+        "SEC: \"FREEPORT-MCMORAN INC\" CIK 831259"
+      ],
+      "candidates": [
+        "FCX"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "cf87148fd47afab3e5bb9ea6": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "GENL DYNAMICS",
+      "resolvedTicker": "GD",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"GENERAL DYNAMICS CORP\" = \"General Dynamics Corporation Common Stock\" (N)",
+        "SEC: \"GENERAL DYNAMICS CORP\" CIK 40533"
+      ],
+      "candidates": [
+        "GD"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "e9373071b63434d9d0f4270e": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "HALLIBURTON",
+      "resolvedTicker": "HAL",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"HALLIBURTON CO\" = \"Halliburton Company Common Stock\" (N)",
+        "SEC: \"HALLIBURTON CO\" CIK 45012"
+      ],
+      "candidates": [
+        "HAL"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "11edd924635099f484a1d3fc": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "HEWLETT PACKARD ENTERPRISE",
+      "resolvedTicker": "HPE",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"HEWLETT PACKARD ENTERPRISE CO\" = \"Hewlett Packard Enterprise Company Common Stock\" (N)",
+        "SEC: \"Hewlett Packard Enterprise Co\" CIK 1645590"
+      ],
+      "candidates": [
+        "HPE"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "cf5e17133623c2c5da3b86e2": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "HONEYWELL INTL",
+      "resolvedTicker": "HON",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"HONEYWELL INTL. INC\" = \"Honeywell International Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"HONEYWELL INTERNATIONAL INC\" CIK 773840"
+      ],
+      "candidates": [
+        "HON"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "1169203043258694ebadf350": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "HOWMET AEROSPACE",
+      "resolvedTicker": "HWM",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"HOWMET AEROSPACE INC\" = \"Howmet Aerospace Inc. Common Stock\" (N)",
+        "SEC: \"Howmet Aerospace Inc.\" CIK 4281"
+      ],
+      "candidates": [
+        "HWM"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "baebde3770c24a3277124c2d": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "HUBBELL",
+      "resolvedTicker": "HUBB",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"HUBBELL INCORPORATED\" = \"Hubbell Inc Common Stock\" (N)",
+        "SEC: \"HUBBELL INC\" CIK 48898"
+      ],
+      "candidates": [
+        "HUBB"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "3d0b4da955ec92ee2e04a6c7": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "INTEL",
+      "resolvedTicker": "INTC",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"INTEL CORP\" = \"Intel Corporation - Common Stock\" (Nasdaq)",
+        "SEC: \"INTEL CORP\" CIK 50863"
+      ],
+      "candidates": [
+        "INTC"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "e0d2625017e11b7e0b1e88e5": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "INTERCONTINENTAL EXCHANGE",
+      "resolvedTicker": "ICE",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"INTERCONTINENTAL EXCHANGE INC\" = \"Intercontinental Exchange Inc. Common Stock\" (N)",
+        "SEC: \"Intercontinental Exchange, Inc.\" CIK 1571949"
+      ],
+      "candidates": [
+        "ICE"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "732bf3f36c06a388a7c9cd01": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "INTL BUSINESS MACHINES",
+      "resolvedTicker": "IBM",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"INTL BUSINESS MACHINES CORP\" = \"International Business Machines Corporation Common Stock\" (N)",
+        "SEC: \"INTERNATIONAL BUSINESS MACHINES CORP\" CIK 51143"
+      ],
+      "candidates": [
+        "IBM"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "59a5c658c8e1e56590407670": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "INTUIT",
+      "resolvedTicker": "INTU",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"INTUIT INC\" = \"Intuit Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"INTUIT INC.\" CIK 896878"
+      ],
+      "candidates": [
+        "INTU"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "d1c4ca3eded55f7a87ba8cfc": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "JP MORGAN CHASE",
+      "resolvedTicker": "JPM",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"JP MORGAN CHASE\" = \"JP Morgan Chase & Co. Common Stock\" (N)",
+        "SEC: \"JPMORGAN CHASE & CO\" CIK 19617"
+      ],
+      "candidates": [
+        "JPM"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "757a2bc4ef9d507f1a02b900": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "KEYSIGHT TECHNOLOGIES",
+      "resolvedTicker": "KEYS",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"KEYSIGHT TECHNOLOGIES INC\" = \"Keysight Technologies Inc. Common Stock\" (N)",
+        "SEC: \"Keysight Technologies, Inc.\" CIK 1601046"
+      ],
+      "candidates": [
+        "KEYS"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "fd69ea1fc842ab2020e444a8": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "KINDER MORGAN CLASS P",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "clayton-walter-j"
+    },
+    "84e5a45d2cdc441f08f26702": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "KKR",
+      "resolvedTicker": "KKR",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"KKR AND CO. INC\" = \"KKR & Co. Inc. Common Stock\" (N)",
+        "SEC: \"KKR & Co. Inc.\" CIK 1404912"
+      ],
+      "candidates": [
+        "KKR"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "7cc773b71d7ed486054502c0": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "KLA",
+      "resolvedTicker": "KLAC",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"KLA CORP\" = \"KLA Corporation  - Common Stock\" (Nasdaq)",
+        "SEC: \"KLA CORP\" CIK 319201"
+      ],
+      "candidates": [
+        "KLAC"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "4c8a53c9934ff42a934a7633": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "L3 HARRIS",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "clayton-walter-j"
+    },
+    "b5a50abd00e95171e2554bf9": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "LAM RESEARCH",
+      "resolvedTicker": "LRCX",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"LAM RESEARCH CORPORATION\" = \"Lam Research Corporation - Common Stock\" (Nasdaq)",
+        "SEC: \"LAM RESEARCH CORP\" CIK 707549"
+      ],
+      "candidates": [
+        "LRCX"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "4c5691181e970c8ce4e82a06": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "LOCKHEED MARTIN",
+      "resolvedTicker": "LMT",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"LOCKHEED MARTIN\" = \"Lockheed Martin Corporation Common Stock\" (N)",
+        "SEC: \"LOCKHEED MARTIN CORP\" CIK 936468"
+      ],
+      "candidates": [
+        "LMT"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "0a2b5006b62a2076455b70c8": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MARATHON PETE",
+      "resolvedTicker": "MPC",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MARATHON PETROLEUM\" = \"Marathon Petroleum Corporation Common Stock\" (N)",
+        "SEC: \"Marathon Petroleum Corp\" CIK 1510295"
+      ],
+      "candidates": [
+        "MPC"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "50f1a1c461a9b4b697f61981": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MARVELL TECHNOLOGY",
+      "resolvedTicker": "MRVL",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MARVELL TECHNOLOGY INC\" = \"Marvell Technology, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"Marvell Technology, Inc.\" CIK 1835632"
+      ],
+      "candidates": [
+        "MRVL"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "12b050af272c5a88df1bfa91": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MASTERCARD",
+      "resolvedTicker": "MA",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MASTERCARD\" = \"Mastercard Incorporated Common Stock\" (N)",
+        "SEC: \"Mastercard Inc\" CIK 1141391"
+      ],
+      "candidates": [
+        "MA"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "5ad57ec0a811537482f466eb": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "META PLATFORMS",
+      "resolvedTicker": "META",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"META PLATFORMS INC\" = \"Meta Platforms, Inc. - Class A Common Stock\" (Nasdaq)",
+        "SEC: \"Meta Platforms, Inc.\" CIK 1326801"
+      ],
+      "candidates": [
+        "META"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "f66c2fda5d565286710410e7": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MICROCHIP TECHNOLOGY",
+      "resolvedTicker": "MCHP",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MICROCHIP TECHNOLOGY INC\" = \"Microchip Technology Incorporated - Common Stock\" (Nasdaq)",
+        "SEC: \"MICROCHIP TECHNOLOGY INC\" CIK 827054"
+      ],
+      "candidates": [
+        "MCHP"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "a2d21c4227078051174e9d01": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MICRON TECHNOLOGY",
+      "resolvedTicker": "MU",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MICRON TECHNOLOGY INC\" = \"Micron Technology, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"MICRON TECHNOLOGY INC\" CIK 723125"
+      ],
+      "candidates": [
+        "MU"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "829f27cd22162d58315ec487": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MICROSOFT",
+      "resolvedTicker": "MSFT",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MICROSOFT\" = \"Microsoft Corporation - Common Stock\" (Nasdaq)",
+        "SEC: \"MICROSOFT CORP\" CIK 789019"
+      ],
+      "candidates": [
+        "MSFT"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "b2b1e5f2621ffd074e71e45a": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MONOLITHIC POWER SYSTEMS",
+      "resolvedTicker": "MPWR",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MONOLITHIC POWER SYSTEMS INC\" = \"Monolithic Power Systems, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"MONOLITHIC POWER SYSTEMS, INC.\" CIK 1280452"
+      ],
+      "candidates": [
+        "MPWR"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "d75fe5c1b1a85b801c006855": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MOODYS",
+      "resolvedTicker": "MCO",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MOODYS CORPORATION\" = \"Moody's Corporation Common Stock\" (N)",
+        "SEC: \"MOODYS CORP /DE/\" CIK 1059556"
+      ],
+      "candidates": [
+        "MCO"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "08bf3f9bfabec44da59cdfc3": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MORGAN STANLEY",
+      "resolvedTicker": "MS",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MORGAN STANLEY\" = \"Morgan Stanley Common Stock\" (N)",
+        "SEC: \"MORGAN STANLEY\" CIK 895421"
+      ],
+      "candidates": [
+        "MS"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "77850a96eb00fc661665bdb6": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MOTOROLA SOLUTIONS",
+      "resolvedTicker": "MSI",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MOTOROLA SOLUTIONS INC\" = \"Motorola Solutions, Inc. Common Stock\" (N)",
+        "SEC: \"Motorola Solutions, Inc.\" CIK 68505"
+      ],
+      "candidates": [
+        "MSI"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "c74abf3f809503a03c41e7e0": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "MSCI",
+      "resolvedTicker": "MSCI",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"MSCI\" = \"MSCI Inc. Common Stock\" (N)",
+        "SEC: \"MSCI Inc.\" CIK 1408198"
+      ],
+      "candidates": [
+        "MSCI"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "2f7576ab6f2c23b7ad388d49": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "NASDAQ",
+      "resolvedTicker": "NDAQ",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"NASDAQ INC\" = \"Nasdaq, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"NASDAQ, INC.\" CIK 1120193"
+      ],
+      "candidates": [
+        "NDAQ"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "cbb7e21c7b5021023db8e17b": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "NETAPP",
+      "resolvedTicker": "NTAP",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"NETAPP INC\" = \"NetApp, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"NetApp, Inc.\" CIK 1002047"
+      ],
+      "candidates": [
+        "NTAP"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "4c6012aa8a6122f7a8c76af6": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "NEWMONT",
+      "resolvedTicker": "NEM",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"NEWMONT CORP\" = \"Newmont Corporation\" (N)",
+        "SEC: \"NEWMONT Corp /DE/\" CIK 1164727"
+      ],
+      "candidates": [
+        "NEM"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "15bb29b12a63c88e4a07a09e": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "NORTHERN TRUST",
+      "resolvedTicker": "NTRS",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"NORTHERN TRUST\" = \"Northern Trust Corporation - Common Stock\" (Nasdaq)",
+        "SEC: \"NORTHERN TRUST CORP\" CIK 73124"
+      ],
+      "candidates": [
+        "NTRS"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "d13b314c2f0d3b2df6060292": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "NORTHRUP GRUMMAN",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "clayton-walter-j"
+    },
+    "fe541910c9ab9d63a6832bc2": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "NVIDIA",
+      "resolvedTicker": "NVDA",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"NVIDIA CORP\" = \"NVIDIA Corporation - Common Stock\" (Nasdaq)",
+        "SEC: \"NVIDIA CORP\" CIK 1045810"
+      ],
+      "candidates": [
+        "NVDA"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "f2cbc240269d91ebd1f5fbc9": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "NXP SEMICOND",
+      "resolvedTicker": null,
+      "tier": "T2",
+      "rule": "R5 truncated name is a unique prefix",
+      "evidence": [
+        "\"NXP SEMICOND\" is a prefix of \"NXP Semiconductors N.V. - Common Stock\" (NXPI) and of no other listing"
+      ],
+      "candidates": [
+        "NXPI"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "e361f88267c53b82ae5302f9": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ONEOK",
+      "resolvedTicker": "OKE",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"ONEOK INC\" = \"ONEOK, Inc. Common Stock\" (N)",
+        "SEC: \"ONEOK INC /NEW/\" CIK 1039684"
+      ],
+      "candidates": [
+        "OKE"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "754852d4e7080ae565c8e5e7": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ORACLE",
+      "resolvedTicker": "ORCL",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"ORACLE CORP\" = \"Oracle Corporation Common Stock\" (N)",
+        "SEC: \"ORACLE CORP\" CIK 1341439"
+      ],
+      "candidates": [
+        "ORCL"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "76d58b110bd261f3da41a275": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "PALANTIR",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "clayton-walter-j"
+    },
+    "6f886673c34d8c10a3214c2a": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "PALO ALTO NETWORKS",
+      "resolvedTicker": "PANW",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"PALO ALTO NETWORKS INC\" = \"Palo Alto Networks, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"Palo Alto Networks Inc\" CIK 1327567"
+      ],
+      "candidates": [
+        "PANW"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "39292fcd6479405e83e0de17": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "PAYPAL",
+      "resolvedTicker": "PYPL",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"PAYPAL\" = \"PayPal Holdings, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"PayPal Holdings, Inc.\" CIK 1633917"
+      ],
+      "candidates": [
+        "PYPL"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "dc6c7a9b709a7a01eb882245": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "PHILLIPS 66",
+      "resolvedTicker": "PSX",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"PHILLIPS 66\" = \"Phillips 66 Common Stock\" (N)",
+        "SEC: \"Phillips 66\" CIK 1534701"
+      ],
+      "candidates": [
+        "PSX"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "c8c5a51f227b33c88636bd38": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "QUALCOMM",
+      "resolvedTicker": "QCOM",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"QUALCOMM INC\" = \"QUALCOMM Incorporated - Common Stock\" (Nasdaq)",
+        "SEC: \"QUALCOMM INC/DE\" CIK 804328"
+      ],
+      "candidates": [
+        "QCOM"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "306f7bdf6479d3b2ade3d2ac": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ROCKWELL AUTOMATION",
+      "resolvedTicker": "ROK",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"ROCKWELL AUTOMATION INC\" = \"Rockwell Automation, Inc. Common Stock\" (N)",
+        "SEC: \"ROCKWELL AUTOMATION, INC\" CIK 1024478"
+      ],
+      "candidates": [
+        "ROK"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "5e5800accd5593d29c53c5a0": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "ROPER TECHNOLOGIES",
+      "resolvedTicker": "ROP",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"ROPER TECHNOLOGIES INC\" = \"Roper Technologies, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"ROPER TECHNOLOGIES INC\" CIK 882835"
+      ],
+      "candidates": [
+        "ROP"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "5ec304363eafefe012ee28e1": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "RTX",
+      "resolvedTicker": "RTX",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"RTX CORP\" = \"RTX Corporation Common Stock\" (N)",
+        "SEC: \"RTX Corp\" CIK 101829"
+      ],
+      "candidates": [
+        "RTX"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "839f124a8a92411b33d9cdcb": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "S P GLOBAL",
+      "resolvedTicker": "SPGI",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"S AND P GLOBAL\" = \"S&P Global Inc. Common Stock\" (N)",
+        "SEC: \"S&P Global Inc.\" CIK 64040"
+      ],
+      "candidates": [
+        "SPGI"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "22e3abbf8075f67b84e4a44f": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "SALESFORCE",
+      "resolvedTicker": "CRM",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"SALESFORCE INC\" = \"Salesforce, Inc. Common Stock\" (N)",
+        "SEC: \"Salesforce, Inc.\" CIK 1108524"
+      ],
+      "candidates": [
+        "CRM"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "4f342660bc45320ec1cddd64": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "SBA COMM",
+      "resolvedTicker": "SBAC",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"SBA COMMUNICATIONS CORPORATION\" = \"SBA Communications Corporation - Class A Common Stock\" (Nasdaq)",
+        "SEC: \"SBA COMMUNICATIONS CORP\" CIK 1034054"
+      ],
+      "candidates": [
+        "SBAC"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "229340b6f15edbc2bac80613": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "SERVICENOW",
+      "resolvedTicker": "NOW",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"SERVICENOW INC\" = \"ServiceNow, Inc. Common Stock\" (N)",
+        "SEC: \"ServiceNow, Inc.\" CIK 1373715"
+      ],
+      "candidates": [
+        "NOW"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "cdeb891d59aaeb295d444e2d": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "STATE STREET",
+      "resolvedTicker": "STT",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"STATE STREET CORPORATION\" = \"State Street Corporation Common Stock\" (N)",
+        "SEC: \"STATE STREET CORP\" CIK 93751"
+      ],
+      "candidates": [
+        "STT"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "e4e087fefb8582f27a6754d3": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "STEEL DYNAMICS",
+      "resolvedTicker": "STLD",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"STEEL DYNAMICS INC\" = \"Steel Dynamics, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"STEEL DYNAMICS INC\" CIK 1022671"
+      ],
+      "candidates": [
+        "STLD"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "aba3976c621ea8eeb177e31e": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "SUPER MICRO COMPUTER",
+      "resolvedTicker": "SMCI",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"SUPER MICRO COMPUTER INC\" = \"Super Micro Computer, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"Super Micro Computer, Inc.\" CIK 1375365"
+      ],
+      "candidates": [
+        "SMCI"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "3865a518cd2bf401bbf9f108": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "SYNCHRONY FINL",
+      "resolvedTicker": "SYF",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"SYNCHRONY FINANCIAL\" = \"Synchrony Financial Common Stock\" (N)",
+        "SEC: \"Synchrony Financial\" CIK 1601712"
+      ],
+      "candidates": [
+        "SYF"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "bf7133f683aba7424e4a7edc": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "SYNOPSYS",
+      "resolvedTicker": "SNPS",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"SYNOPSYS INC\" = \"Synopsys, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"SYNOPSYS INC\" CIK 883241"
+      ],
+      "candidates": [
+        "SNPS"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "155d77cbed52d08136b2cc2b": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "SYSCO",
+      "resolvedTicker": "SYY",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"SYSCO CORPORATION\" = \"Sysco Corporation Common Stock\" (N)",
+        "SEC: \"SYSCO CORP\" CIK 96021"
+      ],
+      "candidates": [
+        "SYY"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "77650b0aa51da00eae3edbef": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "T MOBILE US",
+      "resolvedTicker": "TMUS",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"T MOBILE US INC\" = \"T-Mobile US, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"T-Mobile US, Inc.\" CIK 1283699"
+      ],
+      "candidates": [
+        "TMUS"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "3fe0082ad3fa29bc104ebde3": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "TARGA RESOURCES",
+      "resolvedTicker": "TRGP",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"TARGA RESOURCES CORP\" = \"Targa Resources, Inc. Common Stock\" (N)",
+        "SEC: \"Targa Resources Corp.\" CIK 1389170"
+      ],
+      "candidates": [
+        "TRGP"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "9a02ced17cb4d1532a0646e9": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "TELEDYNE TECHNOLOGIES",
+      "resolvedTicker": "TDY",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"TELEDYNE TECHNOLOGIES INCORPORATED\" = \"Teledyne Technologies Incorporated Common Stock\" (N)",
+        "SEC: \"TELEDYNE TECHNOLOGIES INC\" CIK 1094285"
+      ],
+      "candidates": [
+        "TDY"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "ea4e6b0e09f7fa5b09ff4b2c": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "TEXAS INSTRS",
+      "resolvedTicker": "TXN",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"TEXAS INSTRUMENTS INC\" = \"Texas Instruments Incorporated - Common Stock\" (Nasdaq)",
+        "SEC: \"TEXAS INSTRUMENTS INC\" CIK 97476"
+      ],
+      "candidates": [
+        "TXN"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "c16d8201036a30ae456548c1": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "WILLIAMS",
+      "resolvedTicker": "WMB",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"THE WILLIAMS COMPANIES INC\" = \"Williams Companies, Inc. (The) Common Stock\" (N)",
+        "SEC: \"WILLIAMS COMPANIES, INC.\" CIK 107263"
+      ],
+      "candidates": [
+        "WMB"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "78d80f681507720c28708188": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "TRANSDIGM",
+      "resolvedTicker": "TDG",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"TRANSDIGM GROUP INCORPORATED\" = \"Transdigm Group Incorporated Common Stock\" (N)",
+        "SEC: \"TransDigm Group INC\" CIK 1260221"
+      ],
+      "candidates": [
+        "TDG"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "bdb9d7d20dea2f648dc694d4": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "VALERO ENERGY",
+      "resolvedTicker": "VLO",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"VALERO ENERGY CORP\" = \"Valero Energy Corporation Common Stock\" (N)",
+        "SEC: \"VALERO ENERGY CORP/TX\" CIK 1035002"
+      ],
+      "candidates": [
+        "VLO"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "3183a7c19791bb85be144c31": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "VERISIGN",
+      "resolvedTicker": "VRSN",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"VERISIGN INC\" = \"VeriSign, Inc. - Common Stock\" (Nasdaq)",
+        "SEC: \"VERISIGN INC/CA\" CIK 1014473"
+      ],
+      "candidates": [
+        "VRSN"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "a3fdda54cdc3c58823d224a0": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "VERIZON COMM",
+      "resolvedTicker": "VZ",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"VERIZON COMMUNICATIONS\" = \"Verizon Communications Inc. Common Stock\" (N)",
+        "SEC: \"VERIZON COMMUNICATIONS INC\" CIK 732712"
+      ],
+      "candidates": [
+        "VZ"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "80f503be61510f2e31d626f0": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "VISA",
+      "resolvedTicker": "V",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"VISA INC\" = \"Visa Inc.\" (N)",
+        "SEC: \"VISA INC.\" CIK 1403161"
+      ],
+      "candidates": [
+        "V"
+      ],
+      "slug": "clayton-walter-j"
+    },
+    "12ecfe81c3da0dba19629607": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "WELLS FARGO",
+      "resolvedTicker": "WFC",
+      "tier": "T1",
+      "rule": "R3 exact name, both lists agree",
+      "evidence": [
+        "\"WELLS FARGO\" = \"Wells Fargo & Company Common Stock\" (N)",
+        "SEC: \"WELLS FARGO & COMPANY/MN\" CIK 72971"
+      ],
+      "candidates": [
+        "WFC"
+      ],
+      "slug": "clayton-walter-j"
+    },
     "31b6c58a924f0cccc6cc49f0": {
       "instrumentType": "common_stock",
       "issuerLabel": null,
@@ -17059,6 +18857,91 @@
       ],
       "slug": "kennedy-robert-f"
     },
+    "79c4e0d7cddf8f7c7f9d9a9b": {
+      "instrumentType": "etf",
+      "issuerLabel": null,
+      "nameKey": "ISHARES NATL MUNI BOND ETF",
+      "resolvedTicker": "MUB",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol MUB (filed)",
+        "listed as \"iShares National Muni Bond ETF\" on P",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "MUB"
+      ],
+      "slug": "kratsios-michael-j"
+    },
+    "78ba775378a4864a99dfad0b": {
+      "instrumentType": "etf",
+      "issuerLabel": null,
+      "nameKey": "VANGUARD TAX EXEMPT BOND INDEX FUND ETF",
+      "resolvedTicker": "VTEB",
+      "tier": "T1",
+      "rule": "R1 filed ETF symbol, every distinctive word in the listing",
+      "evidence": [
+        "printed symbol VTEB (filed)",
+        "listed as \"Vanguard Tax-Exempt Bond ETF\" on P",
+        "distinctive words \"TAX\", \"EXEMPT\", \"BOND\" all in the listing"
+      ],
+      "candidates": [
+        "VTEB"
+      ],
+      "slug": "kratsios-michael-j"
+    },
+    "cac123876cb4fd206f58ba25": {
+      "instrumentType": "etf",
+      "issuerLabel": null,
+      "nameKey": "ISHARES NATL MUNI BOND ETF",
+      "resolvedTicker": "MUB",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol MUB (filed)",
+        "listed as \"iShares National Muni Bond ETF\" on P",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "MUB"
+      ],
+      "slug": "kratsios-michael-j"
+    },
+    "aabdb03d955b86fdb4301ab9": {
+      "instrumentType": "etf",
+      "issuerLabel": null,
+      "nameKey": "ISHARES NATL MUNI BOND ETF",
+      "resolvedTicker": "MUB",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol MUB (filed)",
+        "listed as \"iShares National Muni Bond ETF\" on P",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "MUB"
+      ],
+      "slug": "kratsios-michael-j"
+    },
+    "56a12cba84e47e9d56718b35": {
+      "instrumentType": "etf",
+      "issuerLabel": null,
+      "nameKey": "VANGUARD TAX EXEMPT BOND INDEX FUND ETF",
+      "resolvedTicker": "VTEB",
+      "tier": "T1",
+      "rule": "R1 filed ETF symbol, every distinctive word in the listing",
+      "evidence": [
+        "printed symbol VTEB (filed)",
+        "listed as \"Vanguard Tax-Exempt Bond ETF\" on P",
+        "distinctive words \"TAX\", \"EXEMPT\", \"BOND\" all in the listing"
+      ],
+      "candidates": [
+        "VTEB"
+      ],
+      "slug": "kratsios-michael-j"
+    },
     "faba9bb2af0a3f8ddc0e8b24": {
       "instrumentType": "etf",
       "issuerLabel": null,
@@ -18306,6 +20189,57 @@
         "ITOT"
       ],
       "slug": "kratsios-michael-j"
+    },
+    "d1c3a25aac6312bf1b0784a6": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "OKTA",
+      "resolvedTicker": "OKTA",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol OKTA (filed)",
+        "listed as \"Okta, Inc. - Class A Common Stock\" on Nasdaq",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "OKTA"
+      ],
+      "slug": "kupor-scott-a"
+    },
+    "337a35afa36c08ff4ac17fdc": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "META PLATFORMS",
+      "resolvedTicker": "META",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol META (filed)",
+        "listed as \"Meta Platforms, Inc. - Class A Common Stock\" on Nasdaq",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "META"
+      ],
+      "slug": "kupor-scott-a"
+    },
+    "1a4ff2811d3cb5498f11352d": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "META PLATFORMS",
+      "resolvedTicker": "META",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol META (filed)",
+        "listed as \"Meta Platforms, Inc. - Class A Common Stock\" on Nasdaq",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "META"
+      ],
+      "slug": "kupor-scott-a"
     },
     "714faf9656fba968b540a0df": {
       "instrumentType": "common_stock",
@@ -33576,6 +35510,64 @@
       ],
       "candidates": [],
       "slug": "noem-kristi"
+    },
+    "f01a7369f62ea0f06901c047": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "APPLE",
+      "resolvedTicker": "AAPL",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol AAPL (filed)",
+        "listed as \"Apple Inc. - Common Stock\" on Nasdaq",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "AAPL"
+      ],
+      "slug": "phelan-christopher"
+    },
+    "d389ab18fba226f7d1d1eb95": {
+      "instrumentType": "private",
+      "issuerLabel": null,
+      "nameKey": "ENTERPRISE PRODUCTS PARTNERS",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "typed private: no stock ticker",
+      "evidence": [
+        "private entity words"
+      ],
+      "candidates": [],
+      "slug": "phelan-christopher"
+    },
+    "ef0d18654ff121c788b8fd1f": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "EXXON MOBIL",
+      "resolvedTicker": "XOM",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol XOM (filed)",
+        "listed as \"ExxonMobil Holdings Corporation Common Stock\" on N",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "XOM"
+      ],
+      "slug": "phelan-christopher"
+    },
+    "18e3131242a8fcd56c12e513": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "VIVMARK RESIDENTIAL REIT",
+      "resolvedTicker": null,
+      "tier": null,
+      "rule": "no exact match",
+      "evidence": [],
+      "candidates": [],
+      "slug": "phelan-christopher"
     },
     "a037c8eb864785f4e892ebe5": {
       "instrumentType": "mutual_fund",

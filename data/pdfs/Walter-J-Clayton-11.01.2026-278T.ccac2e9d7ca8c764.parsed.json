@@ -1,0 +1,1052 @@
+{
+  "key": "ccac2e9d7ca8c764",
+  "pdfSha256": "3bbb8879fe08a585a1d2e2c858d66f4b764c267359ec66d49199a036bb45a894",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-12-03T14:33:32.772Z",
+  "transactions": [
+    {
+      "description": "Accenture",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Advanced Micro Devices",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Alphabet, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Amazon",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "American Express",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Amphenol Corp CL-A (New)",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Analog Devices, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "APA Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Apple, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Applied Materials Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Arista Networks, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "AT&T",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Autodesk, Inc",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Axon Enterprise Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Baker Hughes Co",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Bank of America",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Blackrock Funding, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Blackstone Group, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Boeing Co.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Broadcom, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Cadence Design Systems Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Capital One",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Charles Schwab Corporation",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Charter Communications, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Chevron Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Cintas Corporation",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Cisco Systems",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "CitiGroup",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "CME Investment Group",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Cognizant Technology Solutions Corp Class A",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Comcast Corporation Class A Voting",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ConocoPhillips",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Corning Incorporated",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Corpay",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Crowdstrike Holdings Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Devon Energy Corporation (New)",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Eaton Corp PLC",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Emerson Electric Co.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "EOG Resources Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "EPAM Systems, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "EQT Corporation",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Exxon Mobil Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "F5, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Fiserv",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Fortinet, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Fortive Corporation",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Freeport-McMoran Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "General Dynamics Corp.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Halliburton Co.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Hewlett Packard Enterprise Co.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Honeywell Intl. Inc",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Howmet Aerospace Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Hubbell Incorporated",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Intel Corp.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Intercontinental Exchange Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Intl Business Machines Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Intuit Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "JP Morgan Chase",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Keysight Technologies, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Kinder Morgan Inc. Class P",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "KKR & Co., Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "KLA Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "L3 Harris",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "LAM Research Corporation",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Lockheed Martin",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Marathon Petroleum",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Marvell Technology, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Mastercard",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "META Platforms, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Microchip Technology, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Micron Technology, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$50,001-$100,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Microsoft",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Monolithic Power Systems, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Moody's Corporation",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Morgan Stanley",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Motorola Solutions Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "MSCI",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Nasdaq, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "NETAPP, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Newmont Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Northern Trust",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Northrup Grumman Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Nvidia Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "NXP Semiconductor",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Oneok Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Oracle Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Palantir",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Palo Alto Networks Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Paypal",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Phillips 66",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Qualcomm, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Rockwell Automation Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Roper Technologies Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "RTX Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "S&P Global",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Salesforce, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "SBA Communications Corporation",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "ServiceNow Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "State Street Corporation",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Steel Dynamics, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Super Micro Computer, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Synchrony Financial",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Synopsys Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Sysco Corporation",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Targa Resources Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Teledyne Technologies Incorporated",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Texas Instruments Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "The Williams Companies, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "T-Mobile US, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Transdigm Group Incorporated",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Valero Energy Corp",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Verisign, Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Verizon Communications",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Visa Inc.",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Wells Fargo",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-10-21",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 18262,
+    "outputTokens": 6015,
+    "estimatedCostUsd": 0.145
+  }
+}

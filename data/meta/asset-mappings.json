@@ -211,8 +211,8 @@
           "evidence": "\"Apple Inc.\" filed with symbol APPL (Mullin, 6/24/2026)"
         }
       ],
-      "rows": 127,
-      "officials": 15,
+      "rows": 130,
+      "officials": 17,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -745,6 +745,7 @@
         "Accenture Plc Ireland",
         "ACCENTURE PLC IRELAND",
         "ACCENTURE PLC IRELAND CL A UNSOLICITED",
+        "Accenture",
         "ACCENTURE IRELAND",
         "Accenture Plc Ireland Shs Cl A"
       ],
@@ -755,8 +756,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 86,
-      "officials": 3,
+      "rows": 87,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -884,6 +885,7 @@
         "ANALOG DEVICES INC",
         "ANALOG DEVICES INC UNSOLICITED",
         "Analog Devices Inc",
+        "Analog Devices, Inc.",
         "Analog Devices, Inc. (ADI)"
       ],
       "filedSymbols": [
@@ -892,8 +894,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 55,
-      "officials": 2,
+      "rows": 56,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -1051,7 +1053,8 @@
       "filedAs": [
         "AUTODESK INC",
         "Autodesk, Inc. (ADSK)",
-        "AUTODESK INC UNSOLICITED"
+        "AUTODESK INC UNSOLICITED",
+        "Autodesk, Inc"
       ],
       "filedSymbols": [
         "ADSK",
@@ -1059,8 +1062,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 61,
-      "officials": 3,
+      "rows": 62,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -2284,8 +2287,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 37,
-      "officials": 4,
+      "rows": 38,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -2352,6 +2355,7 @@
         "Advanced Micro Devices Inc",
         "Advanced Micro Devices, Inc.",
         "ADVANCED MICRO DEVICES, INC.",
+        "Advanced Micro Devices",
         "ADVANCED MICRO DEVICES"
       ],
       "filedSymbols": [
@@ -2361,8 +2365,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 79,
-      "officials": 5,
+      "rows": 80,
+      "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -2729,6 +2733,7 @@
         "Amazon Com Inc Com Solicited Order Discretion Exercised",
         "Amazon.com",
         "Amazon.com Inc.",
+        "Amazon",
         "Amazon Com Inc Com",
         "Amazon Com Inc Com Average Unit Price Transaction Your Broker Acted As Agent",
         "Amazon Inc",
@@ -2742,8 +2747,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 172,
-      "officials": 18,
+      "rows": 173,
+      "officials": 19,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -2802,7 +2807,8 @@
         "Arista Networks Inc.",
         "Arista Networks Inc",
         "Arista Networks Inc Com New",
-        "Arista Networks Inc Com New Solicited Order Discretion Exercised"
+        "Arista Networks Inc Com New Solicited Order Discretion Exercised",
+        "Arista Networks, Inc."
       ],
       "filedSymbols": [
         "ANET",
@@ -2810,8 +2816,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 40,
-      "officials": 2,
+      "rows": 41,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -3032,15 +3038,16 @@
       "displayName": null,
       "filedAs": [
         "APA CORP",
-        "APA CORPORATION"
+        "APA CORPORATION",
+        "APA Corp"
       ],
       "filedSymbols": [
         "APA",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 9,
-      "officials": 2,
+      "rows": 10,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -3137,6 +3144,7 @@
         "AMPHENOL CORPORATION",
         "Amphenol Corp",
         "AMPHENOL CORP",
+        "Amphenol Corp CL-A (New)",
         "Amphenol Corp New Cl A Average Unit Price Transaction Your Broker Acted As Agent",
         "Amphenol Corporation (APH)",
         "AMPHENOL CORPORATION CLASS A"
@@ -3147,8 +3155,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 41,
-      "officials": 2,
+      "rows": 42,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -4048,9 +4056,9 @@
         "BROADCOM INC COM",
         "Broadcom, Inc. (AVGO)",
         "Broadcom Inc",
+        "Broadcom, Inc.",
         "Broadcom Inc Com Solicited Order Discretion Exercised",
         "Broadcom Limited Shares",
-        "Broadcom, Inc.",
         "Broadcom Inc Com",
         "Broadcom Inc Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent",
         "BROADCOM INC UNSOLICITED"
@@ -4061,8 +4069,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 117,
-      "officials": 8,
+      "rows": 118,
+      "officials": 9,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -4211,15 +4219,16 @@
       "filedAs": [
         "AXON ENTERPRISE INC",
         "AXON ENTERPRISE INC COM",
-        "AXON ENTERPRISE INC COM UNSOLICITED"
+        "AXON ENTERPRISE INC COM UNSOLICITED",
+        "Axon Enterprise Inc."
       ],
       "filedSymbols": [
         "AXON",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
-      "officials": 1,
+      "rows": 43,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -4248,6 +4257,7 @@
         "AMER EXPRESS CO",
         "American Express Co Com",
         "AMER EXPRESS CO UNSOLICITED",
+        "American Express",
         "American Express Co Com Solicited Order Discretion Exercised",
         "American Express Co. (AXP)"
       ],
@@ -4257,8 +4267,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 48,
-      "officials": 4,
+      "rows": 49,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -4475,7 +4485,8 @@
         "BOEING COMPANY UNSOLICITED",
         "Boeing Co (BA)",
         "Boeing Co Com",
-        "Boeing Co Com Solicited Order Discretion Exercised"
+        "Boeing Co Com Solicited Order Discretion Exercised",
+        "Boeing Co."
       ],
       "filedSymbols": [
         "BA",
@@ -4483,8 +4494,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 70,
-      "officials": 2,
+      "rows": 71,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -4544,7 +4555,8 @@
         "Bank of America Corp.",
         "BANK OF AMER CORP",
         "Bank of America Corp. (BAC)",
-        "BANK OF AMERICA CORPORATION"
+        "BANK OF AMERICA CORPORATION",
+        "Bank of America"
       ],
       "filedSymbols": [
         "BAC",
@@ -4553,8 +4565,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 68,
-      "officials": 4,
+      "rows": 69,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -5453,6 +5465,7 @@
         "BAKER HUGHES CO",
         "BAKER HUGHES CO.",
         "BAKER HUGHES COMPANY",
+        "Baker Hughes Co",
         "BAKER HUGHES CO CL A",
         "BAKER HUGHES CO CL A UNSOLICITED"
       ],
@@ -5461,8 +5474,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 17,
-      "officials": 1,
+      "rows": 18,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -6543,6 +6556,7 @@
         "Blackstone Inc. (BX)",
         "Blackstone Inc. Common Stock",
         "Blackstone Inc. Common Stock (BX)",
+        "Blackstone Group, Inc.",
         "Blackstone Inc Com",
         "Blackstone Inc Com Solicited Order Discretion Exercised",
         "Blackstone Inc Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent"
@@ -6553,8 +6567,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 77,
-      "officials": 4,
+      "rows": 78,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -6677,6 +6691,7 @@
         "CITIGROUP INC UNSOLICITED",
         "Citigroup, Inc.",
         "Citigroup, Inc. (C)",
+        "CitiGroup",
         "Citigroup Inc"
       ],
       "filedSymbols": [
@@ -6685,8 +6700,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 59,
-      "officials": 4,
+      "rows": 60,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -7712,10 +7727,10 @@
         "CADENCE DESIGN SYSTEMS INC",
         "CADENCE DESIGN SYS INC",
         "CADENCE DESIGN SYSTEM UNSOLICITED",
+        "Cadence Design Systems Inc.",
         "Cadence Design Sys Inc",
         "CADENCE DESIGN SYSTEM",
         "CADENCE DESIGN SYSTEM INC",
-        "Cadence Design Systems Inc.",
         "Cadence Design Sys Inc Com Solicited Order Discretion Exercised"
       ],
       "filedSymbols": [
@@ -7725,8 +7740,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 58,
-      "officials": 2,
+      "rows": 59,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -8279,6 +8294,7 @@
         "CHARTER COMMUNICATIONS I CLASS CLASS A",
         "Charter Communications Inc",
         "Charter Communications Inc New",
+        "Charter Communications, Inc.",
         "Charter Communications, Inc. (CHTR)"
       ],
       "filedSymbols": [
@@ -8288,8 +8304,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 52,
-      "officials": 2,
+      "rows": 53,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -9440,6 +9456,7 @@
         "CONOCOPHILLIPS",
         "Conocophillips",
         "CONOCOPHILLIPS UNSOLICITED",
+        "ConocoPhillips",
         "ConocoPhillips (COP)"
       ],
       "filedSymbols": [
@@ -9448,8 +9465,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 73,
-      "officials": 3,
+      "rows": 74,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -9612,15 +9629,16 @@
       "displayName": null,
       "filedAs": [
         "CORPAY INC",
-        "CORPAY INC COM SHS"
+        "CORPAY INC COM SHS",
+        "Corpay"
       ],
       "filedSymbols": [
         "CPAY",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 21,
-      "officials": 1,
+      "rows": 22,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -10080,6 +10098,7 @@
         "Salesforce Inc Com",
         "SALESFORCE INC COM",
         "Salesforce Inc Com Solicited Order Discretion Exercised",
+        "Salesforce, Inc.",
         "SALESFORCE, INC. UNSOLICITED"
       ],
       "filedSymbols": [
@@ -10088,8 +10107,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 90,
-      "officials": 6,
+      "rows": 91,
+      "officials": 7,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -10308,7 +10327,8 @@
         "Crowdstrike Holding's Inc. (CRWD)",
         "CrowdStrike Holdings (CRWD)",
         "Crowdstrike Hldgs Inc",
-        "CROWDSTRIKE HLDGS INC CL A (CRWD)"
+        "CROWDSTRIKE HLDGS INC CL A (CRWD)",
+        "Crowdstrike Holdings Inc."
       ],
       "filedSymbols": [
         "CRWD",
@@ -10316,8 +10336,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 67,
-      "officials": 4,
+      "rows": 68,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -10376,7 +10396,8 @@
         "CISCO SYS INC",
         "CISCO SYSTEMS INC",
         "CISCO SYSTEMS INC UNSOLICITED",
-        "Cisco Systems, Inc."
+        "Cisco Systems, Inc.",
+        "Cisco Systems"
       ],
       "filedSymbols": [
         "CSCO",
@@ -10385,8 +10406,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 78,
-      "officials": 3,
+      "rows": 79,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -10542,7 +10563,8 @@
       "displayName": null,
       "filedAs": [
         "CINTAS CORP",
-        "Cintas Corp. (CTAS)"
+        "Cintas Corp. (CTAS)",
+        "Cintas Corporation"
       ],
       "filedSymbols": [
         "CTAS",
@@ -10550,8 +10572,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 48,
-      "officials": 2,
+      "rows": 49,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -10674,7 +10696,8 @@
         "COGNIZANT TECHNOLOGY SOLUTIONS CL A",
         "Cognizant Technology Solutions Corp",
         "Cognizant Technology Solutions Corp Cl A",
-        "Cognizant Technology Solutions Corp Cl A Solicited Order Discretion Exercised Average Unit Price Transaction Your Broker Acted As Agent"
+        "Cognizant Technology Solutions Corp Cl A Solicited Order Discretion Exercised Average Unit Price Transaction Your Broker Acted As Agent",
+        "Cognizant Technology Solutions Corp Class A"
       ],
       "filedSymbols": [
         "CTSH",
@@ -10682,8 +10705,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 51,
-      "officials": 1,
+      "rows": 52,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -10999,8 +11022,8 @@
         "Chevron Corp. (CVX)",
         "CHEVRON CORP UNSOLICITED",
         "Chevron Corp.",
-        "Chevron Corp New Com",
-        "Chevron Corp"
+        "Chevron Corp",
+        "Chevron Corp New Com"
       ],
       "filedSymbols": [
         "CVX",
@@ -11008,8 +11031,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 97,
-      "officials": 7,
+      "rows": 98,
+      "officials": 8,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -12995,15 +13018,16 @@
         "DEVON ENERGY CORPORATION NE",
         "DEVON ENERGY CORPORATION NEW",
         "DEVON ENERGY CORPORATION",
-        "DEVON ENERGY CORP NEW UNSOLICITED"
+        "DEVON ENERGY CORP NEW UNSOLICITED",
+        "Devon Energy Corporation (New)"
       ],
       "filedSymbols": [
         "DVN",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 26,
-      "officials": 2,
+      "rows": 27,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -13935,6 +13959,7 @@
         "EMERSON ELEC CO",
         "Emerson Elec Co",
         "Emerson Elec Co Com",
+        "Emerson Electric Co.",
         "EMERSON ELECTRIC COM"
       ],
       "filedSymbols": [
@@ -13943,8 +13968,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
-      "officials": 2,
+      "rows": 28,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -14190,7 +14215,8 @@
       "filedAs": [
         "EOG RES INC",
         "EOG RESOURCES INC",
-        "EOG RESOURCES INC UNSOLICITED"
+        "EOG RESOURCES INC UNSOLICITED",
+        "EOG Resources Inc."
       ],
       "filedSymbols": [
         "EOG",
@@ -14198,8 +14224,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 62,
-      "officials": 1,
+      "rows": 63,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -14256,7 +14282,8 @@
       "filedAs": [
         "EPAM SYS INC",
         "EPAM SYSTEMS INC",
-        "EPAM SYSTEMS INC UNSOLICITED"
+        "EPAM SYSTEMS INC UNSOLICITED",
+        "EPAM Systems, Inc."
       ],
       "filedSymbols": [
         "EPAM",
@@ -14264,8 +14291,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 16,
-      "officials": 1,
+      "rows": 17,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -14288,15 +14315,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "Enterprise Products Partners L.P. Common Stock",
-        "Enterprise Products Partners L.P. Common Stock (EPD)"
+        "Enterprise Products Partners L.P. Common Stock (EPD)",
+        "Enterprise Products Partners L.P. Common Stock"
       ],
       "filedSymbols": [
         "EPD"
       ],
       "aliases": [],
-      "rows": 2,
-      "officials": 2,
+      "rows": 3,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -14422,7 +14449,8 @@
         "EQT CORP",
         "EQT CORPORATION",
         "Eqt Corp",
-        "EQT Corp. (EQT)"
+        "EQT Corp. (EQT)",
+        "EQT Corporation"
       ],
       "filedSymbols": [
         "EQT",
@@ -14430,8 +14458,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 33,
-      "officials": 2,
+      "rows": 34,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -14776,6 +14804,7 @@
         "Eaton Corp. Plc (ETN)",
         "EATON CORPORATION PLC",
         "EATON CORP PLC UNSOLICITED",
+        "Eaton Corp PLC",
         "Eaton Corporation Plc Shs"
       ],
       "filedSymbols": [
@@ -14784,8 +14813,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 43,
-      "officials": 3,
+      "rows": 44,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -15591,7 +15620,8 @@
         "FREEPORT-MCMORAN INC",
         "FREEPORT MCMORAN INC",
         "FREEPORT-MCMORAN INC UNSOLICITED",
-        "Freeport-McMoRan, Inc. (FCX)"
+        "Freeport-McMoRan, Inc. (FCX)",
+        "Freeport-McMoran Inc."
       ],
       "filedSymbols": [
         "FCX",
@@ -15599,8 +15629,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 33,
-      "officials": 2,
+      "rows": 34,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -15846,15 +15876,16 @@
       "filedAs": [
         "F5 INC",
         "F5 INC UNSOLICITED",
-        "F5, Inc"
+        "F5, Inc",
+        "F5, Inc."
       ],
       "filedSymbols": [
         "FFIV",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 10,
-      "officials": 1,
+      "rows": 11,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -16085,8 +16116,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 89,
-      "officials": 3,
+      "rows": 90,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -17097,7 +17128,8 @@
         "FORTINET INC",
         "FORTINET INC UNSOLICITED",
         "Fortinet, Inc. (FTNT)",
-        "Fortinet Inc"
+        "Fortinet Inc",
+        "Fortinet, Inc."
       ],
       "filedSymbols": [
         "FTNT",
@@ -17105,8 +17137,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 56,
-      "officials": 2,
+      "rows": 57,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -17161,15 +17193,16 @@
       "displayName": null,
       "filedAs": [
         "FORTIVE CORPORATION",
-        "FORTIVE CORP UNSOLICITED"
+        "FORTIVE CORP UNSOLICITED",
+        "Fortive Corporation"
       ],
       "filedSymbols": [
         "FTV",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 5,
-      "officials": 1,
+      "rows": 6,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -17485,8 +17518,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 30,
-      "officials": 3,
+      "rows": 31,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -18143,7 +18176,8 @@
       "filedAs": [
         "CORNING INC",
         "CORNING INC UNSOLICITED",
-        "Corning, Inc. (GLW)"
+        "Corning, Inc. (GLW)",
+        "Corning Incorporated"
       ],
       "filedSymbols": [
         "GLW",
@@ -18151,8 +18185,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 25,
-      "officials": 2,
+      "rows": 26,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -19193,15 +19227,16 @@
         "HALLIBURTON CO",
         "HALLIBURTON COMPANY",
         "HALLIBURTON CO HOLDINGS CO",
-        "HALLIBURTON CO (HOLDING COMPANY)"
+        "HALLIBURTON CO (HOLDING COMPANY)",
+        "Halliburton Co."
       ],
       "filedSymbols": [
         "HAL",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 16,
-      "officials": 1,
+      "rows": 17,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -19968,7 +20003,8 @@
         "Honeywell International, Inc. (HON)",
         "Honeywell Intl Inc",
         "Honeywell Intl Inc Com Solicited Order Discretion Exercised",
-        "HONEYWELL INTL INC UNSOLICITED"
+        "HONEYWELL INTL INC UNSOLICITED",
+        "Honeywell Intl. Inc"
       ],
       "filedSymbols": [
         "HON",
@@ -19976,8 +20012,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 63,
-      "officials": 4,
+      "rows": 64,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -20142,15 +20178,16 @@
         "Hewlett Packard Enterprise Co",
         "HEWLETT PACKARD ENTERPRISE CO UNSOLICITED",
         "HEWLETT PACKARD ENTERPRISE COMPANY COM",
-        "HEWLETT PACKARD ENTERPRISE CO COM"
+        "HEWLETT PACKARD ENTERPRISE CO COM",
+        "Hewlett Packard Enterprise Co."
       ],
       "filedSymbols": [
         "HPE",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 15,
-      "officials": 2,
+      "rows": 16,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -20589,6 +20626,7 @@
         "Hubbell Inc",
         "HUBBELL INC UNSOLICITED",
         "HUBBELL INCORPORATED COM",
+        "Hubbell Incorporated",
         "HUBBELL INCORPORATED"
       ],
       "filedSymbols": [
@@ -20596,8 +20634,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 12,
-      "officials": 1,
+      "rows": 13,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -20750,7 +20788,8 @@
       "filedAs": [
         "HOWMET AEROSPACE INC",
         "Howmet Aerospace Inc",
-        "Howmet Aerospace Inc. Common Stock (HWM)"
+        "Howmet Aerospace Inc. Common Stock (HWM)",
+        "Howmet Aerospace Inc."
       ],
       "filedSymbols": [
         "HWM",
@@ -20758,8 +20797,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 28,
-      "officials": 2,
+      "rows": 29,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -20888,7 +20927,8 @@
         "INTL BUSINESS MACH UNSOLICITED",
         "INTERNATIONAL BUSINESS MACHS",
         "International Business Machs Corp Com",
-        "International Business Machs Corp Com Solicited Order Discretion Exercised"
+        "International Business Machs Corp Com Solicited Order Discretion Exercised",
+        "Intl Business Machines Corp"
       ],
       "filedSymbols": [
         "IBM",
@@ -20897,8 +20937,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 91,
-      "officials": 4,
+      "rows": 92,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -20926,6 +20966,7 @@
         "INTERCONTINENTALEXCHANGE INC",
         "Intercontinental Exchange, Inc. (ICE)",
         "Intercontinental Exchange Group",
+        "Intercontinental Exchange Inc.",
         "INTERCONTINENTALEXCHANGE GROUP",
         "INTERCONTINENTALEXCHANGE GROUP UNSOLICITED"
       ],
@@ -20936,8 +20977,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 60,
-      "officials": 4,
+      "rows": 61,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -21600,15 +21641,16 @@
       "filedAs": [
         "INTEL CORP",
         "INTEL CORP UNSOLICITED",
-        "Intel Corp"
+        "Intel Corp",
+        "Intel Corp."
       ],
       "filedSymbols": [
         "INTC",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 50,
-      "officials": 1,
+      "rows": 51,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -21637,7 +21679,8 @@
         "INTUIT UNSOLICITED",
         "Intuit, Inc.",
         "Intuit",
-        "Intuit Com Solicited Order Discretion Exercised"
+        "Intuit Com Solicited Order Discretion Exercised",
+        "Intuit Inc."
       ],
       "filedSymbols": [
         "INTU",
@@ -21645,8 +21688,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 99,
-      "officials": 4,
+      "rows": 100,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -22822,6 +22865,7 @@
         "JP Morgan Chase & Co Com",
         "Jpmorgan Chase & Co",
         "Jpmorgan Chase & Co Com Average Unit Price Transaction Your Broker Acted As Agent",
+        "JP Morgan Chase",
         "Jpmorgan Chase & Co Com Solicited Order Discretion Exercised",
         "JPMORGAN CHASE & CO."
       ],
@@ -22831,8 +22875,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 95,
-      "officials": 9,
+      "rows": 96,
+      "officials": 10,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -23113,7 +23157,8 @@
         "KEYSIGHT TECHNOLOGIES INC COM",
         "KEYSIGHT TECHNOLOGIES INC COM UNSOLICITED",
         "KEYSIGHT TECHNOLOGIES INC",
-        "Keysight Technologies Inc."
+        "Keysight Technologies Inc.",
+        "Keysight Technologies, Inc."
       ],
       "filedSymbols": [
         "KEYS",
@@ -23121,8 +23166,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 20,
-      "officials": 3,
+      "rows": 21,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -23274,8 +23319,8 @@
       "filedAs": [
         "KKR & CO INC",
         "KKR & CO INC CL A",
-        "KKR & CO INC CL A UNSOLICITED",
         "KKR & Co., Inc.",
+        "KKR & CO INC CL A UNSOLICITED",
         "Kkr & Co Inc",
         "Kkr & Co Inc Com Solicited Order Discretion Exercised"
       ],
@@ -23285,8 +23330,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 57,
-      "officials": 2,
+      "rows": 58,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -23315,7 +23360,8 @@
         "KLA CORPORATION",
         "KLA corp Com",
         "KLA Corporation",
-        "Kla Corp"
+        "Kla Corp",
+        "KLA Corp"
       ],
       "filedSymbols": [
         "KLAC",
@@ -23323,8 +23369,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 57,
-      "officials": 4,
+      "rows": 58,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -24892,7 +24938,8 @@
       "filedAs": [
         "LOCKHEED MARTIN CORP",
         "Lockheed Martin Corp.",
-        "LOCKHEED MARTIN CORP UNSOLICITED"
+        "LOCKHEED MARTIN CORP UNSOLICITED",
+        "Lockheed Martin"
       ],
       "filedSymbols": [
         "LMT",
@@ -24900,8 +24947,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 52,
-      "officials": 3,
+      "rows": 53,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -25317,6 +25364,7 @@
         "Lam Research Corp.",
         "Lam Research Corp Com New Solicited Order Discretion Exercised",
         "Lam Research Corp. (LRCX)",
+        "LAM Research Corporation",
         "Lam Resh Corp",
         "LAM Resh Corp Com New"
       ],
@@ -25327,8 +25375,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 54,
-      "officials": 4,
+      "rows": 55,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -25882,6 +25930,7 @@
         "Mastercard Inc",
         "Mastercard Incorporated",
         "Mastercard Incorporated (MA)",
+        "Mastercard",
         "Mastercard Inc Cl A",
         "Mastercard Inc Cl A Average Unit Price Transaction Your Broker Acted As Agent"
       ],
@@ -25892,8 +25941,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 109,
-      "officials": 9,
+      "rows": 110,
+      "officials": 10,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -26368,15 +26417,16 @@
       "displayName": null,
       "filedAs": [
         "MICROCHIP TECHNOLOGY INC",
-        "MICROCHIP TECHNOLOGY INC UNSOLICITED"
+        "MICROCHIP TECHNOLOGY INC UNSOLICITED",
+        "Microchip Technology, Inc."
       ],
       "filedSymbols": [
         "MCHP",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 44,
-      "officials": 1,
+      "rows": 45,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -26435,6 +26485,7 @@
         "MOODYS CORP",
         "MOODY'S CORP",
         "MOODYS CORP COM",
+        "Moody's Corporation",
         "MOODYS CORP UNSOLICITED"
       ],
       "filedSymbols": [
@@ -26442,8 +26493,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 41,
-      "officials": 1,
+      "rows": 42,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -26707,10 +26758,10 @@
         "META PLATFORMS INC",
         "META PLATFORMS INC CL A",
         "META PLATFORMS INC CLASS A",
+        "Meta Platforms Inc. Class A Common Stock",
         "Meta Platforms Inc. Class A Common Stock (META)",
         "META PLATFORMS INC-CLASS A",
         "Meta Platforms Inc",
-        "Meta Platforms Inc. Class A Common Stock",
         "META PLATFORMS INC CL A UNSOLICITED",
         "META PLATFORMS INC CLASS CLASS A",
         "Meta Platforms Inc CL A",
@@ -26718,7 +26769,8 @@
         "Meta Financial Group, Inc. (META)",
         "Meta Platforms Inc Cl A",
         "Meta Platforms Inc Cl A E17774634275029-00560 Average Unit Price Transaction Your Broker Acted As Agent",
-        "Meta Platforms Inc Cl A Solicited Order Discretion Exercised"
+        "Meta Platforms Inc Cl A Solicited Order Discretion Exercised",
+        "META Platforms, Inc."
       ],
       "filedSymbols": [
         "META",
@@ -26727,8 +26779,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 152,
-      "officials": 10,
+      "rows": 157,
+      "officials": 12,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -27561,6 +27613,7 @@
         "MARATHON PETE CORP",
         "MARATHON PETE CORP COM",
         "MARATHON PETROLEUM CORP",
+        "Marathon Petroleum",
         "MARATHON PETROLEUM CO",
         "MARATHON PETROLEUM CO UNSOLICITED"
       ],
@@ -27569,8 +27622,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 29,
-      "officials": 1,
+      "rows": 30,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -27597,7 +27650,8 @@
         "MONOLITHIC POWER SYSTEMS",
         "MONOLITHIC POWER SYSTEMS INC UNSOLICITED",
         "Monolithic Power System (MPWR)",
-        "MONOLITHIC POWER SYSTEMS INC"
+        "MONOLITHIC POWER SYSTEMS INC",
+        "Monolithic Power Systems, Inc."
       ],
       "filedSymbols": [
         "MPWR",
@@ -27605,8 +27659,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 28,
-      "officials": 2,
+      "rows": 29,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -27773,7 +27827,8 @@
         "MARVELL TECHNOLOGY INC",
         "Marvell Technology Group Ltd. (MRVL)",
         "MARVELL TECHNOLOGY GROUP LTD",
-        "Marvell Technology Inc"
+        "Marvell Technology Inc",
+        "Marvell Technology, Inc."
       ],
       "filedSymbols": [
         "MRVL",
@@ -27781,8 +27836,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 43,
-      "officials": 4,
+      "rows": 44,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -27816,8 +27871,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 55,
-      "officials": 5,
+      "rows": 56,
+      "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -27873,7 +27928,8 @@
       "filedAs": [
         "MSCI INC",
         "MSCI Inc Class A (MSCI)",
-        "MSCI INC UNSOLICITED"
+        "MSCI INC UNSOLICITED",
+        "MSCI"
       ],
       "filedSymbols": [
         "MSCI",
@@ -27881,8 +27937,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 36,
-      "officials": 2,
+      "rows": 37,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -27913,6 +27969,7 @@
         "MICROSOFT CORPORATION",
         "MICROSOFT CORP UNSOLICITED",
         "Microsoft Corp Com",
+        "Microsoft",
         "Microsoft Corp Com Average Unit Price Transaction Your Broker Acted As Agent",
         "Microsoft Corp Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent",
         "Microsoft Corp Com Solicited Order Discretion Exercised Average Unit Price Transaction Your Broker Acted As Agent"
@@ -27923,8 +27980,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 183,
-      "officials": 17,
+      "rows": 184,
+      "officials": 18,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -27980,7 +28037,8 @@
       "filedAs": [
         "MOTOROLA SOLUTIONS INC",
         "MOTOROLA SOLUTIONS INC UNSOLICITED",
-        "Motorola Solutions, Inc. (MSI)"
+        "Motorola Solutions, Inc. (MSI)",
+        "Motorola Solutions Inc."
       ],
       "filedSymbols": [
         "MSI",
@@ -27988,8 +28046,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 60,
-      "officials": 3,
+      "rows": 61,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -28306,15 +28364,16 @@
         "MICRON TECHNOLOGY INC",
         "MICRON TECHNOLOGY INC UNSOLICITED",
         "MICRON TECHNOLOGY INC COM",
-        "Micron Technology Inc"
+        "Micron Technology Inc",
+        "Micron Technology, Inc."
       ],
       "filedSymbols": [
         "MU",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 59,
-      "officials": 2,
+      "rows": 60,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -28780,7 +28839,8 @@
         "NASDAQ INC",
         "NASDAQ INC COM",
         "Nasdaq, Inc. (NDAQ)",
-        "NASDAQ INC UNSOLICITED"
+        "NASDAQ INC UNSOLICITED",
+        "Nasdaq, Inc."
       ],
       "filedSymbols": [
         "NDAQ",
@@ -28788,8 +28848,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 27,
-      "officials": 2,
+      "rows": 28,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -28890,6 +28950,7 @@
         "NEWMONT CORPORATION",
         "Newmont Corp. (NEM)",
         "NEWMONT CORP UNSOLICITED",
+        "Newmont Corp",
         "Newmont Corp Com Solicited Order Discretion Exercised",
         "Newmont Corp Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent"
       ],
@@ -28899,8 +28960,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 41,
-      "officials": 3,
+      "rows": 42,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -29427,7 +29488,8 @@
         "Servicenow Inc",
         "SERVICENOW INC UNSOLICITED",
         "Service Now Inc",
-        "ServiceNow, Inc."
+        "ServiceNow, Inc.",
+        "ServiceNow Inc."
       ],
       "filedSymbols": [
         "NOW",
@@ -29435,8 +29497,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 83,
-      "officials": 5,
+      "rows": 84,
+      "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -29679,15 +29741,16 @@
       "displayName": null,
       "filedAs": [
         "NETAPP INC",
-        "NETAPP INC UNSOLICITED"
+        "NETAPP INC UNSOLICITED",
+        "NETAPP, Inc."
       ],
       "filedSymbols": [
         "NTAP",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 34,
-      "officials": 2,
+      "rows": 35,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -29805,15 +29868,16 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "NORTHERN TRUST CORP"
+        "NORTHERN TRUST CORP",
+        "Northern Trust"
       ],
       "filedSymbols": [
         "NTRS",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 9,
-      "officials": 1,
+      "rows": 10,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -29915,8 +29979,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 129,
-      "officials": 9,
+      "rows": 130,
+      "officials": 10,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -30512,6 +30576,7 @@
         "ONEOK INC NEW",
         "ONEOK, Inc.",
         "ONEOK INC NEW UNSOLICITED",
+        "Oneok Inc.",
         "ONEOK, Inc. (OKE)"
       ],
       "filedSymbols": [
@@ -30520,8 +30585,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 50,
-      "officials": 4,
+      "rows": 51,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -30587,7 +30652,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 25,
+      "rows": 27,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -30928,8 +30993,8 @@
         "ORACLE CORPORATION",
         "Oracle Corp.",
         "ORACLE CORP UNSOLICITED",
-        "Oracle Corp. (ORCL)",
         "Oracle Corp",
+        "Oracle Corp. (ORCL)",
         "Oracle Corp Com Solicited Order Discretion Exercised",
         "ORACLE CORPORATION COM",
         "Oracle Corp Com"
@@ -30940,8 +31005,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 99,
-      "officials": 8,
+      "rows": 100,
+      "officials": 9,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -31479,7 +31544,8 @@
         "PALO ALTO NETWORKS INC UNSOLICITED",
         "Palo Alto Networks Inc",
         "Palo Alto Networks Inc Com",
-        "Palo Alto Networks Inc Com Solicited Order Discretion Exercised"
+        "Palo Alto Networks Inc Com Solicited Order Discretion Exercised",
+        "Palo Alto Networks Inc."
       ],
       "filedSymbols": [
         "PANW",
@@ -31487,8 +31553,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 78,
-      "officials": 2,
+      "rows": 79,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -33936,8 +34002,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 34,
-      "officials": 1,
+      "rows": 35,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -34220,6 +34286,7 @@
         "Paypal Hldgs Inc",
         "PAYPAL HOLDINGS INC COM",
         "PayPal Holdings, Inc. (PYPL)",
+        "Paypal",
         "Paypal Hldgs Inc Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent",
         "PAYPAL HOLDINGS INC UNSOLICITED"
       ],
@@ -34229,8 +34296,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 56,
-      "officials": 2,
+      "rows": 57,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -34325,7 +34392,8 @@
         "QUALCOMM, Inc.",
         "QUALCOMM, Inc. (QCOM)",
         "Qualcomm Inc Com Allocated Order Your Broker Acted As Agent",
-        "Qualcomm Inc Com Solicited Order Discretion Exercised"
+        "Qualcomm Inc Com Solicited Order Discretion Exercised",
+        "Qualcomm, Inc."
       ],
       "filedSymbols": [
         "QCOM",
@@ -34333,8 +34401,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 78,
-      "officials": 3,
+      "rows": 79,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -35824,15 +35892,16 @@
       "filedAs": [
         "ROCKWELL AUTOMATION INC",
         "ROCKWELL AUTOMATION INC NEW UNSOLICITED",
-        "ROCKWELL AUTOMATION INC NEW"
+        "ROCKWELL AUTOMATION INC NEW",
+        "Rockwell Automation Inc."
       ],
       "filedSymbols": [
         "ROK",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 24,
-      "officials": 1,
+      "rows": 25,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -35922,15 +35991,16 @@
       "filedAs": [
         "ROPER TECHNOLOGIES INC",
         "ROPER TECHNOLOGIES, INC",
-        "ROPER TECHNOLOGIES INC UNSOLICITED"
+        "ROPER TECHNOLOGIES INC UNSOLICITED",
+        "Roper Technologies Inc."
       ],
       "filedSymbols": [
         "ROP",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 68,
-      "officials": 1,
+      "rows": 69,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -36220,7 +36290,8 @@
         "RTX CORP UNSOLICITED",
         "RTX Corp Com",
         "Raytheon Technologies Corporation Common Stock",
-        "Rtx Corp"
+        "Rtx Corp",
+        "RTX Corp"
       ],
       "filedSymbols": [
         "RTX",
@@ -36228,8 +36299,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 50,
-      "officials": 3,
+      "rows": 51,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -36789,7 +36860,8 @@
         "SBA COMMUNICATIONS CORP NEW CLASS A",
         "SBA COMMUNICATIONS CORP CLASS A",
         "SBA COMMUNICATIONS CORP NEW CL A",
-        "SBA COMMUNICATIONS CORP NEW REIT UNSOLICITED"
+        "SBA COMMUNICATIONS CORP NEW REIT UNSOLICITED",
+        "SBA Communications Corporation"
       ],
       "filedSymbols": [
         "SBAC",
@@ -36797,8 +36869,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 20,
-      "officials": 1,
+      "rows": 21,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -37693,15 +37765,16 @@
         "SUPER MICRO COMPUTER INC COM NEW",
         "SUPER MICRO COMPUTER INC UNSOLICITED",
         "Super Micro Computer Inc Com",
-        "Super Micro Computer Inc Com New Solicited Order Discretion Exercised"
+        "Super Micro Computer Inc Com New Solicited Order Discretion Exercised",
+        "Super Micro Computer, Inc."
       ],
       "filedSymbols": [
         "SMCI",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
-      "officials": 1,
+      "rows": 43,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -37993,15 +38066,16 @@
       "filedAs": [
         "SYNOPSYS INC",
         "SYNOPSYS INC COM",
-        "SYNOPSYS INC UNSOLICITED"
+        "SYNOPSYS INC UNSOLICITED",
+        "Synopsys Inc."
       ],
       "filedSymbols": [
         "SNPS",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 66,
-      "officials": 1,
+      "rows": 67,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -38322,6 +38396,7 @@
         "S&P GLOBAL INC UNSOLICITED",
         "S&P Global, Inc.",
         "S&P Global, Inc. (SPGI)",
+        "S&P Global",
         "S&p Global Inc",
         "S&p Global Inc Com Solicited Order Discretion Exercised"
       ],
@@ -38331,8 +38406,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 75,
-      "officials": 5,
+      "rows": 76,
+      "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -38865,15 +38940,16 @@
       "displayName": null,
       "filedAs": [
         "STEEL DYNAMICS INC",
-        "STEEL DYNAMICS INC UNSOLICITED"
+        "STEEL DYNAMICS INC UNSOLICITED",
+        "Steel Dynamics, Inc."
       ],
       "filedSymbols": [
         "STLD",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 16,
-      "officials": 1,
+      "rows": 17,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -38928,15 +39004,16 @@
       "displayName": null,
       "filedAs": [
         "STATE STREET CORP",
-        "STATE STREET CORP UNSOLICITED"
+        "STATE STREET CORP UNSOLICITED",
+        "State Street Corporation"
       ],
       "filedSymbols": [
         "STT",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 15,
-      "officials": 1,
+      "rows": 16,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -39288,6 +39365,7 @@
         "SYNCHRONY FINL",
         "SYNCHRONY FINANCIAL",
         "SYNCHRONY FINANCIAL COM",
+        "Synchrony Financial",
         "Synchrony Finl Com",
         "Synchrony Finl Com Solicited Order Discretion Exercised",
         "SYNCHRONY FINL UNSOLICITED"
@@ -39297,8 +39375,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 20,
-      "officials": 1,
+      "rows": 21,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -39357,15 +39435,16 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "SYSCO CORP"
+        "SYSCO CORP",
+        "Sysco Corporation"
       ],
       "filedSymbols": [
         "SYY",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 36,
-      "officials": 1,
+      "rows": 37,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -39393,7 +39472,8 @@
         "AT&T Inc (T)",
         "At&t Inc",
         "AT&T INC UNSOLICITED",
-        "AT & T INC"
+        "AT & T INC",
+        "AT&T"
       ],
       "filedSymbols": [
         "T",
@@ -39401,8 +39481,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 93,
-      "officials": 3,
+      "rows": 94,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -39551,15 +39631,16 @@
       "displayName": null,
       "filedAs": [
         "TRANSDIGM GROUP INC",
-        "TRANSDIGM GROUP INCORPORATED"
+        "TRANSDIGM GROUP INCORPORATED",
+        "Transdigm Group Incorporated"
       ],
       "filedSymbols": [
         "TDG",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 54,
-      "officials": 2,
+      "rows": 55,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -39646,15 +39727,16 @@
       "filedAs": [
         "TELEDYNE TECHNOLOGIES IN",
         "TELEDYNE TECHNOLOGIES INC",
-        "TELEDYNE TECHNOLOGIES INC UNSOLICITED"
+        "TELEDYNE TECHNOLOGIES INC UNSOLICITED",
+        "Teledyne Technologies Incorporated"
       ],
       "filedSymbols": [
         "TDY",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 17,
-      "officials": 2,
+      "rows": 18,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -40448,9 +40530,9 @@
       "filedAs": [
         "T-MOBILE US INC",
         "T MOBILE US INC",
+        "T-Mobile US, Inc.",
         "T-MOBILE US INC COM",
-        "T-MOBILE US INC COM UNSOLICITED",
-        "T-Mobile US, Inc."
+        "T-MOBILE US INC COM UNSOLICITED"
       ],
       "filedSymbols": [
         "TMUS",
@@ -40458,8 +40540,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 80,
-      "officials": 3,
+      "rows": 81,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -40741,6 +40823,7 @@
         "TARGA RESOURCES CORP",
         "Targa Resources Corp.",
         "Targa Res Corp",
+        "Targa Resources Corp",
         "TARGA RESOURCES CORP UNSOLICITED"
       ],
       "filedSymbols": [
@@ -40750,8 +40833,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 35,
-      "officials": 2,
+      "rows": 36,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -41656,7 +41739,8 @@
         "Texas Instruments Inc",
         "Texas Instruments Incorporated",
         "Texas Instrs Inc",
-        "TEXAS INSTRUMENTS COM"
+        "TEXAS INSTRUMENTS COM",
+        "Texas Instruments Inc."
       ],
       "filedSymbols": [
         "TXN",
@@ -41664,8 +41748,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 102,
-      "officials": 5,
+      "rows": 103,
+      "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -42969,7 +43053,8 @@
         "Visa, Inc. (V)",
         "Visa Inc",
         "Visa Inc Com Cl A Solicited Order Discretion Exercised",
-        "Visa Inc Com Cl A Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent"
+        "Visa Inc Com Cl A Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent",
+        "Visa Inc."
       ],
       "filedSymbols": [
         "V",
@@ -42978,8 +43063,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 113,
-      "officials": 7,
+      "rows": 114,
+      "officials": 8,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -43455,8 +43540,8 @@
         "VALERO ENERGY CORP",
         "VALERO ENERGY CORP-NEW",
         "Valero Energy Corp. (VLO)",
-        "Valero Energy Corp New Com",
         "Valero Energy Corp",
+        "Valero Energy Corp New Com",
         "VALERO ENERGY CORP NEW UNSOLICITED"
       ],
       "filedSymbols": [
@@ -43465,8 +43550,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 37,
-      "officials": 4,
+      "rows": 38,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -43726,15 +43811,16 @@
       "displayName": null,
       "filedAs": [
         "VERISIGN INC",
-        "VERISIGN INC UNSOLICITED"
+        "VERISIGN INC UNSOLICITED",
+        "Verisign, Inc."
       ],
       "filedSymbols": [
         "VRSN",
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 30,
-      "officials": 1,
+      "rows": 31,
+      "officials": 2,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -44212,7 +44298,8 @@
         "VERIZON COMMUNICATIONS INC",
         "Verizon Communications, Inc.",
         "Verizon Communications, Inc. (VZ)",
-        "VERIZON COMMUNICATIONS INC UNSOLICITED"
+        "VERIZON COMMUNICATIONS INC UNSOLICITED",
+        "Verizon Communications"
       ],
       "filedSymbols": [
         "VZ",
@@ -44221,8 +44308,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 107,
-      "officials": 6,
+      "rows": 108,
+      "officials": 7,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -44812,6 +44899,7 @@
         "Wells Fargo & Co",
         "Wells Fargo & Co New Com Solicited Order Discretion Exercised",
         "Wells Fargo & Co.",
+        "Wells Fargo",
         "Wells Fargo & Co. (WFC)"
       ],
       "filedSymbols": [
@@ -44820,8 +44908,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 68,
-      "officials": 4,
+      "rows": 69,
+      "officials": 5,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -45200,7 +45288,8 @@
         "WILLIAMS COMPANIES INC",
         "The Williams Cos., Inc.",
         "WILLIAMS COS INC (DEL)",
-        "WILLIAMS COS INC (DEL) UNSOLICITED"
+        "WILLIAMS COS INC (DEL) UNSOLICITED",
+        "The Williams Companies, Inc."
       ],
       "filedSymbols": [
         "WMB",
@@ -45208,8 +45297,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 42,
-      "officials": 3,
+      "rows": 43,
+      "officials": 4,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -46107,10 +46196,11 @@
       "filedAs": [
         "EXXON MOBIL CORP",
         "EXXON MOBIL CORP UNSOLICITED",
+        "Exxon Mobil Corp. (XOM)",
         "EXXONMOBIL HLDGS CORP",
         "Exxon Mobil Corp.",
+        "Exxon Mobil Corp",
         "Exxon Mobil Corp Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent",
-        "Exxon Mobil Corp. (XOM)",
         "Exxonmobil Hldgs Corp",
         "EXXONMOBIL HOLDINGS CORP",
         "EXXONMOBIL HOLDINGS CORPORATION"
@@ -46121,8 +46211,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 91,
-      "officials": 4,
+      "rows": 94,
+      "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",

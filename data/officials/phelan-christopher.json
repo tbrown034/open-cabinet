@@ -1,0 +1,137 @@
+{
+  "name": "Phelan, Christopher",
+  "slug": "phelan-christopher",
+  "title": "Member & Chairman",
+  "agency": "Council of Economic Advisers",
+  "level": "Sub-Cabinet",
+  "filingType": "278-T Periodic Transaction Report",
+  "mostRecentFilingDate": "2026-12-05",
+  "transactions": [
+    {
+      "description": "Apple, Inc. (AAPL)",
+      "ticker": "AAPL",
+      "type": "Sale",
+      "date": "2026-10-07",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Enterprise Products Partners L.P. Common Stock (EPD)",
+      "ticker": "EPD",
+      "type": "Sale",
+      "date": "2026-10-07",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Exxon Mobil Corp. (XOM)",
+      "ticker": "XOM",
+      "type": "Sale",
+      "date": "2026-10-07",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Vivmark Residential REIT",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    }
+  ],
+  "sourceFilings": [
+    {
+      "date": "2026-12-05",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "label": "Christopher-Phelan-10.22-2026-278T"
+    }
+  ],
+  "lastIngestedDate": "2026-12-05",
+  "lastIngestedNewCount": 4,
+  "lastIngestedTrades": [
+    {
+      "description": "Apple, Inc. (AAPL)",
+      "ticker": "AAPL",
+      "type": "Sale",
+      "date": "2026-10-07",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Enterprise Products Partners L.P. Common Stock (EPD)",
+      "ticker": "EPD",
+      "type": "Sale",
+      "date": "2026-10-07",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Exxon Mobil Corp. (XOM)",
+      "ticker": "XOM",
+      "type": "Sale",
+      "date": "2026-10-07",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Vivmark Residential REIT",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    }
+  ],
+  "summary": "Phelan reported 4 transactions on 278-T periodic transaction reports, dated from Sept. 28, 2026 to Oct. 7, 2026: 4 sales (estimated $273K). None were flagged as filed late. Estimates use the midpoint of each reported range.",
+  "summarySource": "template",
+  "summaryFactSha256": "d20873d5004e48ee80f51d9eb3441f6714474bba7c9a8a94711bf9dee2426914"
+}
