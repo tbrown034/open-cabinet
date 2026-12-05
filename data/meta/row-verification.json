@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T14:33:39.325Z",
+  "generatedAt": "2026-12-05T14:33:26.355Z",
   "generatedBy": "scripts/build-row-verification.ts",
   "checkerVersion": "2026-09-06.1",
   "annualLane": {
@@ -8,9 +8,9 @@
     "rows": 21298
   },
   "summary": {
-    "rows": 35501,
+    "rows": 35513,
     "byState": {
-      "checked": 35252,
+      "checked": 35264,
       "human_verified": 213,
       "deterministic_agree": 0,
       "two_models_agree": 36,
@@ -23,7 +23,7 @@
       "0": 0,
       "1": 0,
       "2": 36,
-      "3": 35465
+      "3": 35477
     }
   },
   "rows": {
@@ -24897,6 +24897,106 @@
         "name": "agree"
       }
     },
+    "79c4e0d7cddf8f7c7f9d9a9b": {
+      "id": "79c4e0d7cddf8f7c7f9d9a9b",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "78ba775378a4864a99dfad0b": {
+      "id": "78ba775378a4864a99dfad0b",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "cac123876cb4fd206f58ba25": {
+      "id": "cac123876cb4fd206f58ba25",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "aabdb03d955b86fdb4301ab9": {
+      "id": "aabdb03d955b86fdb4301ab9",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "56a12cba84e47e9d56718b35": {
+      "id": "56a12cba84e47e9d56718b35",
+      "slug": "kratsios-michael-j",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
     "faba9bb2af0a3f8ddc0e8b24": {
       "id": "faba9bb2af0a3f8ddc0e8b24",
       "slug": "kratsios-michael-j",
@@ -26372,6 +26472,66 @@
         "model2": "none",
         "session": "none",
         "audit": "confirm",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d1c3a25aac6312bf1b0784a6": {
+      "id": "d1c3a25aac6312bf1b0784a6",
+      "slug": "kupor-scott-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "337a35afa36c08ff4ac17fdc": {
+      "id": "337a35afa36c08ff4ac17fdc",
+      "slug": "kupor-scott-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.97,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "1a4ff2811d3cb5498f11352d": {
+      "id": "1a4ff2811d3cb5498f11352d",
+      "slug": "kupor-scott-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.97,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
         "human": null,
         "implausible": [],
         "name": "agree"
@@ -46058,6 +46218,86 @@
         "model2": "none",
         "session": "none",
         "audit": "confirm",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "f01a7369f62ea0f06901c047": {
+      "id": "f01a7369f62ea0f06901c047",
+      "slug": "phelan-christopher",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "d389ab18fba226f7d1d1eb95": {
+      "id": "d389ab18fba226f7d1d1eb95",
+      "slug": "phelan-christopher",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "ef0d18654ff121c788b8fd1f": {
+      "id": "ef0d18654ff121c788b8fd1f",
+      "slug": "phelan-christopher",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "18e3131242a8fcd56c12e513": {
+      "id": "18e3131242a8fcd56c12e513",
+      "slug": "phelan-christopher",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.99,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
         "human": null,
         "implausible": [],
         "name": "agree"

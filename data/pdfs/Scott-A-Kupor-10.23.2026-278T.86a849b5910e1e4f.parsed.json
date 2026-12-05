@@ -1,0 +1,35 @@
+{
+  "key": "86a849b5910e1e4f",
+  "pdfSha256": "cead04672b2adba736581b804b2b27d14409c781cdf6c1fb3d7c5b6399856e67",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-12-05T14:33:09.802Z",
+  "transactions": [
+    {
+      "description": "Meta Platforms Inc. Class A Common Stock",
+      "ticker": "META",
+      "type": "Sale",
+      "date": "2026-09-24",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    },
+    {
+      "description": "Meta Platforms Inc. Class A Common Stock",
+      "ticker": "META",
+      "type": "Sale",
+      "date": "2026-09-24",
+      "amount": "$5,000,001-$25,000,000",
+      "lateFilingFlag": false,
+      "confidence": 0.97
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 7078,
+    "outputTokens": 184,
+    "estimatedCostUsd": 0.024
+  }
+}

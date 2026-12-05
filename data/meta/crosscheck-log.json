@@ -1,7 +1,7 @@
 {
   "version": 1,
   "checkerVersion": "2026-09-06.1",
-  "generatedAt": "2026-12-03T14:33:34.342Z",
+  "generatedAt": "2026-12-05T14:33:21.421Z",
   "entries": [
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/EC797C6A3CC5ABA085258DD4002D9D81/$FILE/Bryan-Bedford-02.27.2026-278T.pdf",
@@ -1267,6 +1267,29 @@
       "parseRecord": "legacy"
     },
     {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "slug": "kratsios-michael-j",
+      "filingDate": "2026-12-05",
+      "pdfFile": "Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "pdfSha256": "ae16219e0c6bdf62ffeddd6ac95739309495757676082cf1de98b8516680c517",
+      "candidateSha256": "c1ad59ce4ea5faa9765d6610b8e8480c126c8bbb3e0ff2c3158b5bc1e94a12ce",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 5,
+      "publishedRows": 5,
+      "parseRecord": "current",
+      "checkedAt": "2026-12-05T14:33:21.421Z"
+    },
+    {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
       "slug": "kratsios-michael-j",
       "filingDate": "2026-10-24",
@@ -1564,6 +1587,52 @@
       "state": "checked_tuple_agreement",
       "rowsCompared": 20,
       "parseRecord": "current"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
+      "slug": "kupor-scott-a",
+      "filingDate": "2026-12-05",
+      "pdfFile": "Scott-A-Kupor-10.19.2026-278T.pdf",
+      "pdfSha256": "e0a3cf2aea105d3a2f68725746dcb7ef58a408ce96fb5f46a2d80f0a7b2dfefc",
+      "candidateSha256": "7850ad37a5c022c4bbaa841fd3d6e3fde94fdb8c1fb1e8a51de08636532352f1",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 1,
+      "publishedRows": 1,
+      "parseRecord": "current",
+      "checkedAt": "2026-12-05T14:33:04.994Z"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+      "slug": "kupor-scott-a",
+      "filingDate": "2026-12-05",
+      "pdfFile": "Scott-A-Kupor-10.23.2026-278T.pdf",
+      "pdfSha256": "cead04672b2adba736581b804b2b27d14409c781cdf6c1fb3d7c5b6399856e67",
+      "candidateSha256": "e7f3f5112c28856afe78ae12b9ef83992a5f5a2434e721c613eb48e2128cbc68",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 2,
+      "publishedRows": 2,
+      "parseRecord": "current",
+      "checkedAt": "2026-12-05T14:33:11.343Z"
     },
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/026D1034BC6C312785258E9A002DB7CB/$FILE/Scott-A-Kupor-09.21.2026-278T.pdf",
@@ -2562,6 +2631,29 @@
       "state": "checked_tuple_agreement",
       "rowsCompared": 1,
       "parseRecord": "current"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "slug": "phelan-christopher",
+      "filingDate": "2026-12-05",
+      "pdfFile": "Christopher-Phelan-10.22-2026-278T.pdf",
+      "pdfSha256": "c8313d631f4fe94f67cfe4f0f8794f24f9ffdc7af508e1f729785b5a2810fef2",
+      "candidateSha256": "415ed285bd22b735a838a2987d199ff4588cf5b744378c640ec5bf2e39b04d25",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 4,
+      "publishedRows": 4,
+      "parseRecord": "current",
+      "checkedAt": "2026-12-05T14:32:58.344Z"
     },
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20DBB4C97563F8DE85258E0D002DCD7A/$FILE/John-Phelan-03.12.2026-278T(2).pdf",

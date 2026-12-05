@@ -211,8 +211,8 @@
           "evidence": "\"Apple Inc.\" filed with symbol APPL (Mullin, 6/24/2026)"
         }
       ],
-      "rows": 128,
-      "officials": 16,
+      "rows": 130,
+      "officials": 17,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -14315,15 +14315,15 @@
       "instrumentTypeSource": "inferred_from_name",
       "displayName": null,
       "filedAs": [
-        "Enterprise Products Partners L.P. Common Stock",
-        "Enterprise Products Partners L.P. Common Stock (EPD)"
+        "Enterprise Products Partners L.P. Common Stock (EPD)",
+        "Enterprise Products Partners L.P. Common Stock"
       ],
       "filedSymbols": [
         "EPD"
       ],
       "aliases": [],
-      "rows": 2,
-      "officials": 2,
+      "rows": 3,
+      "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -26758,10 +26758,10 @@
         "META PLATFORMS INC",
         "META PLATFORMS INC CL A",
         "META PLATFORMS INC CLASS A",
+        "Meta Platforms Inc. Class A Common Stock",
         "Meta Platforms Inc. Class A Common Stock (META)",
         "META PLATFORMS INC-CLASS A",
         "Meta Platforms Inc",
-        "Meta Platforms Inc. Class A Common Stock",
         "META PLATFORMS INC CL A UNSOLICITED",
         "META PLATFORMS INC CLASS CLASS A",
         "Meta Platforms Inc CL A",
@@ -26779,8 +26779,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 153,
-      "officials": 11,
+      "rows": 157,
+      "officials": 12,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",
@@ -30652,7 +30652,7 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 25,
+      "rows": 27,
       "officials": 3,
       "source": {
         "kind": "sec-company-tickers",
@@ -46196,11 +46196,11 @@
       "filedAs": [
         "EXXON MOBIL CORP",
         "EXXON MOBIL CORP UNSOLICITED",
+        "Exxon Mobil Corp. (XOM)",
         "EXXONMOBIL HLDGS CORP",
         "Exxon Mobil Corp.",
         "Exxon Mobil Corp",
         "Exxon Mobil Corp Com Solicited Order Discretion Exercised Allocated Order Your Broker Acted As Agent",
-        "Exxon Mobil Corp. (XOM)",
         "Exxonmobil Hldgs Corp",
         "EXXONMOBIL HOLDINGS CORP",
         "EXXONMOBIL HOLDINGS CORPORATION"
@@ -46211,8 +46211,8 @@
         "resolved:R3"
       ],
       "aliases": [],
-      "rows": 92,
-      "officials": 5,
+      "rows": 94,
+      "officials": 6,
       "source": {
         "kind": "sec-company-tickers",
         "url": "https://www.sec.gov/files/company_tickers.json",

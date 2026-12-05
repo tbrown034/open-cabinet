@@ -1,8 +1,8 @@
 {
-  "exportedAt": "2026-12-03T14:33:41.418Z",
+  "exportedAt": "2026-12-05T14:33:28.381Z",
   "extractionNote": "Rows are extracted from OGE filings by automated parsing (Claude PDF reading, PDF-parser and OCR cross-checks) and reviewed by a mix of software and human checks; the status on each row says which. A row is marked Checked when two independent reads of the filing agree on it and no check that ran disagrees. A page-image check also ran on filings through September 2026 and has been retired; the rows it covered keep their recorded status. Open the source PDF to confirm any row, and tell us if something is wrong. How rows are checked: https://open-cabinet.org/methodology#verification. Report an error: https://open-cabinet.org/about#feedback.",
-  "officialCount": 41,
-  "transactionCount": 35498,
+  "officialCount": 42,
+  "transactionCount": 35510,
   "underReviewCount": 0,
   "historicalCount": 3,
   "officials": [
@@ -22491,11 +22491,116 @@
       "confirmedDate": "2025-03-25",
       "departedDate": null,
       "formerOfficial": false,
-      "transactionCount": 74,
+      "transactionCount": 79,
       "underReviewCount": 0,
       "historicalCount": 0,
-      "mostRecentFilingDate": "2026-10-24",
+      "mostRecentFilingDate": "2026-12-05",
       "transactions": [
+        {
+          "description": "iShares National Muni Bond ETF (MUB)",
+          "ticker": "MUB",
+          "type": "Purchase",
+          "date": "2026-10-06",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "79c4e0d7cddf8f7c7f9d9a9b",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "etf",
+          "issuerLabel": null,
+          "resolvedTicker": "MUB",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
+          "ticker": "VTEB",
+          "type": "Sale",
+          "date": "2026-10-06",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "78ba775378a4864a99dfad0b",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "etf",
+          "issuerLabel": null,
+          "resolvedTicker": "VTEB",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "iShares National Muni Bond ETF (MUB)",
+          "ticker": "MUB",
+          "type": "Purchase",
+          "date": "2026-10-01",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "cac123876cb4fd206f58ba25",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "etf",
+          "issuerLabel": null,
+          "resolvedTicker": "MUB",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "iShares National Muni Bond ETF (MUB)",
+          "ticker": "MUB",
+          "type": "Purchase",
+          "date": "2026-09-30",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "aabdb03d955b86fdb4301ab9",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "etf",
+          "issuerLabel": null,
+          "resolvedTicker": "MUB",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
+          "ticker": "VTEB",
+          "type": "Sale",
+          "date": "2026-09-30",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "56a12cba84e47e9d56718b35",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "etf",
+          "issuerLabel": null,
+          "resolvedTicker": "VTEB",
+          "resolutionTier": "T1"
+        },
         {
           "description": "iShares National Muni Bond ETF (MUB)",
           "ticker": "MUB",
@@ -23863,11 +23968,74 @@
       "confirmedDate": "2025-07-09",
       "departedDate": null,
       "formerOfficial": false,
-      "transactionCount": 102,
+      "transactionCount": 105,
       "underReviewCount": 0,
       "historicalCount": 0,
-      "mostRecentFilingDate": "2026-10-24",
+      "mostRecentFilingDate": "2026-12-05",
       "transactions": [
+        {
+          "description": "Okta, Inc. (OKTA)",
+          "ticker": "OKTA",
+          "type": "Sale",
+          "date": "2026-10-16",
+          "amount": "$250,001-$500,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "d1c3a25aac6312bf1b0784a6",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": "OKTA",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "Meta Platforms Inc. Class A Common Stock",
+          "ticker": "META",
+          "type": "Sale",
+          "date": "2026-09-24",
+          "amount": "$500,001-$1,000,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "337a35afa36c08ff4ac17fdc",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": "META",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "Meta Platforms Inc. Class A Common Stock",
+          "ticker": "META",
+          "type": "Sale",
+          "date": "2026-09-24",
+          "amount": "$5,000,001-$25,000,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "1a4ff2811d3cb5498f11352d",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": "META",
+          "resolutionTier": "T1"
+        },
         {
           "description": "Airbnb Inc. Class A Common Stock (ABNB)",
           "ticker": "ABNB",
@@ -40959,6 +41127,106 @@
           "verificationScore": 3,
           "verificationState": "checked",
           "instrumentType": "private",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        }
+      ]
+    },
+    {
+      "name": "Phelan, Christopher",
+      "slug": "phelan-christopher",
+      "title": "Member & Chairman",
+      "agency": "Council of Economic Advisers",
+      "level": "Sub-Cabinet",
+      "confirmedDate": null,
+      "departedDate": null,
+      "formerOfficial": false,
+      "transactionCount": 4,
+      "underReviewCount": 0,
+      "historicalCount": 0,
+      "mostRecentFilingDate": "2026-12-05",
+      "transactions": [
+        {
+          "description": "Apple, Inc. (AAPL)",
+          "ticker": "AAPL",
+          "type": "Sale",
+          "date": "2026-10-07",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "f01a7369f62ea0f06901c047",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": "AAPL",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "Enterprise Products Partners L.P. Common Stock (EPD)",
+          "ticker": "EPD",
+          "type": "Sale",
+          "date": "2026-10-07",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "d389ab18fba226f7d1d1eb95",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "private",
+          "issuerLabel": null,
+          "resolvedTicker": null,
+          "resolutionTier": null
+        },
+        {
+          "description": "Exxon Mobil Corp. (XOM)",
+          "ticker": "XOM",
+          "type": "Sale",
+          "date": "2026-10-07",
+          "amount": "$100,001-$250,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "ef0d18654ff121c788b8fd1f",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": "XOM",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "Vivmark Residential REIT",
+          "ticker": null,
+          "type": "Sale",
+          "date": "2026-09-28",
+          "amount": "$15,001-$50,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "18e3131242a8fcd56c12e513",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
           "issuerLabel": null,
           "resolvedTicker": null,
           "resolutionTier": null
