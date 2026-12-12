@@ -5,8 +5,78 @@
   "agency": "Office of Science and Technology Policy",
   "level": "Sub-Cabinet",
   "filingType": "278-T Periodic Transaction Report",
-  "mostRecentFilingDate": "2026-10-24",
+  "mostRecentFilingDate": "2026-12-05",
   "transactions": [
+    {
+      "description": "iShares National Muni Bond ETF (MUB)",
+      "ticker": "MUB",
+      "type": "Purchase",
+      "date": "2026-10-06",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
+      "ticker": "VTEB",
+      "type": "Sale",
+      "date": "2026-10-06",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "iShares National Muni Bond ETF (MUB)",
+      "ticker": "MUB",
+      "type": "Purchase",
+      "date": "2026-10-01",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "iShares National Muni Bond ETF (MUB)",
+      "ticker": "MUB",
+      "type": "Purchase",
+      "date": "2026-09-30",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
+      "ticker": "VTEB",
+      "type": "Sale",
+      "date": "2026-09-30",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
     {
       "description": "iShares National Muni Bond ETF (MUB)",
       "ticker": "MUB",
@@ -846,10 +916,15 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Kratsios reported 74 transactions on 278-T periodic transaction reports, dated from Feb. 24, 2025 to Sept. 10, 2026: 31 sales (estimated $18.8M) and 43 purchases (estimated $3.9M). None were flagged as filed late. The most recent 278-T filing, posted by OGE Oct. 24, 2026, accounts for 8 of these, dated Sept. 10, 2026: 4 sales and 4 purchases. Estimates use the midpoint of each reported range.",
+  "summary": "Kratsios reported 79 transactions on 278-T periodic transaction reports, dated from Feb. 24, 2025 to Oct. 6, 2026: 33 sales (estimated $18.8M) and 46 purchases (estimated $3.9M). None were flagged as filed late. The most recent 278-T filing, posted by OGE Dec. 5, 2026, accounts for 5 of these, dated from Sept. 30, 2026 to Oct. 6, 2026: 2 sales and 3 purchases. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-03-25",
   "party": "R",
   "sourceFilings": [
+    {
+      "date": "2026-12-05",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "label": "Michael-J-Kratsios-10.24.2026-278T"
+    },
     {
       "date": "2026-10-24",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
@@ -923,17 +998,31 @@
       "label": "278-T"
     }
   ],
-  "lastIngestedDate": "2026-10-29",
-  "lastIngestedNewCount": 8,
+  "lastIngestedDate": "2026-12-05",
+  "lastIngestedNewCount": 5,
   "lastIngestedTrades": [
     {
       "description": "iShares National Muni Bond ETF (MUB)",
       "ticker": "MUB",
       "type": "Purchase",
-      "date": "2026-09-10",
+      "date": "2026-10-06",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
+      "ticker": "VTEB",
+      "type": "Sale",
+      "date": "2026-10-06",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
       "read": {
         "parser": "2026-09-05.2",
         "model": "claude-sonnet-4-6",
@@ -944,10 +1033,10 @@
       "description": "iShares National Muni Bond ETF (MUB)",
       "ticker": "MUB",
       "type": "Purchase",
-      "date": "2026-09-10",
+      "date": "2026-10-01",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
       "read": {
         "parser": "2026-09-05.2",
         "model": "claude-sonnet-4-6",
@@ -955,55 +1044,13 @@
       }
     },
     {
-      "description": "Schwab US TIPS ETF (SCHP)",
-      "ticker": "SCHP",
+      "description": "iShares National Muni Bond ETF (MUB)",
+      "ticker": "MUB",
       "type": "Purchase",
-      "date": "2026-09-10",
-      "amount": "$15,001-$50,000",
+      "date": "2026-09-30",
+      "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
-    {
-      "description": "Schwab US TIPS ETF (SCHP)",
-      "ticker": "SCHP",
-      "type": "Purchase",
-      "date": "2026-09-10",
-      "amount": "$15,001-$50,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
-    {
-      "description": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Class Shares (VTIP)",
-      "ticker": "VTIP",
-      "type": "Sale",
-      "date": "2026-09-10",
-      "amount": "$15,001-$50,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
-    {
-      "description": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Class Shares (VTIP)",
-      "ticker": "VTIP",
-      "type": "Sale",
-      "date": "2026-09-10",
-      "amount": "$15,001-$50,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
       "read": {
         "parser": "2026-09-05.2",
         "model": "claude-sonnet-4-6",
@@ -1014,24 +1061,10 @@
       "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
       "ticker": "VTEB",
       "type": "Sale",
-      "date": "2026-09-10",
+      "date": "2026-09-30",
       "amount": "$1,001-$15,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
-    {
-      "description": "Vanguard Tax-Exempt Bond Index Fund ETF Shares (VTEB)",
-      "ticker": "VTEB",
-      "type": "Sale",
-      "date": "2026-09-10",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
       "read": {
         "parser": "2026-09-05.2",
         "model": "claude-sonnet-4-6",
@@ -1040,5 +1073,5 @@
     }
   ],
   "summarySource": "template",
-  "summaryFactSha256": "75a1d348d98bf87611a7752922d52f32d13aa764c83c5405e28fc83b9647ee4c"
+  "summaryFactSha256": "788883180efc693d9b64f79cca56b3aaf382497e3e7060a9e74c08d7f278e01f"
 }

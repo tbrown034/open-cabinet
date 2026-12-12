@@ -5,8 +5,50 @@
   "agency": "Office of Personnel Management",
   "level": "Sub-Cabinet",
   "filingType": "278-T Periodic Transaction Report",
-  "mostRecentFilingDate": "2026-10-24",
+  "mostRecentFilingDate": "2026-12-05",
   "transactions": [
+    {
+      "description": "Okta, Inc. (OKTA)",
+      "ticker": "OKTA",
+      "type": "Sale",
+      "date": "2026-10-16",
+      "amount": "$250,001-$500,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Meta Platforms Inc. Class A Common Stock",
+      "ticker": "META",
+      "type": "Sale",
+      "date": "2026-09-24",
+      "amount": "$500,001-$1,000,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
+    {
+      "description": "Meta Platforms Inc. Class A Common Stock",
+      "ticker": "META",
+      "type": "Sale",
+      "date": "2026-09-24",
+      "amount": "$5,000,001-$25,000,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      }
+    },
     {
       "description": "Airbnb Inc. Class A Common Stock (ABNB)",
       "ticker": "ABNB",
@@ -1147,10 +1189,20 @@
       "sourcePage": 2
     }
   ],
-  "summary": "Kupor reported 102 transactions on 278-T periodic transaction reports, dated from July 17, 2025 to Sept. 21, 2026: 101 sales (estimated $62.5M) and 1 purchase (estimated $3.0M). None were flagged as filed late. The most recent 278-T filings, posted by OGE Oct. 24, 2026, account for 7 of these, dated from Aug. 21, 2026 to Sept. 21, 2026: 7 sales. Estimates use the midpoint of each reported range.",
+  "summary": "Kupor reported 105 transactions on 278-T periodic transaction reports, dated from July 17, 2025 to Oct. 16, 2026: 104 sales (estimated $78.6M) and 1 purchase (estimated $3.0M). None were flagged as filed late. The most recent 278-T filings, posted by OGE Dec. 5, 2026, account for 3 of these, dated from Sept. 24, 2026 to Oct. 16, 2026: 3 sales. Estimates use the midpoint of each reported range.",
   "confirmedDate": "2025-07-09",
   "party": "R",
   "sourceFilings": [
+    {
+      "date": "2026-12-05",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
+      "label": "Scott-A-Kupor-10.19.2026-278T"
+    },
+    {
+      "date": "2026-12-05",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+      "label": "Scott-A-Kupor-10.23.2026-278T"
+    },
     {
       "date": "2026-10-24",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/026D1034BC6C312785258E9A002DB7CB/$FILE/Scott-A-Kupor-09.21.2026-278T.pdf",
@@ -1237,31 +1289,17 @@
       "label": "278-T"
     }
   ],
-  "lastIngestedDate": "2026-10-29",
-  "lastIngestedNewCount": 9,
+  "lastIngestedDate": "2026-12-05",
+  "lastIngestedNewCount": 3,
   "lastIngestedTrades": [
-    {
-      "description": "Airbnb Inc. Class A Common Stock (ABNB)",
-      "ticker": "ABNB",
-      "type": "Sale",
-      "date": "2026-09-21",
-      "amount": "$250,001-$500,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/026D1034BC6C312785258E9A002DB7CB/$FILE/Scott-A-Kupor-09.21.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
     {
       "description": "Okta, Inc. (OKTA)",
       "ticker": "OKTA",
       "type": "Sale",
-      "date": "2026-09-21",
-      "amount": "$1,000,001-$5,000,000",
+      "date": "2026-10-16",
+      "amount": "$250,001-$500,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/026D1034BC6C312785258E9A002DB7CB/$FILE/Scott-A-Kupor-09.21.2026-278T.pdf",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
       "read": {
         "parser": "2026-09-05.2",
         "model": "claude-sonnet-4-6",
@@ -1269,13 +1307,13 @@
       }
     },
     {
-      "description": "Airbnb Inc. Class A Common Stock",
-      "ticker": "ABNB",
+      "description": "Meta Platforms Inc. Class A Common Stock",
+      "ticker": "META",
       "type": "Sale",
-      "date": "2026-08-21",
-      "amount": "$1,000,001-$5,000,000",
+      "date": "2026-09-24",
+      "amount": "$500,001-$1,000,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8FD9D6011188F9BE85258E9A002DB7D1/$FILE/Scott-A-Kupor-08.24.2026-278T.pdf",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
       "read": {
         "parser": "2026-09-05.2",
         "model": "claude-sonnet-4-6",
@@ -1283,83 +1321,13 @@
       }
     },
     {
-      "description": "Figma Common Stock",
-      "ticker": null,
+      "description": "Meta Platforms Inc. Class A Common Stock",
+      "ticker": "META",
       "type": "Sale",
-      "date": "2026-08-21",
-      "amount": "$15,001-$50,000",
+      "date": "2026-09-24",
+      "amount": "$5,000,001-$25,000,000",
       "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8FD9D6011188F9BE85258E9A002DB7D1/$FILE/Scott-A-Kupor-08.24.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
-    {
-      "description": "Okta, Inc.",
-      "ticker": "OKTA",
-      "type": "Sale",
-      "date": "2026-08-21",
-      "amount": "$100,001-$250,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8FD9D6011188F9BE85258E9A002DB7D1/$FILE/Scott-A-Kupor-08.24.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
-    {
-      "description": "Pinterest, Inc.",
-      "ticker": "PINS",
-      "type": "Sale",
-      "date": "2026-08-21",
-      "amount": "$100,001-$250,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8FD9D6011188F9BE85258E9A002DB7D1/$FILE/Scott-A-Kupor-08.24.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
-    {
-      "description": "Samsara Inc. Class A Common Stock",
-      "ticker": "IOT",
-      "type": "Sale",
-      "date": "2026-08-21",
-      "amount": "$1,000,001-$5,000,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8FD9D6011188F9BE85258E9A002DB7D1/$FILE/Scott-A-Kupor-08.24.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
-    {
-      "description": "Erasca Inc. Common Stock (ERAS)",
-      "ticker": "ERAS",
-      "type": "Sale",
-      "date": "2026-07-30",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B157175D415FEC4685258E82002DBEBE/$FILE/Scott-A-Kupor-07.31.2026-278T.pdf",
-      "read": {
-        "parser": "2026-09-05.2",
-        "model": "claude-sonnet-4-6",
-        "prompt": "2662c84e"
-      }
-    },
-    {
-      "description": "Revolution Medicines Inc. Common Stock (RVMD)",
-      "ticker": "RVMD",
-      "type": "Sale",
-      "date": "2026-07-30",
-      "amount": "$1,001-$15,000",
-      "lateFilingFlag": false,
-      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B157175D415FEC4685258E82002DBEBE/$FILE/Scott-A-Kupor-07.31.2026-278T.pdf",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
       "read": {
         "parser": "2026-09-05.2",
         "model": "claude-sonnet-4-6",
@@ -1368,5 +1336,5 @@
     }
   ],
   "summarySource": "template",
-  "summaryFactSha256": "a88596e6ab330ae40f36dcbeb92ee29487bc639915701b3ddbf9dc3d9dbc64b6"
+  "summaryFactSha256": "25654a3097861a5a76c54e938b348c0699f8b8f9224b125ddac7b6ab06c43e0c"
 }

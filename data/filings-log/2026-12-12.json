@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "slug": "vaden-stephen-a",
+      "name": "Vaden, Stephen A",
+      "title": "Deputy Secretary",
+      "agency": "Department of Agriculture",
+      "newCount": 4,
+      "primaryFilingUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "postedDate": "2026-12-12",
+      "filingUrls": [
+        "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf"
+      ],
+      "trades": [
+        {
+          "description": "The Home Depot, Inc. (HD)",
+          "ticker": "HD",
+          "type": "Sale",
+          "amount": "$1,001-$15,000",
+          "date": "2026-09-14",
+          "lateFilingFlag": false
+        },
+        {
+          "description": "The Home Depot, Inc. (HD)",
+          "ticker": "HD",
+          "type": "Sale",
+          "amount": "$1,001-$15,000",
+          "date": "2026-09-14",
+          "lateFilingFlag": false
+        },
+        {
+          "description": "O'Reilly Automotive (ORLY)",
+          "ticker": "ORLY",
+          "type": "Purchase",
+          "amount": "$1,001-$15,000",
+          "date": "2026-09-14",
+          "lateFilingFlag": false
+        },
+        {
+          "description": "O'Reilly Automotive (ORLY)",
+          "ticker": "ORLY",
+          "type": "Purchase",
+          "amount": "$1,001-$15,000",
+          "date": "2026-09-14",
+          "lateFilingFlag": false
+        }
+      ]
+    }
+  ],
+  "alsoNew": [
+    {
+      "name": "Kratsios, Michael J",
+      "slug": "kratsios-michael-j",
+      "title": "Director, Office of Science and Technology Policy",
+      "agency": "Office of Science and Technology Policy",
+      "newTradeCount": 5,
+      "postedDate": "2026-12-05"
+    },
+    {
+      "name": "Kupor, Scott A",
+      "slug": "kupor-scott-a",
+      "title": "Director, Office of Personnel Management",
+      "agency": "Office of Personnel Management",
+      "newTradeCount": 3,
+      "postedDate": "2026-12-05"
+    },
+    {
+      "name": "Phelan, Christopher",
+      "slug": "phelan-christopher",
+      "title": "Member & Chairman",
+      "agency": "Council of Economic Advisers",
+      "newTradeCount": 4,
+      "postedDate": "2026-12-05"
+    },
+    {
+      "name": "Clayton, Walter J",
+      "slug": "clayton-walter-j",
+      "title": "Director",
+      "agency": "Office of Director of National Intelligence",
+      "newTradeCount": 115,
+      "postedDate": "2026-12-03"
+    }
+  ],
+  "trackedOfficialCount": 39
+}
