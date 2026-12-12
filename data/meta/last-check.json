@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-05T14:33:24.026Z",
+  "lastChecked": "2026-12-12T14:32:35.493Z",
   "knownFilingUrls": [
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/024D876AAE518C5085258CEB006E7E2E/$FILE/Donald-J-Trump-08.12.2025-278T(2)%20AMENDED.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/026D1034BC6C312785258E9A002DB7CB/$FILE/Scott-A-Kupor-09.21.2026-278T.pdf",
@@ -98,6 +98,7 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B410FFBD2E16727285258C8D002C7DC5/$FILE/Robert-F-Kennedy-Jr-05.09.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B4CE0F89A53C856485258C9E002C8AF2/$FILE/Tulsi-Gabbard-05.21.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B50015413EC02B9085258CC9002C84A8/$FILE/Michael-J-Kratsios-06.09.2025-278T.pdf",
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B8D0AFF6500BD71F85258D00002BFAF9/$FILE/Lori-Chavez-DeRemer-07.02.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BC33926D1346296F85258D86003449A3/$FILE/Bryan-Bedford-11.03.2025-278T.pdf",
@@ -146,6 +147,7 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FED6F4F51D33882F85258C8A002C760E/$FILE/Sean-Duffy-04.23.2025-278T.pdf"
   ],
   "knownFilingsByOfficial": {
+    "Vaden, Stephen A": 2,
     "Phelan, Christopher": 1,
     "Kupor, Scott A": 19,
     "Kratsios, Michael J": 14,
@@ -164,7 +166,6 @@
     "Bailey, Sara": 1,
     "Phelan, John": 13,
     "Miran, Stephen I": 3,
-    "Vaden, Stephen A": 1,
     "Bedford, Bryan": 4,
     "Wright, Christopher": 4,
     "Turner, Eric Scott": 2,
@@ -189,38 +190,11 @@
   },
   "newFilings": [
     {
-      "name": "Phelan, Christopher",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
-      "docDate": "2026-12-05T04:19:41",
-      "agency": "Council of Economic Advisers",
-      "title": "Member & Chairman",
-      "level": "Level II",
-      "status": "imported"
-    },
-    {
-      "name": "Kupor, Scott A",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
-      "docDate": "2026-12-05T04:19:08",
-      "agency": "Office of Personnel Management",
-      "title": "Director",
-      "level": "Level II",
-      "status": "imported"
-    },
-    {
-      "name": "Kupor, Scott A",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
-      "docDate": "2026-12-05T04:19:08",
-      "agency": "Office of Personnel Management",
-      "title": "Director",
-      "level": "Level II",
-      "status": "imported"
-    },
-    {
-      "name": "Kratsios, Michael J",
-      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
-      "docDate": "2026-12-05T04:19:07",
-      "agency": "Office of Science and Technology Policy",
-      "title": "Director",
+      "name": "Vaden, Stephen A",
+      "pdfUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "docDate": "2026-12-12T04:20:13",
+      "agency": "Department of Agriculture",
+      "title": "Deputy Secretary",
       "level": "Level II",
       "status": "imported"
     }

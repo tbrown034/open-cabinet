@@ -1,7 +1,7 @@
 {
   "version": 1,
   "checkerVersion": "2026-09-06.1",
-  "generatedAt": "2026-12-05T14:33:21.421Z",
+  "generatedAt": "2026-12-12T14:32:32.799Z",
   "entries": [
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/EC797C6A3CC5ABA085258DD4002D9D81/$FILE/Bryan-Bedford-02.27.2026-278T.pdf",
@@ -27376,6 +27376,29 @@
       "state": "checked_tuple_agreement",
       "rowsCompared": 37,
       "parseRecord": "current"
+    },
+    {
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "slug": "vaden-stephen-a",
+      "filingDate": "2026-12-12",
+      "pdfFile": "Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "pdfSha256": "8dbdf4ff13ac3d0568beb672485ba0a29467952bdcd85768047da5d77f4b3eaa",
+      "candidateSha256": "e9c8a6856ae07d98bc5fd9ac0d44969e119aa42da9a3fffea4740c3303f1c2e3",
+      "checkerVersion": "2026-09-06.1",
+      "state": "checked_tuple_agreement",
+      "comparedFields": [
+        "type",
+        "date",
+        "amount",
+        "lateFilingFlag",
+        "rowCount",
+        "printedRowContinuity",
+        "assetNameSharedWord"
+      ],
+      "rowsCompared": 4,
+      "publishedRows": 4,
+      "parseRecord": "current",
+      "checkedAt": "2026-12-12T14:32:32.799Z"
     },
     {
       "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/26AA499A708D62B285258DDC002DD79C/$FILE/Stephen-A-Vaden-03.19.2026-278T.pdf",

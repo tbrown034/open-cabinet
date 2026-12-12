@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T14:33:26.355Z",
+  "generatedAt": "2026-12-12T14:32:37.823Z",
   "generatedBy": "scripts/build-row-verification.ts",
   "checkerVersion": "2026-09-06.1",
   "annualLane": {
@@ -8,9 +8,9 @@
     "rows": 21298
   },
   "summary": {
-    "rows": 35513,
+    "rows": 35517,
     "byState": {
-      "checked": 35264,
+      "checked": 35268,
       "human_verified": 213,
       "deterministic_agree": 0,
       "two_models_agree": 36,
@@ -23,7 +23,7 @@
       "0": 0,
       "1": 0,
       "2": 36,
-      "3": 35477
+      "3": 35481
     }
   },
   "rows": {
@@ -848758,6 +848758,86 @@
         "human": null,
         "implausible": [],
         "name": "none"
+      }
+    },
+    "60544dafe5ccb714b3538cc4": {
+      "id": "60544dafe5ccb714b3538cc4",
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "8581b8f45c7fafc2ebdc1517": {
+      "id": "8581b8f45c7fafc2ebdc1517",
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "0bdb3db308cfa617debcb821": {
+      "id": "0bdb3db308cfa617debcb821",
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
+      }
+    },
+    "446d604368238b5d5b8fb776": {
+      "id": "446d604368238b5d5b8fb776",
+      "slug": "vaden-stephen-a",
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "score": 3,
+      "state": "checked",
+      "lane": "text",
+      "note": "A PDF parser and an AI model each read this filing and agreed on every row.",
+      "gates": {
+        "read1Confidence": 0.95,
+        "text": "agree",
+        "ocr": "none",
+        "model2": "none",
+        "session": "none",
+        "audit": "none",
+        "human": null,
+        "implausible": [],
+        "name": "agree"
       }
     },
     "dc2c9762e044beba8a50ebad": {

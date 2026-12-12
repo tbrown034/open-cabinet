@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T14:33:27.456Z",
+  "generatedAt": "2026-12-12T14:32:38.945Z",
   "generatedBy": "scripts/build-asset-resolution.ts",
   "sources": {
     "nasdaqlisted.txt": {
@@ -17,9 +17,9 @@
     }
   },
   "summary": {
-    "rows": 35513,
+    "rows": 35517,
     "byType": {
-      "common_stock": 31322,
+      "common_stock": 31326,
       "mutual_fund": 440,
       "etf": 883,
       "private": 401,
@@ -31,13 +31,13 @@
       "treasury": 14
     },
     "byTier": {
-      "T1": 27727,
+      "T1": 27731,
       "n/a": 3308,
       "none": 3538,
       "T2": 940
     },
     "byRule": {
-      "R1 filed ticker, corroborated": 1132,
+      "R1 filed ticker, corroborated": 1136,
       "typed mutual_fund: no stock ticker": 440,
       "no exact match": 3234,
       "R1 filed ETF symbol, every distinctive word in the listing": 149,
@@ -534216,6 +534216,74 @@
         "BNDX"
       ],
       "slug": "ueland-eric-m"
+    },
+    "60544dafe5ccb714b3538cc4": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "OREILLY AUTO",
+      "resolvedTicker": "ORLY",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol ORLY (filed)",
+        "listed as \"O'Reilly Automotive, Inc. - Common Stock\" on Nasdaq",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "ORLY"
+      ],
+      "slug": "vaden-stephen-a"
+    },
+    "8581b8f45c7fafc2ebdc1517": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "OREILLY AUTO",
+      "resolvedTicker": "ORLY",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol ORLY (filed)",
+        "listed as \"O'Reilly Automotive, Inc. - Common Stock\" on Nasdaq",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "ORLY"
+      ],
+      "slug": "vaden-stephen-a"
+    },
+    "0bdb3db308cfa617debcb821": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "HOME DEPOT",
+      "resolvedTicker": "HD",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol HD (filed)",
+        "listed as \"Home Depot, Inc. (The) Common Stock\" on N",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "HD"
+      ],
+      "slug": "vaden-stephen-a"
+    },
+    "446d604368238b5d5b8fb776": {
+      "instrumentType": "common_stock",
+      "issuerLabel": null,
+      "nameKey": "HOME DEPOT",
+      "resolvedTicker": "HD",
+      "tier": "T1",
+      "rule": "R1 filed ticker, corroborated",
+      "evidence": [
+        "printed symbol HD (filed)",
+        "listed as \"Home Depot, Inc. (The) Common Stock\" on N",
+        "printed name matches the listing exactly"
+      ],
+      "candidates": [
+        "HD"
+      ],
+      "slug": "vaden-stephen-a"
     },
     "dc2c9762e044beba8a50ebad": {
       "instrumentType": "common_stock",

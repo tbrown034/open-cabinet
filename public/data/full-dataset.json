@@ -1,8 +1,8 @@
 {
-  "exportedAt": "2026-12-05T14:33:28.381Z",
+  "exportedAt": "2026-12-12T14:32:39.912Z",
   "extractionNote": "Rows are extracted from OGE filings by automated parsing (Claude PDF reading, PDF-parser and OCR cross-checks) and reviewed by a mix of software and human checks; the status on each row says which. A row is marked Checked when two independent reads of the filing agree on it and no check that ran disagrees. A page-image check also ran on filings through September 2026 and has been retired; the rows it covered keep their recorded status. Open the source PDF to confirm any row, and tell us if something is wrong. How rows are checked: https://open-cabinet.org/methodology#verification. Report an error: https://open-cabinet.org/about#feedback.",
   "officialCount": 42,
-  "transactionCount": 35510,
+  "transactionCount": 35514,
   "underReviewCount": 0,
   "historicalCount": 3,
   "officials": [
@@ -684906,11 +684906,95 @@
       "confirmedDate": "2025-06-10",
       "departedDate": null,
       "formerOfficial": false,
-      "transactionCount": 24,
+      "transactionCount": 28,
       "underReviewCount": 0,
       "historicalCount": 0,
-      "mostRecentFilingDate": "2026-04-17",
+      "mostRecentFilingDate": "2026-12-12",
       "transactions": [
+        {
+          "description": "O'Reilly Automotive (ORLY)",
+          "ticker": "ORLY",
+          "type": "Purchase",
+          "date": "2026-09-14",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "60544dafe5ccb714b3538cc4",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": "ORLY",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "O'Reilly Automotive (ORLY)",
+          "ticker": "ORLY",
+          "type": "Purchase",
+          "date": "2026-09-14",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "8581b8f45c7fafc2ebdc1517",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": "ORLY",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "The Home Depot, Inc. (HD)",
+          "ticker": "HD",
+          "type": "Sale",
+          "date": "2026-09-14",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "0bdb3db308cfa617debcb821",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": "HD",
+          "resolutionTier": "T1"
+        },
+        {
+          "description": "The Home Depot, Inc. (HD)",
+          "ticker": "HD",
+          "type": "Sale",
+          "date": "2026-09-14",
+          "amount": "$1,001-$15,000",
+          "lateFilingFlag": false,
+          "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+          "read": {
+            "parser": "2026-09-05.2",
+            "model": "claude-sonnet-4-6",
+            "prompt": "2662c84e"
+          },
+          "recordId": "446d604368238b5d5b8fb776",
+          "verificationScore": 3,
+          "verificationState": "checked",
+          "instrumentType": "common_stock",
+          "issuerLabel": null,
+          "resolvedTicker": "HD",
+          "resolutionTier": "T1"
+        },
         {
           "description": "Alphabet, Inc. (GOOG)",
           "ticker": "GOOG",
