@@ -89,7 +89,7 @@ export default async function FilingUpdatePage({
               {displayName(item.name)}
             </Link>
             {item.newOfficial && (
-              <span className="ml-2 align-middle bg-neutral-900 text-white text-[10px] uppercase tracking-wider px-1.5 py-0.5">
+              <span className="ml-2 inline-block whitespace-nowrap align-middle bg-neutral-900 text-white text-[10px] uppercase tracking-wider px-1.5 py-0.5">
                 New to Open Cabinet
               </span>
             )}
@@ -118,6 +118,20 @@ export default async function FilingUpdatePage({
                         Late
                       </span>
                     )}
+                    {t.sourceUrl && t.sourcePage && t.sourceRow && (
+                      <div className="mt-1 text-xs text-neutral-600">
+                        {t.date && <>{formatDate(t.date)} · </>}
+                        <a
+                          href={`${t.sourceUrl}#page=${t.sourcePage}`}
+                          className="inline-block whitespace-nowrap underline underline-offset-2"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          PDF p. {t.sourcePage}, row {t.sourceRow}
+                        </a>
+                      </div>
+                    )}
+                    {t.notes && <div className="mt-1 text-xs text-neutral-700">Filing note · “{t.notes}”</div>}
                   </td>
                   <td
                     className={`py-2 pr-4 whitespace-nowrap ${isSale(t.type) ? "text-red-700" : "text-emerald-700"}`}
@@ -151,19 +165,19 @@ export default async function FilingUpdatePage({
             >
               Full record
             </Link>
-            {item.primaryFilingUrl && (
-              <>
+            {(item.filingUrls?.length ? item.filingUrls : [item.primaryFilingUrl]).filter(Boolean).map((url, index, urls) => (
+              <span key={url}>
                 {" · "}
                 <a
-                  href={item.primaryFilingUrl}
+                  href={url}
                   className="text-neutral-500 underline underline-offset-4"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  OGE filing (PDF)
+                  OGE filing{urls.length > 1 ? ` ${index + 1}` : ""} (PDF)
                 </a>
-              </>
-            )}
+              </span>
+            ))}
           </p>
         </section>
       ))}

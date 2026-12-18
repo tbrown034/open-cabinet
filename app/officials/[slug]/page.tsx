@@ -516,6 +516,13 @@ export default async function OfficialPage({
   );
   const ingestedDate = official.lastIngestedDate;
   const newCount = official.lastIngestedNewCount ?? 0;
+  const addedUrls = new Set(
+    (official.lastIngestedTrades ?? []).filter(isPeriodicRow).map((t) => t.sourceUrl).filter(Boolean)
+  );
+  const addedDates = [...new Set((official.sourceFilings ?? [])
+    .filter((f) => f.url && addedUrls.has(f.url)).map((f) => f.date))].sort();
+  const addedReports = addedUrls.size > 1 ? `${addedUrls.size} 278-T reports` : "a 278-T";
+  const postedDates = (addedDates.length ? addedDates : [ogeFilingDate]).map((d) => formatDate(d)).join(", ");
   const indexDate = new Date(index.lastUpdated + "T00:00:00");
   const recentCutoffStr = new Date(
     indexDate.getTime() - 14 * 24 * 60 * 60 * 1000
@@ -592,7 +599,7 @@ export default async function OfficialPage({
                 : "bg-white text-neutral-900"
             }`}
           >
-            {isFirstAppearance ? "New official" : "New filing"}
+            {isFirstAppearance ? "New official" : addedUrls.size > 1 ? "New filings" : "New filing"}
           </span>
           <span className="text-neutral-300">
             {isFirstAppearance ? (
@@ -601,8 +608,8 @@ export default async function OfficialPage({
                   {displayName(official.name)} is new on Open Cabinet.
                 </span>{" "}
                 We added {newCount.toLocaleString()} trade
-                {newCount === 1 ? "" : "s"} from a 278-T posted to OGE on{" "}
-                {formatDate(ogeFilingDate)} (added {formatDate(ingestedDate!)}).
+                {newCount === 1 ? "" : "s"} from {addedReports} posted by OGE on{" "}
+                {postedDates} (added {formatDate(ingestedDate!)}).
               </>
             ) : newCount > 0 ? (
               <>
@@ -610,8 +617,8 @@ export default async function OfficialPage({
                   +{newCount.toLocaleString()} new trade
                   {newCount === 1 ? "" : "s"}
                 </span>{" "}
-                for {displayName(official.name)} from a 278-T posted to OGE on{" "}
-                {formatDate(ogeFilingDate)} (added {formatDate(ingestedDate!)}).
+                for {displayName(official.name)} from {addedReports} posted by OGE on{" "}
+                {postedDates} (added {formatDate(ingestedDate!)}).
               </>
             ) : (
               <>

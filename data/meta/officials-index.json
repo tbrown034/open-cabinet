@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-18",
   "officials": [
     {
       "name": "Bailey, Sara",
@@ -108,6 +108,20 @@
       "mostRecentFilingDate": "2025-09-09",
       "confirmedDate": "2025-03-10",
       "departedDate": "2026-04-20",
+      "dataStatus": "parsed"
+    },
+    {
+      "name": "Clayton, Walter J",
+      "slug": "clayton-walter-j",
+      "title": "Director of National Intelligence",
+      "agency": "Office of the Director of National Intelligence",
+      "level": "Cabinet",
+      "transactionCount": 115,
+      "mostRecentFilingDate": "2026-12-03",
+      "confirmedDate": "2026-07-28",
+      "lastIngestedDate": "2026-12-18",
+      "lastIngestedNewCount": 115,
+      "departedDate": null,
       "dataStatus": "parsed"
     },
     {
@@ -240,11 +254,11 @@
       "agency": "Office of Science and Technology Policy",
       "level": "Sub-Cabinet",
       "party": "R",
-      "transactionCount": 74,
-      "mostRecentFilingDate": "2026-10-24",
+      "transactionCount": 79,
+      "mostRecentFilingDate": "2026-12-05",
       "confirmedDate": "2025-03-25",
-      "lastIngestedDate": "2026-10-29",
-      "lastIngestedNewCount": 8,
+      "lastIngestedDate": "2026-12-18",
+      "lastIngestedNewCount": 5,
       "departedDate": null,
       "dataStatus": "parsed"
     },
@@ -255,11 +269,11 @@
       "agency": "Office of Personnel Management",
       "level": "Sub-Cabinet",
       "party": "R",
-      "transactionCount": 102,
-      "mostRecentFilingDate": "2026-10-24",
+      "transactionCount": 105,
+      "mostRecentFilingDate": "2026-12-05",
       "confirmedDate": "2025-07-09",
-      "lastIngestedDate": "2026-10-29",
-      "lastIngestedNewCount": 9,
+      "lastIngestedDate": "2026-12-18",
+      "lastIngestedNewCount": 3,
       "departedDate": null,
       "dataStatus": "parsed"
     },
@@ -415,6 +429,20 @@
       "dataStatus": "parsed"
     },
     {
+      "name": "Phelan, Christopher",
+      "slug": "phelan-christopher",
+      "title": "Chairman",
+      "agency": "Council of Economic Advisers",
+      "level": "Sub-Cabinet",
+      "transactionCount": 4,
+      "mostRecentFilingDate": "2026-12-05",
+      "confirmedDate": "2026-08-07",
+      "lastIngestedDate": "2026-12-18",
+      "lastIngestedNewCount": 4,
+      "departedDate": null,
+      "dataStatus": "parsed"
+    },
+    {
       "name": "Phelan, John",
       "slug": "phelan-john",
       "title": "Secretary of the Navy",
@@ -492,11 +520,11 @@
       "agency": "Department of Agriculture",
       "level": "Sub-Cabinet",
       "party": "R",
-      "transactionCount": 24,
-      "mostRecentFilingDate": "2026-04-17",
+      "transactionCount": 28,
+      "mostRecentFilingDate": "2026-12-12",
       "confirmedDate": "2025-06-10",
-      "lastIngestedDate": "2026-05-14",
-      "lastIngestedNewCount": 6,
+      "lastIngestedDate": "2026-12-18",
+      "lastIngestedNewCount": 4,
       "departedDate": null,
       "dataStatus": "parsed"
     },

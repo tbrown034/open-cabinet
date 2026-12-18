@@ -94,6 +94,15 @@ describe("instrument typing", () => {
 });
 
 describe("resolution rules", () => {
+  it("requires the printed symbol and both directory names for a listed partnership", () => {
+    const row = { description: "Enterprise Products Partners L.P. Common Stock (EPD)", ticker: "EPD", printedTicker: "EPD" };
+    expect(resolveAsset(row, ctx)).toMatchObject({ instrumentType: "common_stock", tier: "T1", resolvedTicker: "EPD" });
+    expect(resolveAsset({ ...row, printedTicker: undefined }, ctx).resolvedTicker).toBeNull();
+    expect(resolveAsset({ ...row, printedTicker: "AAPL" }, ctx).resolvedTicker).toBeNull();
+    expect(resolveAsset({ ...row, description: "Other Partners L.P. Common Stock (EPD)" }, ctx).resolvedTicker).toBeNull();
+    expect(resolveAsset(row, { ...ctx, ref: { ...ctx.ref, secBySymbol: new Map() } }).resolvedTicker).toBeNull();
+    expect(resolveAsset(row, { ...ctx, ref: { ...ctx.ref, listedBySymbol: new Map() } }).resolvedTicker).toBeNull();
+  });
   it("R1: a printed symbol is accepted only when a listing corroborates it", () => {
     const a = r("Apple, Inc. (AAPL)", "AAPL");
     expect([a.tier, a.resolvedTicker, a.rule]).toEqual(["T1", "AAPL", "R1 filed ticker, corroborated"]);

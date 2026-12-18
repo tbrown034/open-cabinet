@@ -1,0 +1,53 @@
+{
+  "key": "a76f1918b5fd3aea",
+  "pdfSha256": "c8313d631f4fe94f67cfe4f0f8794f24f9ffdc7af508e1f729785b5a2810fef2",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-12-05T14:32:56.788Z",
+  "transactions": [
+    {
+      "description": "Apple, Inc. (AAPL)",
+      "ticker": "AAPL",
+      "type": "Sale",
+      "date": "2026-10-07",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Exxon Mobil Corp. (XOM)",
+      "ticker": "XOM",
+      "type": "Sale",
+      "date": "2026-10-07",
+      "amount": "$100,001-$250,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Enterprise Products Partners L.P. Common Stock (EPD)",
+      "ticker": "EPD",
+      "type": "Sale",
+      "date": "2026-10-07",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    },
+    {
+      "description": "Vivmark Residential REIT",
+      "ticker": null,
+      "type": "Sale",
+      "date": "2026-09-28",
+      "amount": "$15,001-$50,000",
+      "lateFilingFlag": false,
+      "confidence": 0.99
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 7092,
+    "outputTokens": 359,
+    "estimatedCostUsd": 0.0267
+  }
+}

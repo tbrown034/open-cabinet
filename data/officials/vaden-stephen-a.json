@@ -5,8 +5,76 @@
   "agency": "Department of Agriculture",
   "level": "Sub-Cabinet",
   "filingType": "278-T Periodic Transaction Report",
-  "mostRecentFilingDate": "2026-04-17",
+  "mostRecentFilingDate": "2026-12-12",
   "transactions": [
+    {
+      "description": "O'Reilly Automotive (ORLY)",
+      "ticker": "ORLY",
+      "type": "Purchase",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      },
+      "sourcePage": 2,
+      "sourceRow": 2,
+      "printedTicker": "ORLY"
+    },
+    {
+      "description": "O'Reilly Automotive (ORLY)",
+      "ticker": "ORLY",
+      "type": "Purchase",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      },
+      "sourcePage": 2,
+      "sourceRow": 4,
+      "printedTicker": "ORLY"
+    },
+    {
+      "description": "The Home Depot, Inc. (HD)",
+      "ticker": "HD",
+      "type": "Sale",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      },
+      "sourcePage": 2,
+      "sourceRow": 1,
+      "printedTicker": "HD"
+    },
+    {
+      "description": "The Home Depot, Inc. (HD)",
+      "ticker": "HD",
+      "type": "Sale",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      },
+      "sourcePage": 2,
+      "sourceRow": 3,
+      "printedTicker": "HD"
+    },
     {
       "description": "Alphabet, Inc. (GOOG)",
       "ticker": "GOOG",
@@ -318,9 +386,15 @@
       "notes": "Part7 endnote page16: transaction predates entry as USDA Deputy Secretary July2025; voluntarily over-reported for transparency."
     }
   ],
-  "summary": "Vaden reported 6 transactions on 278-T periodic transaction reports, dated Feb. 10, 2026: 6 sales (estimated $48K). None were flagged as filed late. Another 18 were read from annual reports: 6 sales (estimated $73K) and 12 purchases (estimated $121K). Estimates use the midpoint of each reported range.",
+  "summary": "Vaden reported 10 transactions on 278-T periodic transaction reports, dated from Feb. 10, 2026 to Sept. 14, 2026: 8 sales (estimated $64K) and 2 purchases (estimated $16K). None were flagged as filed late. The most recent 278-T filing, posted by OGE Dec. 12, 2026, accounts for 4 of these, dated Sept. 14, 2026: 2 sales and 2 purchases. Another 18 were read from annual reports: 6 sales (estimated $73K) and 12 purchases (estimated $121K). Estimates use the midpoint of each reported range.",
   "party": "R",
   "sourceFilings": [
+    {
+      "date": "2026-12-12",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "label": "Stephen-A-Vaden-10.08.2026-278T",
+      "pageCount": 3
+    },
     {
       "date": "2026-09-30",
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
@@ -334,9 +408,79 @@
       "label": "Stephen-A-Vaden-03.19.2026-278T"
     }
   ],
-  "lastIngestedDate": "2026-05-14",
-  "lastIngestedNewCount": 6,
+  "lastIngestedDate": "2026-12-18",
+  "lastIngestedNewCount": 4,
   "confirmedDate": "2025-06-10",
   "summarySource": "template",
-  "summaryFactSha256": "12c12c877826593bda0f0db6da089c393e4b11939f3ae18512a7747d77480922"
+  "summaryFactSha256": "98ade464ec4cd42f6ce51ee06132e034e353dad0b21b231def7af1180b79753e",
+  "lastIngestedTrades": [
+    {
+      "description": "O'Reilly Automotive (ORLY)",
+      "ticker": "ORLY",
+      "type": "Purchase",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      },
+      "sourcePage": 2,
+      "sourceRow": 2,
+      "printedTicker": "ORLY"
+    },
+    {
+      "description": "O'Reilly Automotive (ORLY)",
+      "ticker": "ORLY",
+      "type": "Purchase",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      },
+      "sourcePage": 2,
+      "sourceRow": 4,
+      "printedTicker": "ORLY"
+    },
+    {
+      "description": "The Home Depot, Inc. (HD)",
+      "ticker": "HD",
+      "type": "Sale",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      },
+      "sourcePage": 2,
+      "sourceRow": 1,
+      "printedTicker": "HD"
+    },
+    {
+      "description": "The Home Depot, Inc. (HD)",
+      "ticker": "HD",
+      "type": "Sale",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "read": {
+        "parser": "2026-09-05.2",
+        "model": "claude-sonnet-4-6",
+        "prompt": "2662c84e"
+      },
+      "sourcePage": 2,
+      "sourceRow": 3,
+      "printedTicker": "HD"
+    }
+  ]
 }

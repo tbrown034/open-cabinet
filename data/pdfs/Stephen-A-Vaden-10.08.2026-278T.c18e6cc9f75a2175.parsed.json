@@ -1,0 +1,53 @@
+{
+  "key": "c18e6cc9f75a2175",
+  "pdfSha256": "8dbdf4ff13ac3d0568beb672485ba0a29467952bdcd85768047da5d77f4b3eaa",
+  "sourceUrl": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+  "chunk": null,
+  "parserVersion": "2026-09-05.2",
+  "promptSha256": "2662c84e26709fb0594c77aee41ff5452ee5aa86631b73d88f296929a5ab7bb8",
+  "model": "claude-sonnet-4-6",
+  "parsedAt": "2026-12-12T14:32:31.240Z",
+  "transactions": [
+    {
+      "description": "The Home Depot, Inc. (HD)",
+      "ticker": "HD",
+      "type": "Sale",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "O'Reilly Automotive (ORLY)",
+      "ticker": "ORLY",
+      "type": "Purchase",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "The Home Depot, Inc. (HD)",
+      "ticker": "HD",
+      "type": "Sale",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    },
+    {
+      "description": "O'Reilly Automotive (ORLY)",
+      "ticker": "ORLY",
+      "type": "Purchase",
+      "date": "2026-09-14",
+      "amount": "$1,001-$15,000",
+      "lateFilingFlag": false,
+      "confidence": 0.95
+    }
+  ],
+  "tokenUsage": {
+    "inputTokens": 7071,
+    "outputTokens": 358,
+    "estimatedCostUsd": 0.0266
+  }
+}

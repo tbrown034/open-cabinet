@@ -63,6 +63,9 @@ export interface Transaction {
   accountLabel?: string;
   description: string;
   ticker: string | null;
+  /** Explicit symbol independently matched to the printed row. Older
+   * ticker values can be inferred, so absence means unverified here. */
+  printedTicker?: string;
   type: TransactionType;
   /** ISO date YYYY-MM-DD, or null when the filing prints no date for the
    * row. A null date is allowed only with dateNote, on a person's

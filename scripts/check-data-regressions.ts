@@ -1,5 +1,6 @@
-import { readFile, writeFile } from "fs/promises";
+import { readFile, readdir, writeFile } from "fs/promises";
 import path from "path";
+import { BASELINE_KEYS, checkDataBaseline, type DataBaseline } from "../lib/data-baseline";
 
 interface ParsedTransactionsFile {
   count: number;
@@ -11,6 +12,8 @@ interface OfficialData {
   sourceFilings?: Array<{ url: string }>;
   transactions: Array<{
     description: string;
+    historical?: boolean;
+    verificationScore?: number | null;
     sourceUrl?: string;
     sourceKind?: string;
     type: string;
@@ -36,42 +39,13 @@ function assertEqual(actual: number, expected: number, label: string): void {
   console.log(`PASS ${label}: ${actual.toLocaleString()}`);
 }
 
-/**
- * The five totals that move with every ingest live in
- * data/meta/regression-baseline.json, not in this file, so an unattended
- * run can advance them without editing code. `--rebaseline` writes the
- * current totals, and refuses when any total would go down: an ingest
- * only adds rows, so a smaller number is a regression, not a new baseline.
- * The file's diff in the pull request is the row count a person approves.
- */
+// Only --rebaseline may advance the reviewed totals. Check the entire
+// dataset first so a failing anchor cannot leave a new baseline behind.
 const BASELINE_PATH = "data/meta/regression-baseline.json";
-const BASELINE_KEYS = ["trumpTotal", "trump278T", "counted", "preserved", "rows278T"] as const;
-type Baseline = Record<(typeof BASELINE_KEYS)[number], number>;
 const REBASELINE = process.argv.includes("--rebaseline");
 
 async function main() {
-  const pinned = await readJson<Baseline>(BASELINE_PATH);
-  if (REBASELINE) {
-    const trumpNow = await readJson<OfficialData>("data/officials/trump-donald-j.json");
-    const full = await readJson<{ transactionCount: number; officials: OfficialData[] }>("public/data/full-dataset.json");
-    const is278T = (tx: { sourceKind?: string }) => tx.sourceKind === undefined;
-    const now: Baseline = {
-      trumpTotal: trumpNow.transactions.length,
-      trump278T: trumpNow.transactions.filter(is278T).length,
-      counted: full.transactionCount,
-      preserved: full.officials.reduce((n, o) => n + o.transactions.length, 0),
-      rows278T: full.officials.reduce((n, o) => n + o.transactions.filter(is278T).length, 0),
-    };
-    for (const key of BASELINE_KEYS) {
-      if (now[key] < pinned[key]) {
-        throw new Error(`Refusing to rebaseline: ${key} would fall from ${pinned[key].toLocaleString()} to ${now[key].toLocaleString()}. Rows were lost.`);
-      }
-      console.log(`${key}: ${pinned[key].toLocaleString()} -> ${now[key].toLocaleString()} (+${now[key] - pinned[key]})`);
-    }
-    await writeFile(path.join(process.cwd(), BASELINE_PATH), JSON.stringify(now, null, 2) + "\n");
-    Object.assign(pinned, now);
-  }
-
+  const previous = await readJson<DataBaseline>(BASELINE_PATH);
   const trump = await readJson<OfficialData>("data/officials/trump-donald-j.json");
   const may8Part2 = await readJson<ParsedTransactionsFile>(
     "data/pdfs/Trump, Donald J.-05.08.2026-278T(2).text-parsed.json"
@@ -82,6 +56,24 @@ async function main() {
     historicalCount: number;
     officials: OfficialData[];
   }>("public/data/full-dataset.json");
+
+  const index = await readJson<{ officials: { slug: string }[] }>("data/meta/officials-index.json");
+  const files = (await readdir("data/officials")).filter((f) => f.endsWith(".json"));
+  const officials = fullDataset.officials;
+  const current: DataBaseline = {
+    officialCount: fullDataset.officialCount,
+    officialSlugs: officials.map((o) => o.slug).sort(),
+    trumpTotal: trump.transactions.length,
+    trump278T: trump.transactions.filter((tx) => tx.sourceKind === undefined).length,
+    counted: fullDataset.transactionCount,
+    preserved: officials.reduce((n, o) => n + o.transactions.length, 0),
+    rows278T: officials.reduce((n, o) => n + o.transactions.filter((tx) => tx.sourceKind === undefined).length, 0),
+  };
+  checkDataBaseline(previous, current, index.officials.map((o) => o.slug), files.map((f) => f.slice(0, -5)), REBASELINE);
+  const pinned = REBASELINE ? current : previous;
+  const counted = officials.reduce((n, o) =>
+    n + o.transactions.filter((tx) => !tx.historical && tx.verificationScore !== 0).length, 0);
+  assertEqual(counted, current.counted, "Headline count matches retained and verified rows");
 
   assertEqual(may8Part2.count, 3642, "Trump May 8, 2026 part-two parsed count");
   assertEqual(
@@ -103,7 +95,7 @@ async function main() {
   );
   // Aug 22, 2026 ingest: Trump 08.12.2026 filing (+1,051, rows 1-1051 visually
   // reconciled against printed row numbers), Kupor 07.15 + 07.20 (+5)
-  assertEqual(fullDataset.officialCount, 40, "Full dataset official count");
+  assertEqual(fullDataset.officialCount, pinned.officialCount, "Full dataset official count");
   // Sep 6, 2026: re-read applied (Trump 10,096 -> 8,944), Landau/Bisignano and others +10,
   // Chavez-DeRemer name-wrap -1, Dixon duplicate -1, four superseded rows of the
   // Aug 12, 2025 amendment removed (Trump 8,944 -> 10,096): 11,509.
@@ -182,6 +174,10 @@ async function main() {
       throw new Error(`Original conflicting source range or note changed: ${expected.description}`);
     }
     console.log(`PASS Original source range retained with conflict note: ${expected.description}`);
+  }
+  if (REBASELINE) {
+    for (const key of BASELINE_KEYS) console.log(`${key}: ${previous[key]} -> ${current[key]}`);
+    await writeFile(path.join(process.cwd(), BASELINE_PATH), JSON.stringify(current, null, 2) + "\n");
   }
 }
 
