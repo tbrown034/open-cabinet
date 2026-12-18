@@ -32,6 +32,10 @@ export interface DigestTrade {
   amount: AmountRange | null;
   date: string;
   lateFilingFlag: boolean;
+  notes?: string;
+  sourceUrl?: string;
+  sourcePage?: number;
+  sourceRow?: number;
 }
 
 export interface DigestItem {
@@ -112,6 +116,10 @@ function toTrade(t: Transaction): DigestTrade {
     // The digest previews 278-T rows; a null flag (annual lane) reads as
     // not late, which is the only honest rendering of "no such column".
     lateFilingFlag: t.lateFilingFlag ?? false,
+    ...(t.notes ? { notes: t.notes } : {}),
+    ...(t.sourceUrl && t.sourcePage && t.sourceRow
+      ? { sourceUrl: t.sourceUrl, sourcePage: t.sourcePage, sourceRow: t.sourceRow }
+      : {}),
   };
 }
 
@@ -172,18 +180,10 @@ export function selectAlsoNew(
  * Pure selection: given loaded officials and the set of already-notified filing
  * URLs, return the digest items plus every un-notified filing to ledger.
  *
- * Dedup is by filing URL via notifiedFilings ONLY — deliberately no date-window
- * pre-filter. A date window at day granularity drops filings ingested the same
- * day a digest was sent, and they'd never reappear; the per-URL ledger is the
- * correct, lossless source of truth.
- *
- * Transactions carry no link back to their source filing, so we cannot say WHICH
- * trades belong to a newly-appeared filing. When the latest ingest recorded a
- * positive delta (lastIngestedNewCount > 0) we preview that many recent trades as
- * an honest proxy and render a card. When the delta is <= 0 (a restated/amended
- * filing, or a delta clobbered by a later same-official ingest) we still surface
- * the filing URLs so a confirmed send clears the ledger, but render no card —
- * rather than assert a "new trade" count we cannot substantiate.
+ * The notification ledger deduplicates sends. A published batch can
+ * independently limit candidates to its own URLs. For a bounded batch
+ * only rows actually tied to those PDFs may contribute to a count or preview.
+ * The legacy count fallback is reserved for unscoped, unstamped data.
  *
  * `referenceDate` (the data index's lastUpdated stamp) enables the alsoNew
  * teaser; when omitted alsoNew is empty. Never pass wall-clock time — the
@@ -193,6 +193,7 @@ export function selectDigestItems(
   officials: OfficialData[],
   opts: {
     notifiedUrls: Set<string>;
+    onlyFilingUrls?: ReadonlySet<string>;
     referenceDate?: string;
     /**
      * Restrict the digest to officials the pipeline picked up on or after this
@@ -230,7 +231,7 @@ export function selectDigestItems(
     // alerts promised subscribers periodic transaction reports.
     const newFilings = periodicFilings(o.sourceFilings ?? [])
       .filter((f): f is { date: string; url: string; label: string } =>
-        Boolean(f.url) && !notifiedUrls.has(f.url as string)
+        !!f.url && !notifiedUrls.has(f.url) && (!opts.onlyFilingUrls || opts.onlyFilingUrls.has(f.url))
       )
       .sort((a, b) => (a.date < b.date ? 1 : -1));
 
@@ -248,7 +249,7 @@ export function selectDigestItems(
     // Nov. 27, 2026 it said 28 beside two Burgum filings holding 30 rows.
     const announced = new Set<string | null | undefined>(urls);
     const ownRows = periodicRows(o.transactions).filter((t) => announced.has(t.sourceUrl));
-    const newCount = ownRows.length || (o.lastIngestedNewCount ?? 0);
+    const newCount = opts.onlyFilingUrls ? ownRows.length : ownRows.length || (o.lastIngestedNewCount ?? 0);
     if (newCount <= 0) continue; // ledger-only; no card (see JSDoc)
 
     // Prefer the exact rows the ingest added; fall back to the newest-date
@@ -419,6 +420,16 @@ export async function buildDigest(
     getOfficialsIndex(),
   ]);
 
+  // Administrative previews and scheduled summaries pass the published
+  // date. Constrain that date to the URLs on the page, even if the same
+  // official has older unannounced PDFs. Leave backlog reads unscoped.
+  const update = opts.ingestedOnOrAfter
+    ? await (await import("@/lib/updates")).getPublicUpdate(opts.ingestedOnOrAfter)
+    : null;
+  const onlyFilingUrls = update
+    ? new Set(update.items.flatMap((item) => item.filingUrls))
+    : undefined;
+
   // Candidate URLs = every source-filing URL we might announce. We ask the ledger
   // about THESE only (WHERE filing_url IN (...)) rather than scanning the whole
   // notified_filings table, which grows without bound over time.
@@ -445,6 +456,7 @@ export async function buildDigest(
   return selectDigestItems(officials, {
     notifiedUrls,
     referenceDate: index.lastUpdated,
-    ingestedOnOrAfter: opts.ingestedOnOrAfter,
+    onlyFilingUrls,
+    ingestedOnOrAfter: onlyFilingUrls ? undefined : opts.ingestedOnOrAfter,
   });
 }

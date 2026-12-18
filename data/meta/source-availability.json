@@ -1,7 +1,14 @@
 {
-  "checkedAt": "2026-09-08T14:55:57.442Z",
-  "totalOgeRecords": 16655,
+  "checkedAt": "2026-12-18T15:38:47.160Z",
+  "totalOgeRecords": 16971,
   "filings": {
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/9571A107C326B4A985258E52002D9096/$FILE/Bryan-Bedford-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/9571A107C326B4A985258E52002D9096/$FILE/Bryan-Bedford-2026-278ANNU.pdf",
+      "slug": "bedford-bryan",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/EC797C6A3CC5ABA085258DD4002D9D81/$FILE/Bryan-Bedford-02.27.2026-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/EC797C6A3CC5ABA085258DD4002D9D81/$FILE/Bryan-Bedford-02.27.2026-278T.pdf",
       "slug": "bedford-bryan",
@@ -30,6 +37,13 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CF8CA0328CB1970085258E7B002D9B7E/$FILE/Scott-Bessent-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CF8CA0328CB1970085258E7B002D9B7E/$FILE/Scott-Bessent-2026-278ANNU.pdf",
+      "slug": "bessent-scott",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FE9B4FD2E26CCFAC85258D7100343B09/$FILE/Scott-Bessent-12.05.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FE9B4FD2E26CCFAC85258D7100343B09/$FILE/Scott-Bessent-12.05.2025-278T.pdf",
       "slug": "bessent-scott",
@@ -40,6 +54,13 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/BA716BA5B423A76685258CE6002C8303/$FILE/Scott-Bessent-07.14.2025-278T.pdf",
       "slug": "bessent-scott",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/90B635E73246485485258E5F002D9B30/$FILE/Frank-J-Bisignano-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/90B635E73246485485258E5F002D9B30/$FILE/Frank-J-Bisignano-2026-278ANNU.pdf",
+      "slug": "bisignano-frank-j",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -86,6 +107,13 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/A91705E58BCA51B085258E73002D9F9B/$FILE/Todd-Blanche-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/A91705E58BCA51B085258E73002D9F9B/$FILE/Todd-Blanche-2026-278ANNU.pdf",
+      "slug": "blanche-todd",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/9E22E6BED062C62D85258CC5002C7DEA/$FILE/Todd-Blanche-06.03.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/9E22E6BED062C62D85258CC5002C7DEA/$FILE/Todd-Blanche-06.03.2025-278T.pdf",
       "slug": "blanche-todd",
@@ -93,9 +121,30 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5A7DD536E124894585258E7A002D9D3E/$FILE/Pam-Bondi-2026-278TERM.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5A7DD536E124894585258E7A002D9D3E/$FILE/Pam-Bondi-2026-278TERM.pdf",
+      "slug": "bondi-pam",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/102E39A4A731A68785258C8A002C7208/$FILE/Pam-Bondi-05.05.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/102E39A4A731A68785258C8A002C7208/$FILE/Pam-Bondi-05.05.2025-278T.pdf",
       "slug": "bondi-pam",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E17EA676768FB1EE85258EBB0033176B/$FILE/Douglas-J-Burgum-08.31.2026-278T(1).pdf",
+      "slug": "burgum-douglas-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C3A67886D03C683985258EBB00331765/$FILE/Douglas-J-Burgum-08.31.2026-278T.pdf",
+      "slug": "burgum-douglas-j",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -142,9 +191,30 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/689F235921CEF87F85258E82002D9E74/$FILE/Lori-Chavez-Deremer-2026-278TERM.pdf",
+      "slug": "chavez-deremer-lori",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B8D0AFF6500BD71F85258D00002BFAF9/$FILE/Lori-Chavez-DeRemer-07.02.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B8D0AFF6500BD71F85258D00002BFAF9/$FILE/Lori-Chavez-DeRemer-07.02.2025-278T.pdf",
       "slug": "chavez-deremer-lori",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
+      "slug": "clayton-walter-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/955DE0E9C04C939585258C440031F292/$FILE/Deanne-Criswell-2025-278TERM.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/955DE0E9C04C939585258C440031F292/$FILE/Deanne-Criswell-2025-278TERM.pdf",
+      "slug": "criswell-deanne",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -275,6 +345,13 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1A46A8A64E2D990B85258C53002C77D4/$FILE/Stacey-Dixon-2025-278TERM.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1A46A8A64E2D990B85258C53002C77D4/$FILE/Stacey-Dixon-2025-278TERM.pdf",
+      "slug": "dixon-stacey",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/706D50AB594C0CB985258742002E54E3/$FILE/Stacey-Dixon-08.24.2021-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/706D50AB594C0CB985258742002E54E3/$FILE/Stacey-Dixon-08.24.2021-278T.pdf",
       "slug": "dixon-stacey",
@@ -296,6 +373,13 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10C11027DC4E0DD085258E5F002DA955/$FILE/Sean-Duffy-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10C11027DC4E0DD085258E5F002DA955/$FILE/Sean-Duffy-2026-278ANNU.pdf",
+      "slug": "duffy-sean",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/890743E0467213D285258E4D002D98F0/$FILE/Sean-Duffy-06.09.2026-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/890743E0467213D285258E4D002D98F0/$FILE/Sean-Duffy-06.09.2026-278T.pdf",
       "slug": "duffy-sean",
@@ -310,9 +394,23 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0E9E2AF702779A3C85258E7B002DABC9/$FILE/Troy-D-Edgar-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0E9E2AF702779A3C85258E7B002DABC9/$FILE/Troy-D-Edgar-2026-278ANNU.pdf",
+      "slug": "edgar-troy-d",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2F120963CF1EABAE85258C8A002C7650/$FILE/Troy-D-Edgar-05.01.2025-278T.pdf",
       "slug": "edgar-troy-d",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/00B0A050F80312EE85258D16002C0536/$FILE/Michael-W-Faulkender-2025-278TERM.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/00B0A050F80312EE85258D16002C0536/$FILE/Michael-W-Faulkender-2025-278TERM.pdf",
+      "slug": "faulkender-michael-w",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -327,6 +425,20 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B4CE0F89A53C856485258C9E002C8AF2/$FILE/Tulsi-Gabbard-05.21.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B4CE0F89A53C856485258C9E002C8AF2/$FILE/Tulsi-Gabbard-05.21.2025-278T.pdf",
       "slug": "gabbard-tulsi",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/33AA6D85734489D985258ECB003322A5/$FILE/Tulsi-Gabbard-2026-278ANNUTERM.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/33AA6D85734489D985258ECB003322A5/$FILE/Tulsi-Gabbard-2026-278ANNUTERM.pdf",
+      "slug": "gabbard-tulsi",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 200
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3502A5AE0F0ACEB285258E7C002DB817/$FILE/Pete-Hegseth-2026-278ANNU.pdf",
+      "slug": "hegseth-pete",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -359,8 +471,29 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D54EAB6900BFD8F185258EC400333084/$FILE/Michael-J-Kratsios-10.24.2026-278T.pdf",
+      "slug": "kratsios-michael-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/10825106240C09AA85258E9A002DB77B/$FILE/Michael-J-Kratsios-09.21.2026-278T.pdf",
+      "slug": "kratsios-michael-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/24F079312783534385258E4D002DAB10/$FILE/Michael-J-Kratsios-07.09.2026-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/24F079312783534385258E4D002DAB10/$FILE/Michael-J-Kratsios-07.09.2026-278T.pdf",
+      "slug": "kratsios-michael-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D87640BF89C748E285258E35002DCCEE/$FILE/Michael-J-Kratsios-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D87640BF89C748E285258E35002DCCEE/$FILE/Michael-J-Kratsios-2026-278ANNU.pdf",
       "slug": "kratsios-michael-j",
       "indexListed": true,
       "pdfStatus": "available",
@@ -439,6 +572,55 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C168F84EC148EDC785258C67002C8092/$FILE/Michael-J-Kratsios-03.18.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C168F84EC148EDC785258C67002C8092/$FILE/Michael-J-Kratsios-03.18.2025-278T.pdf",
       "slug": "kratsios-michael-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B635410EE6E3F5B85258EC400333105/$FILE/Scott-A-Kupor-10.19.2026-278T.pdf",
+      "slug": "kupor-scott-a",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7B79B0EF77EDFCBC85258EC400333100/$FILE/Scott-A-Kupor-10.23.2026-278T.pdf",
+      "slug": "kupor-scott-a",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/026D1034BC6C312785258E9A002DB7CB/$FILE/Scott-A-Kupor-09.21.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/026D1034BC6C312785258E9A002DB7CB/$FILE/Scott-A-Kupor-09.21.2026-278T.pdf",
+      "slug": "kupor-scott-a",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8FD9D6011188F9BE85258E9A002DB7D1/$FILE/Scott-A-Kupor-08.24.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8FD9D6011188F9BE85258E9A002DB7D1/$FILE/Scott-A-Kupor-08.24.2026-278T.pdf",
+      "slug": "kupor-scott-a",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B157175D415FEC4685258E82002DBEBE/$FILE/Scott-A-Kupor-07.31.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B157175D415FEC4685258E82002DBEBE/$FILE/Scott-A-Kupor-07.31.2026-278T.pdf",
+      "slug": "kupor-scott-a",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/42300720A4227E9E85258E77002DD1B3/$FILE/Scott-A-Kupor-08.07.2026-278T(1).pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/42300720A4227E9E85258E77002DD1B3/$FILE/Scott-A-Kupor-08.07.2026-278T(1).pdf",
+      "slug": "kupor-scott-a",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/661FD7E5862DFE1485258E77002DD1AB/$FILE/Scott-A-Kupor-08.07.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/661FD7E5862DFE1485258E77002DD1AB/$FILE/Scott-A-Kupor-08.07.2026-278T.pdf",
+      "slug": "kupor-scott-a",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -534,6 +716,13 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3CC6306F89309DB985258E9A002DB92B/$FILE/Paul-R-Lawrence-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3CC6306F89309DB985258E9A002DB92B/$FILE/Paul-R-Lawrence-2026-278ANNU.pdf",
+      "slug": "lawrence-paul",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B8B5CEB2359CA1D85258CC4002C8A8E/$FILE/Paul-R-Lawrence-06.11.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5B8B5CEB2359CA1D85258CC4002C8A8E/$FILE/Paul-R-Lawrence-06.11.2025-278T.pdf",
       "slug": "lawrence-paul",
@@ -551,6 +740,13 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/66A69EB879848CF885258CC9002C8582/$FILE/Howard-Lutnick-06.17.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/66A69EB879848CF885258CC9002C8582/$FILE/Howard-Lutnick-06.17.2025-278T.pdf",
       "slug": "lutnick-howard",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8DF5AC8371D7B9F885258E50002DB6FC/$FILE/Katharine-MacGregor-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/8DF5AC8371D7B9F885258E50002DB6FC/$FILE/Katharine-MacGregor-2026-278ANNU.pdf",
+      "slug": "macgregor-katharine",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -597,6 +793,13 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7C8BAED3285A48DD85258E6D002DDCCB/$FILE/Linda-E-McMahon-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7C8BAED3285A48DD85258E6D002DDCCB/$FILE/Linda-E-McMahon-2026-278ANNU.pdf",
+      "slug": "mcmahon-linda",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/6439C8BBFB85065585258DCC002DC69B/$FILE/Linda-McMahon-07.02.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/6439C8BBFB85065585258DCC002DC69B/$FILE/Linda-McMahon-07.02.2025-278T.pdf",
       "slug": "mcmahon-linda",
@@ -607,6 +810,20 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F0E40BA53AD5CBA385258CC4002C8CCF/$FILE/Linda-E-McMahon-05.30.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F0E40BA53AD5CBA385258CC4002C8CCF/$FILE/Linda-E-McMahon-05.30.2025-278T.pdf",
       "slug": "mcmahon-linda",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/87D4C3BB9C104B3E85258E6D002DDD05/$FILE/Sean-McMaster-06.11.2026-278T(1).pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/87D4C3BB9C104B3E85258E6D002DDD05/$FILE/Sean-McMaster-06.11.2026-278T(1).pdf",
+      "slug": "mcmaster-sean",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/35548DC3322E8D4A85258E35002DD6AA/$FILE/Sean-McMaster-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/35548DC3322E8D4A85258E35002DD6AA/$FILE/Sean-McMaster-2026-278ANNU.pdf",
+      "slug": "mcmaster-sean",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -653,6 +870,13 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/EC65511E5F52C0FB85258E5F002DC612/$FILE/Stephen-I-Miran-2026-278ANNTERM.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/EC65511E5F52C0FB85258E5F002DC612/$FILE/Stephen-I-Miran-2026-278ANNTERM.pdf",
+      "slug": "miran-stephen",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/4B988978D7A864F785258DE4002DBF44/$FILE/Stephen-I-Miran-04.03.2026-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/4B988978D7A864F785258DE4002DBF44/$FILE/Stephen-I-Miran-04.03.2026-278T.pdf",
       "slug": "miran-stephen",
@@ -674,6 +898,20 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/075B248D2FFAF99985258EAC00333CC7/$FILE/Arjun-Mody-08.06.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/075B248D2FFAF99985258EAC00333CC7/$FILE/Arjun-Mody-08.06.2026-278T.pdf",
+      "slug": "mody-arjun",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/73ACE37DF4955F3D85258EAC00333CC2/$FILE/Arjun-Mody-09.16.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/73ACE37DF4955F3D85258EAC00333CC2/$FILE/Arjun-Mody-09.16.2026-278T.pdf",
+      "slug": "mody-arjun",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3F589CB2A272619D85258DD5002DC58C/$FILE/Arjun-Mody-02.27.2026-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3F589CB2A272619D85258DD5002DC58C/$FILE/Arjun-Mody-02.27.2026-278T.pdf",
       "slug": "mody-arjun",
@@ -691,6 +929,13 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2B62CBA20DBEA2EF85258CDA002C951F/$FILE/Kristi-Noem-07.23.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2B62CBA20DBEA2EF85258CDA002C951F/$FILE/Kristi-Noem-07.23.2025-278T.pdf",
       "slug": "noem-kristi",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D869D7D6B10C88DB85258EC400333DAD/$FILE/Christopher-Phelan-10.22-2026-278T.pdf",
+      "slug": "phelan-christopher",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -793,6 +1038,13 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/18EEC1F42BF175A385258E27002DD95F/$FILE/Keith-Sonderling-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/18EEC1F42BF175A385258E27002DD95F/$FILE/Keith-Sonderling-2026-278ANNU.pdf",
+      "slug": "sonderling-keith",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7ADAE025CB4460B285258C8A002C85CE/$FILE/Keith-Sonderling-04.21.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7ADAE025CB4460B285258C8A002C85CE/$FILE/Keith-Sonderling-04.21.2025-278T.pdf",
       "slug": "sonderling-keith",
@@ -800,8 +1052,36 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T optimized version.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/20A6220DE9740AF085258EB400334364/$FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf",
+      "slug": "trump-donald-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0BDCCCE7DE13AEFA85258E8A002DE2B5/$FILE/Donald-J-Trump.09.17.2026-278T.pdf",
+      "slug": "trump-donald-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E590116FC9631E9885258E7A002DE209/$FILE/Donald-J-Trump-09.8.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E590116FC9631E9885258E7A002DE209/$FILE/Donald-J-Trump-09.8.2026-278T.pdf",
+      "slug": "trump-donald-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BF91F890F718ACB85258E5B002DE16B/$FILE/Donald-J-Trump-08.12.2026-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/2BF91F890F718ACB85258E5B002DE16B/$FILE/Donald-J-Trump-08.12.2026-278T.pdf",
+      "slug": "trump-donald-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf",
       "slug": "trump-donald-j",
       "indexListed": true,
       "pdfStatus": "available",
@@ -926,6 +1206,20 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/4EC9A8E6DD078F2985258CA9002C9377/$FILE/Trump, Donald J. 2025 Annual 278.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/4EC9A8E6DD078F2985258CA9002C9377/$FILE/Trump%2C%20Donald%20J.%202025%20Annual%20278.pdf",
+      "slug": "trump-donald-j",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/901766015D893E9D85258E4B002DD08C/$FILE/Eric-Scott-Turner-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/901766015D893E9D85258E4B002DD08C/$FILE/Eric-Scott-Turner-2026-278ANNU.pdf",
+      "slug": "turner-eric-scott",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3A9FB168C78ABC2885258DCC002DDC8D/$FILE/Eric-Scott-Turner-01.16.2026-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3A9FB168C78ABC2885258DCC002DDC8D/$FILE/Eric-Scott-Turner-01.16.2026-278T.pdf",
       "slug": "turner-eric-scott",
@@ -940,6 +1234,34 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D4003325FAE6858085258E6E002DF6AB/$FILE/Eric-M-Ueland-08.06.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/D4003325FAE6858085258E6E002DF6AB/$FILE/Eric-M-Ueland-08.06.2026-278T.pdf",
+      "slug": "ueland-eric-m",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1172B1A86AB0DFB485258E21002DDE72/$FILE/Eric-M-Ueland-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/1172B1A86AB0DFB485258E21002DDE72/$FILE/Eric-M-Ueland-2026-278ANNU.pdf",
+      "slug": "ueland-eric-m",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/B5C3E5E2FDDDBE0385258ECB00334A59/$FILE/Stephen-A-Vaden-10.08.2026-278T.pdf",
+      "slug": "vaden-stephen-a",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/13C9B1714F5571CB85258E82002DDBF6/$FILE/Stephen-A-Vaden-2026-278ANNU.pdf",
+      "slug": "vaden-stephen-a",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/26AA499A708D62B285258DDC002DD79C/$FILE/Stephen-A-Vaden-03.19.2026-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/26AA499A708D62B285258DDC002DD79C/$FILE/Stephen-A-Vaden-03.19.2026-278T.pdf",
       "slug": "vaden-stephen-a",
@@ -947,9 +1269,37 @@
       "pdfStatus": "available",
       "httpStatus": 206
     },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7EB6D61438B7DBCC85258EAC00335375/$FILE/Kevin-Warsh-10.07.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/7EB6D61438B7DBCC85258EAC00335375/$FILE/Kevin-Warsh-10.07.2026-278T.pdf",
+      "slug": "warsh-kevin",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/C16A50CC7894ADF685258EAC00335379/$FILE/Kevin-Warsh-09.09.2026-278T.pdf",
+      "slug": "warsh-kevin",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CC5D2BAFDF8EB24085258E6E002DF7E9/$FILE/Kevin-Warsh-08.06.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/CC5D2BAFDF8EB24085258E6E002DF7E9/$FILE/Kevin-Warsh-08.06.2026-278T.pdf",
+      "slug": "warsh-kevin",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0933B220C51FFFB485258E52002DD2D9/$FILE/Kevin-Warsh-06.25.2026-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0933B220C51FFFB485258E52002DD2D9/$FILE/Kevin-Warsh-06.25.2026-278T.pdf",
       "slug": "warsh-kevin",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0E9ECA729ECF6EC285258C360032069C/$FILE/Michael-Whitaker-2025-278TERM.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/0E9ECA729ECF6EC285258C360032069C/$FILE/Michael-Whitaker-2025-278TERM.pdf",
+      "slug": "whitaker-michael",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206
@@ -1020,6 +1370,20 @@
     "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5057175949E7195F85258C70002C8C7C/$FILE/Christopher-A-Wright-03.19.2025-278T.pdf": {
       "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/5057175949E7195F85258C70002C8C7C/$FILE/Christopher-A-Wright-03.19.2025-278T.pdf",
       "slug": "wright-christopher",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F6D7A4BD04B7AEE685258EB600334EBA/$FILE/Lee-Zeldin-10.19.2026-278T.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/F6D7A4BD04B7AEE685258EB600334EBA/$FILE/Lee-Zeldin-10.19.2026-278T.pdf",
+      "slug": "zeldin-lee",
+      "indexListed": true,
+      "pdfStatus": "available",
+      "httpStatus": 206
+    },
+    "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/A9F88F6167796EF985258E04002DDA12/$FILE/Lee-Zeldin-2026-278ANNU.pdf": {
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/A9F88F6167796EF985258E04002DDA12/$FILE/Lee-Zeldin-2026-278ANNU.pdf",
+      "slug": "zeldin-lee",
       "indexListed": true,
       "pdfStatus": "available",
       "httpStatus": 206

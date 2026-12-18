@@ -20,11 +20,9 @@ export default async function FilingsIndexPage() {
         New filings
       </h1>
       <p className="text-neutral-500 leading-relaxed max-w-xl">
-        Every batch of new 278-T periodic transaction reports Open Cabinet
-        picks up from the Office of Government Ethics is logged here in full,
-        and goes out to subscribers by email. Annual and
-        termination reports are read too, and their rows are labeled on each
-        official&rsquo;s page, but they are not announced here.
+        Each update lists the 278-T periodic transaction reports added to
+        Open Cabinet that day. The date on each trade is when it happened.
+        Annual and termination reports appear on officials&rsquo; pages.
       </p>
 
       {updates.length === 0 ? (

@@ -55,11 +55,12 @@ function toPublicUpdate(file: FilingLogFile): PublicUpdate | null {
 }
 
 /** Every published entry, newest first. */
-export async function getPublicUpdates(): Promise<PublicUpdate[]> {
+export async function getPublicUpdates(strict = false): Promise<PublicUpdate[]> {
   let names: string[];
   try {
     names = await readdir(FILING_LOG_DIR);
-  } catch {
+  } catch (error) {
+    if (strict && (error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
     return []; // no log yet
   }
 
@@ -69,8 +70,10 @@ export async function getPublicUpdates(): Promise<PublicUpdate[]> {
     try {
       const raw = await readFile(path.join(FILING_LOG_DIR, name), "utf-8");
       const parsed = toPublicUpdate(JSON.parse(raw) as FilingLogFile);
+      if (strict && (!parsed || name !== `${parsed.date}.json`)) throw new Error(`Invalid filing log ${name}`);
       if (parsed) entries.push(parsed);
-    } catch {
+    } catch (error) {
+      if (strict) throw error;
       // A malformed entry must not take down the whole log.
       continue;
     }

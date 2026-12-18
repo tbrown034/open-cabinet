@@ -160,10 +160,10 @@ export default async function Home() {
                 )}
                 {updatedCount > 0 && (
                   <>
-                    {updatedCount} updated filing{updatedCount === 1 ? "" : "s"}
+                    {updatedCount} updated profile{updatedCount === 1 ? "" : "s"}
                   </>
                 )}
-                {" "}added in the last 14 days
+                {" "}in the last 14 days
               </span>
             </div>
             <ul className="text-neutral-300 space-y-0.5">

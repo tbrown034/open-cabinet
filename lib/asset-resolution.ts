@@ -103,14 +103,28 @@ export function etfDistinctiveWords(key: string): string[] {
 }
 
 export function resolveAsset(
-  row: { description: string; ticker: string | null | undefined },
+  row: { description: string; ticker: string | null | undefined; printedTicker?: string },
   ctx: ResolutionContext
 ): AssetResolution {
   // The printed symbol first: a five-letter X symbol in parentheses marks a
   // mutual fund even when the name says nothing, so typing needs it.
   const filed = resolveTicker(row.description, row.ticker ?? null, { fillFromParenthetical: true });
-  const call = classifyInstrument(row.description, filed.ticker ?? row.ticker);
+  let call = classifyInstrument(row.description, filed.ticker ?? row.ticker);
   const nameKey = assetNameKey(row.description);
+  // A listed partnership can print "L.P. Common Stock" (e.g. EPD).
+  // Require the literal symbol on the page and exact corroboration from
+  // both directories before overriding the partnership-word heuristic.
+  // Never relax the checks for private funds, notes or inferred tickers.
+  const printed = row.printedTicker;
+  if (call.type === "private" && printed && printed === filed.ticker &&
+      /\bL\.P\. Common Stock \([A-Z]+\)$/i.test(row.description) &&
+      row.description.endsWith(`(${printed})`)) {
+    const listing = ctx.ref.listedBySymbol.get(printed);
+    const issuer = ctx.ref.secBySymbol.get(printed);
+    if (listing?.kind === "common" && listing.key === nameKey && issuer?.key === nameKey) {
+      call = { type: "common_stock", issuerLabel: null, rule: "printed listed partnership security" };
+    }
+  }
   // A broker sometimes prints the symbol inside the name ("BANK OF AMERICA
   // BAC"); that trailing symbol is not part of the name. Only a symbol of
   // three or more letters is stripped: "AT T" ends in T, the company's

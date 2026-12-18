@@ -35,6 +35,9 @@ jobs:
       - name: Run tests
         run: pnpm test
 
+      - name: Check published data against the reviewed baseline
+        run: pnpm test:data
+
       - name: Lint
         run: pnpm lint
 

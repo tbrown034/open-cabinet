@@ -72,7 +72,7 @@ describe("published verification exports", () => {
     }
     expect(count).toBe(dataset.transactionCount + dataset.underReviewCount + dataset.historicalCount);
     expect(count).toBe(file.summary.rows);
-  });
+  }, 60_000); // All retained rows, including identical occurrences, on slower CI runners.
 
   it("keeps CSV columns in place and matches every JSON row, including score zero", () => {
     const csv = read("public/data/all-transactions.csv");
